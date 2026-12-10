@@ -1,61 +1,17 @@
-Single-asset return models treat changing volatility, market regimes, and
-extreme moves in different ways. Autoregressive conditional heteroskedasticity
-(ARCH) and generalized autoregressive conditional heteroskedasticity (GARCH)
-models allow conditional
-variance to change over time~\cite{engle1982,bollerslev1986}. Even with
-Gaussian innovations, the changing variance can produce an unconditional
-return distribution with excess kurtosis. Heavy-tailed innovations can improve
-the tail fit when Gaussian GARCH understates the frequency of extreme returns.
-Stochastic-volatility models make volatility a latent
-process~\cite{steinStein1991,heston1993,
-kimShephardChib1998}. Jump-diffusion models add discontinuous price
-moves~\cite{merton1976,kou2002}, but a jump component alone does not explain
-persistent volatility. Markov-switching ARCH and GARCH models combine discrete
-regimes with changing conditional variance~\cite{hamiltonSusmel1994,
-klaassen2002}.
-Hidden-state models represent returns with a small number of market regimes.
-In a hidden Markov model (HMM), each latent state has a separate return distribution.
-Gaussian-emission HMMs can reproduce heavy tails
-and weak raw-return autocorrelation, but may still miss volatility
-clustering~\cite{hamilton1989,rydenTerasvirtaAsbrink1998}. Hidden semi-Markov
-models allow more flexible state durations and can improve volatility
-persistence~\cite{bullaBulla2006}. An HMM does not create a jump process by
-itself. Rare extreme moves must come from the state-dependent return
-distributions or from a transition rule designed for such events.
-Deep generative models learn return distributions and temporal features
-without specifying a small set of market regimes or a parametric return
-process. Generative adversarial networks (GANs) are one class of deep
-generative model. Quant GANs have
-reproduced several financial time-series features, including volatility
-clustering and leverage effects~\cite{wieseEtAl2020}.
-Sig-Wasserstein GANs use path signatures to learn features that depend on the
-order of observations~\cite{niEtAl2021}. In contrast, evaluations of GAN
-paths, including paths from the time-series generative adversarial network
-(TimeGAN), have found too little autocorrelation in absolute
-returns~\cite{takahashiEtAl2019,yoonEtAl2019timegan,kwonLee2024}. The
-conflicting results show that flexible architectures do not guarantee a
-match to financial stylized facts. Model design, training, and evaluation all
-matter~\cite{assefaEtAl2020,stengerEtAl2024}.
+Research on reproducing the stylized facts of financial markets has followed two traditions. In bottom-up models, interactions among heterogeneous traders can produce heavy tails and persistent volatility even when the news that reaches the market has neither property~\cite{luxMarchesi1999}. Top-down models begin with the growth rates of a particular asset and ask which statistical features of its history are sufficient to generate another plausible path. The distinction matters for a stress test. A model might explain how volatility clustering can arise in a market, yet still generate spells that are too short for the equity on which a portfolio depends. Our concern is with this second problem of fitting a generator to observed growth rates.
 
-Multi-asset generation also requires a model of cross-asset dependence.
-Multivariate GARCH models estimate time-varying covariance matrices. The
-dynamic conditional correlation model reduces the number of parameters by
-separating individual volatility models from correlation
-dynamics~\cite{engle2002dcc,bauwensLaurentRombouts2006}. Copulas separate each
-asset's return distribution from the dependence model. Dynamic copulas allow
-cross-asset dependence to change over time, while vine copulas provide flexible
-high-dimensional constructions~\cite{patton2006,
-aasCzadoFrigessiBakken2009}. Factor models reduce dimension by linking each
-asset to a small number of shared
-factors~\cite{sharpe1963,rossAPT1976,famaFrench1993}. Shared-state HMMs and
-multivariate GANs can also generate joint market
-moves~\cite{diasVermuntRamos2010,rizzatoEtAl2023}. A standard factor model can
-resample historical residuals or fit a separate residual generator for every
-asset. This paper addresses a narrower problem. We start with single-asset
-generators already fitted to full returns and ask whether they can be reused in
-a factor model.
-The relevant comparison is with methods fitted directly to regression
-residuals: those methods remove the market component before fitting,
-whereas reuse adjusts an existing full-return draw during composition.
-Neither approach specifies cross-asset residual dependence unless that
-dependence is modeled separately.
+\subsection{Stylized facts and the limitations of parametric models}
+The geometric Brownian motion underlying the Black--Scholes model provides a useful starting point because its implications for daily price changes are explicit~\cite{blackScholes1973}. At constant drift and volatility, log price changes over successive trading days are independent Gaussian draws. A change in volatility can make a simulated year more variable, but a single volatility for the whole year assigns the same distribution to the day after a crash as to the day after a quiet market. Mandelbrot documented both the frequency of extreme price changes and the tendency of changes of similar magnitude to cluster together~\cite{mandelbrot1963}. Subsequent work on stock volatility and the stylized facts of asset prices established why the second observation can be easy to miss. Signed growth rates can have little linear dependence even as the autocorrelation of their absolute values persists over many trading days~\cite{schwert1989,cont2001}. A generator evaluated only on its one-day distribution is therefore being tested on part of the empirical record.
+
+Engle's autoregressive conditional heteroskedasticity (ARCH) model and Bollerslev's generalized ARCH (GARCH) model address persistence by allowing the variance on one day to depend on earlier shocks~\cite{engle1982,bollerslev1986}. A large shock increases the scale of subsequent draws regardless of its sign. Even when those draws are conditionally Gaussian, mixing quiet and volatile days can give the unconditional distribution excess kurtosis. Stochastic-volatility models instead give volatility a latent process of its own~\cite{steinStein1991,heston1993,kimShephardChib1998}. A different line of work has focused on the price discontinuity itself. Merton added a compound Poisson jump to the price process, and Kou allowed upward and downward jumps to have different size distributions~\cite{merton1976,kou2002}. In their constant-volatility forms a jump changes the price immediately, but leaves the variance of the following day's diffusion unchanged. For simulating a volatile spell, the distinction is whether an extreme move changes the conditions under which the next move is drawn.
+
+\subsection{Hidden Markov models and regime switching}
+Regime-switching models represent changes in those conditions through an unobserved state. Hamilton used a latent regime to distinguish periods of expansion and contraction in economic growth~\cite{hamilton1989}. In a hidden Markov model (HMM), each state has its own observation law, and the transition matrix determines how frequently each law is visited and for how long~\cite{rabinerJuang1986}. Ryd\'en and colleagues examined how well such mixtures could reproduce the stylized facts of daily asset prices. A fitted HMM could generate heavy tails while the dependence in absolute growth rates decayed sooner than it did in the data~\cite{rydenTerasvirtaAsbrink1998}. One reason to examine duration explicitly is that an ordinary state's chance of exit is the same on every visit, however much time has already been spent there. Hidden semi-Markov models allow a separate distribution for the time spent in a state~\cite{bullaBulla2006}. Markov-switching volatility models allow the conditional variance dynamics to depend on the current regime~\cite{hamiltonSusmel1994,klaassen2002}. The duration in our model applies to a set of tail states. A volatile episode can therefore continue through a reversal from a large loss to a large gain, even though the two observations come from different states.
+
+\subsection{Synthetic data generation and deep generative models}
+Synthetic financial histories are used to augment limited data, stress test portfolios and evaluate risk models on paths beyond those observed~\cite{assefaEtAl2020,jordonEtAl2022}. Deep generative models learn the relationship between successive observations from training sequences. For example, TimeGAN adds a supervised prediction objective to adversarial training so that the generator learns temporal relationships as well as the distribution of individual observations~\cite{yoonEtAl2019timegan}. In a financial application, Takahashi and colleagues showed that a generative adversarial network could reproduce both fat tails and volatility clustering~\cite{takahashiEtAl2019}. These approaches motivate a comparison in which persistence can be learned without specifying a volatility state or a duration law. Our recurrent benchmark conditions its next growth-rate distribution on the preceding 50 observations. The same out-of-sample histories can then test a model that infers persistence from recent data and one that imposes it during a jump episode.
+
+\subsection{Factor models and multi-asset extensions}
+Extending a generator to several assets introduces a question that cannot be answered from the history of any one stock. Even if each stock has the right frequency of large losses, a portfolio will behave differently depending on how often those losses fall on the same day. Multivariate volatility models address this question by modeling conditional covariances. Dynamic conditional correlation, for example, separates each asset's volatility dynamics from the correlations between its standardized shocks~\cite{engle2002dcc,bauwensLaurentRombouts2006}. A factor model instead gives the stocks common sources of variation. Sharpe's single-index model decomposes each stock's growth rate into exposure to a shared market movement and an idiosyncratic residual~\cite{sharpe1963}. In our earlier study one simulated SPY path supplied that movement for 424 stocks in training and 417 in 2025~\cite{jumphmmv2}. The general factor model extends the same construction to economic and sector movements, allowing two stocks to share variation beyond their exposure to the market~\cite{rossAPT1976,famaFrench1993}.
+
+Copulas provide a different way to construct a joint market. They take the marginal distribution of each asset as given and describe how the ranks of different assets move together on the same day~\cite{patton2006,aasCzadoFrigessiBakken2009}. For example, pairing the lowest growth rates of two stocks on the same day increases the frequency of joint losses without changing either stock's sample of growth rates. The correlation between two stocks does not determine how often they fall together in the tails~\cite{embrechtsMcNeilStraumann2002,longinSolnik2001}. The four-asset comparison puts these two approaches on common ground, where each can be judged on stock distributions, correlations and joint losses. The larger panel then asks which shared factors account for the observed dependence across 491 stocks.

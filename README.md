@@ -1,25 +1,12 @@
 # Variance-Corrected Multi-Asset Equity Simulation with Hybrid Hidden Markov Marginals
 
-Code and manuscripts for the study by Abdulrahman Alswaidan and Jeffrey D. Varner,
-Cornell University. The paper corrects the duplicate market variance introduced
-when full-return generators are reused in a single-index model. It compares six
-composition methods, evaluates frozen models on 2025 returns, and tests the
-transfer of SPY jump settings to multi-asset paths.
+The [arXiv manuscript](arxiv-paper/Paper_v1.pdf) uses the CHEME 5660 general factor model to simulate SPY, four economic series, 11 sector factors and growth rates for all 491 stock tickers in the Fall 2026 practicum panel. The [reproduction instructions](code/general-factor/README.md) identify the training data, fitted package sources, original SPY artwork and scripts for the figures and tables. The SPY fit is evaluated separately in 2025 and through November 24, 2026. The four-asset comparison uses both later periods. The full-panel tables report the 491-stock comparison in 2025.
 
-The current manuscript is in [`arxiv-paper/`](arxiv-paper/); the JFDS version is
-in [`jfds-paper/`](jfds-paper/). The existing arXiv record is
-[2603.10202](https://arxiv.org/abs/2603.10202). The repository revision may precede
-its posting as an arXiv replacement.
-
-For the main composition results, follow the ordered commands in
-[`code/downstream-evaluation/README.md`](code/downstream-evaluation/README.md).
-Cached inputs and result summaries are provided as ordinary files. Fitted
-per-asset model archives are regenerated with the pinned Julia environment.
-The script inventory below also covers the original single-asset experiments.
+The [local replacement package](arxiv-paper/REPLACEMENT.md) includes the LaTeX source, figures and a plain-text abstract. The public record is [arXiv:2603.10202](https://arxiv.org/abs/2603.10202).
 
 This material was inspired by [CHEME 5660: Quantitative Finance for Scientists and Engineers](https://varnerlab.github.io/CHEME-5660-Markets-Mayhem-and-Money-Fall-2024/) at Cornell University.
 
-## Repository Structure
+## Historical experiment directories
 
 ```
 .
@@ -37,7 +24,7 @@ This material was inspired by [CHEME 5660: Quantitative Finance for Scientists a
     └── gbm-experiment/             # Geometric Brownian Motion baseline
 ```
 
-## Experiments and Scripts
+## Historical experiments and scripts
 
 ### `code/spy-experiment/` — Core SPY analysis
 
@@ -125,11 +112,11 @@ Propagates the SPY factor path to a 424-asset universe using the Single-Index Mo
 
 ### Key Dependencies
 
-All experiments depend on [`JumpHMM.jl`](https://github.com/varnerlab/JumpHMM.jl), which provides HMM construction (`fit`), jump parameter tuning (`tune`), simulation (`simulate`), decoding (`decode`, `forward_filter`), and validation (`validate`). Market data is loaded via [`VLQuantitativeFinancePackage.jl`](https://github.com/varnerlab/VLQuantitativeFinancePackage.jl). Both are installed automatically by `Include.jl`.
+The historical experiments depend on [`JumpHMM.jl`](https://github.com/varnerlab/JumpHMM.jl), which provides HMM construction (`fit`), jump parameter tuning (`tune`), simulation (`simulate`), decoding (`decode`, `forward_filter`), and validation (`validate`). Market data is loaded via [`VLQuantitativeFinancePackage.jl`](https://github.com/varnerlab/VLQuantitativeFinancePackage.jl). Both are installed automatically by `Include.jl`.
 
 Other notable packages: [`ARCHModels.jl`](https://github.com/s-broda/ARCHModels.jl) (GARCH benchmark), [`HypothesisTests.jl`](https://github.com/JuliaStats/HypothesisTests.jl) (KS/AD tests), [`Distributions.jl`](https://github.com/JuliaStats/Distributions.jl) (Laplace fitting), [`JLD2.jl`](https://github.com/JuliaIO/JLD2.jl) (data serialization), [`Plots.jl`](https://github.com/JuliaPlots/Plots.jl) / [`StatsPlots.jl`](https://github.com/JuliaPlots/StatsPlots.jl) (figures).
 
-## Reproducing Results
+## Reproducing the historical results
 
 Each experiment directory is self-contained with its own `Project.toml` and `Manifest.toml`. Always use `--project=<dir>` or run from inside the directory with `--project=.`. The recommended order:
 
@@ -171,7 +158,7 @@ If you use this code or framework in your research, please cite:
 
 ```bibtex
 @article{alswaidan2026hybrid,
-  title={Hybrid Hidden Markov Model for Modeling Equity Excess Growth Rate Dynamics: A Discrete-State Approach with a Jump-Duration Mechanism},
+  title={Variance-Corrected Multi-Asset Equity Simulation with Hybrid Hidden Markov Marginals},
   author={Alswaidan, Abdulrahman and Varner, Jeffrey},
   year={2026}
 }

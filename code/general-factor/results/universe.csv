@@ -1,0 +1,492 @@
+ticker,sector,first_date,training_returns
+A,Health Care,2016-01-04,2263
+AAPL,Information Technology,2016-01-04,2263
+ABBV,Health Care,2016-01-04,2263
+ABNB,Consumer Discretionary,2020-12-10,1019
+ABT,Health Care,2016-01-04,2263
+ACGL,Financials,2016-01-04,2263
+ACN,Information Technology,2016-01-04,2263
+ADBE,Information Technology,2016-01-04,2263
+ADI,Information Technology,2016-01-04,2263
+ADM,Consumer Staples,2016-01-04,2263
+ADP,Industrials,2016-01-04,2263
+ADSK,Information Technology,2016-01-04,2263
+AEE,Utilities,2016-01-04,2263
+AEP,Utilities,2016-01-04,2263
+AES,Utilities,2016-01-04,2263
+AFL,Financials,2016-01-04,2263
+AIG,Financials,2016-01-04,2263
+AIZ,Financials,2016-01-04,2263
+AJG,Financials,2016-01-04,2263
+AKAM,Information Technology,2016-01-04,2263
+ALB,Materials,2016-01-04,2263
+ALGN,Health Care,2016-01-04,2263
+ALL,Financials,2016-01-04,2263
+ALLE,Industrials,2016-01-04,2263
+AMAT,Information Technology,2016-01-04,2263
+AMCR,Materials,2019-06-11,1399
+AMD,Information Technology,2016-01-04,2263
+AME,Industrials,2016-01-04,2263
+AMGN,Health Care,2016-01-04,2263
+AMP,Financials,2016-01-04,2263
+AMT,Real Estate,2016-01-04,2263
+AMZN,Consumer Discretionary,2016-01-04,2263
+ANET,Information Technology,2016-01-04,2263
+AON,Financials,2016-01-04,2263
+AOS,Industrials,2016-01-04,2263
+APA,Energy,2016-01-04,2263
+APD,Materials,2016-01-04,2263
+APH,Information Technology,2016-01-04,2263
+APO,Financials,2016-01-04,2263
+APP,Information Technology,2021-04-15,934
+APTV,Consumer Discretionary,2017-12-05,1778
+ARE,Real Estate,2016-01-04,2263
+ARES,Financials,2016-01-04,2263
+ATO,Utilities,2016-01-04,2263
+AVGO,Information Technology,2016-01-04,2263
+AVY,Materials,2016-01-04,2263
+AWK,Utilities,2016-01-04,2263
+AXON,Industrials,2016-01-04,2263
+AXP,Financials,2016-01-04,2263
+AZO,Consumer Discretionary,2016-01-04,2263
+BA,Industrials,2016-01-04,2263
+BAC,Financials,2016-01-04,2263
+BALL,Materials,2016-01-04,2263
+BAX,Health Care,2016-01-04,2263
+BBY,Consumer Discretionary,2016-01-04,2263
+BDX,Health Care,2016-01-04,2263
+BEN,Financials,2016-01-04,2263
+BF.B,Consumer Staples,2016-01-04,2263
+BG,Consumer Staples,2016-01-04,2263
+BIIB,Health Care,2016-01-04,2263
+BKNG,Consumer Discretionary,2016-01-04,2263
+BKR,Energy,2017-07-05,1885
+BLDR,Industrials,2016-01-04,2263
+BLK,Financials,2016-01-04,2263
+BMY,Health Care,2016-01-04,2263
+BNY,Financials,2016-01-04,2263
+BR,Industrials,2016-01-04,2263
+BRK.B,Financials,2016-01-04,2263
+BRO,Financials,2016-01-04,2263
+BSX,Health Care,2016-01-04,2263
+BX,Financials,2016-01-04,2263
+BXP,Real Estate,2016-01-04,2263
+C,Financials,2016-01-04,2263
+CAG,Consumer Staples,2016-01-04,2263
+CAH,Health Care,2016-01-04,2263
+CARR,Industrials,2020-04-03,1193
+CASY,Consumer Staples,2016-01-04,2263
+CAT,Industrials,2016-01-04,2263
+CB,Financials,2016-01-04,2263
+CBOE,Financials,2016-01-04,2263
+CBRE,Real Estate,2016-01-04,2263
+CCI,Real Estate,2016-01-04,2263
+CCL,Consumer Discretionary,2016-01-04,2263
+CDNS,Information Technology,2016-01-04,2263
+CDW,Information Technology,2016-01-04,2263
+CEG,Utilities,2022-02-02,731
+CF,Materials,2016-01-04,2263
+CFG,Financials,2016-01-04,2263
+CHD,Consumer Staples,2016-01-04,2263
+CHRW,Industrials,2016-01-04,2263
+CHTR,Communication Services,2016-01-04,2263
+CI,Health Care,2016-01-04,2263
+CIEN,Information Technology,2016-01-04,2263
+CINF,Financials,2016-01-04,2263
+CL,Consumer Staples,2016-01-04,2263
+CLX,Consumer Staples,2016-01-04,2263
+CMCSA,Communication Services,2016-01-04,2263
+CME,Financials,2016-01-04,2263
+CMG,Consumer Discretionary,2016-01-04,2263
+CMI,Industrials,2016-01-04,2263
+CMS,Utilities,2016-01-04,2263
+CNC,Health Care,2016-01-04,2263
+CNP,Utilities,2016-01-04,2263
+COF,Financials,2016-01-04,2263
+COHR,Information Technology,2016-01-04,2263
+COIN,Financials,2021-04-14,935
+COO,Health Care,2016-01-04,2263
+COP,Energy,2016-01-04,2263
+COR,Health Care,2016-01-04,2263
+COST,Consumer Staples,2016-01-04,2263
+CPAY,Financials,2016-01-04,2263
+CPB,Consumer Staples,2016-01-04,2263
+CPRT,Industrials,2016-01-04,2263
+CPT,Real Estate,2016-01-04,2263
+CRH,Materials,2016-01-04,2263
+CRL,Health Care,2016-01-04,2263
+CRM,Information Technology,2016-01-04,2263
+CRWD,Information Technology,2019-06-12,1398
+CSCO,Information Technology,2016-01-04,2263
+CSGP,Real Estate,2016-01-04,2263
+CSX,Industrials,2016-01-04,2263
+CTAS,Industrials,2016-01-04,2263
+CTSH,Information Technology,2016-01-04,2263
+CTVA,Materials,2019-06-03,1405
+CVNA,Consumer Discretionary,2017-04-28,1931
+CVS,Health Care,2016-01-04,2263
+CVX,Energy,2016-01-04,2263
+D,Utilities,2016-01-04,2263
+DAL,Industrials,2016-01-04,2263
+DASH,Consumer Discretionary,2020-12-09,1020
+DD,Materials,2016-01-04,2263
+DDOG,Information Technology,2019-09-19,1329
+DE,Industrials,2016-01-04,2263
+DECK,Consumer Discretionary,2016-01-04,2263
+DELL,Information Technology,2018-12-28,1511
+DG,Consumer Staples,2016-01-04,2263
+DGX,Health Care,2016-01-04,2263
+DHI,Consumer Discretionary,2016-01-04,2263
+DHR,Health Care,2016-01-04,2263
+DIS,Communication Services,2016-01-04,2263
+DLR,Real Estate,2016-01-04,2263
+DLTR,Consumer Staples,2016-01-04,2263
+DOC,Real Estate,2016-01-04,2263
+DOV,Industrials,2016-01-04,2263
+DOW,Materials,2016-01-04,2263
+DPZ,Consumer Discretionary,2016-01-04,2263
+DRI,Consumer Discretionary,2016-01-04,2263
+DTE,Utilities,2016-01-04,2263
+DUK,Utilities,2016-01-04,2263
+DVA,Health Care,2016-01-04,2263
+DVN,Energy,2016-01-04,2263
+DXCM,Health Care,2016-01-04,2263
+EBAY,Consumer Discretionary,2016-01-04,2263
+ECL,Materials,2016-01-04,2263
+ED,Utilities,2016-01-04,2263
+EFX,Industrials,2016-01-04,2263
+EG,Financials,2016-01-04,2263
+EIX,Utilities,2016-01-04,2263
+EL,Consumer Staples,2016-01-04,2263
+ELV,Health Care,2016-01-04,2263
+EME,Industrials,2016-01-04,2263
+EMR,Industrials,2016-01-04,2263
+EOG,Energy,2016-01-04,2263
+EPAM,Information Technology,2016-01-04,2263
+EQIX,Real Estate,2016-01-04,2263
+EQT,Energy,2018-11-13,1541
+ERIE,Financials,2016-01-04,2263
+ES,Utilities,2016-01-04,2263
+ESS,Real Estate,2016-01-04,2263
+ETN,Industrials,2016-01-04,2263
+ETR,Utilities,2016-01-04,2263
+EVRG,Utilities,2018-06-05,1654
+EW,Health Care,2016-01-04,2263
+EXC,Utilities,2016-01-04,2263
+EXE,Energy,2021-02-10,978
+EXPD,Industrials,2016-01-04,2263
+EXPE,Consumer Discretionary,2016-01-04,2263
+EXR,Real Estate,2016-01-04,2263
+F,Consumer Discretionary,2016-01-04,2263
+FANG,Energy,2016-01-04,2263
+FAST,Industrials,2016-01-04,2263
+FCX,Materials,2016-01-04,2263
+FDS,Financials,2016-01-04,2263
+FDX,Industrials,2016-01-04,2263
+FE,Utilities,2016-01-04,2263
+FFIV,Information Technology,2016-01-04,2263
+FICO,Information Technology,2016-01-04,2263
+FIS,Financials,2016-01-04,2263
+FISV,Financials,2016-01-04,2263
+FITB,Financials,2016-01-04,2263
+FIX,Industrials,2016-01-04,2263
+FOX,Communication Services,2016-01-04,2263
+FOXA,Communication Services,2016-01-04,2263
+FRT,Real Estate,2016-01-04,2263
+FSLR,Information Technology,2016-01-04,2263
+FTNT,Information Technology,2016-01-04,2263
+FTV,Industrials,2016-07-05,2137
+GD,Industrials,2016-01-04,2263
+GDDY,Information Technology,2016-01-04,2263
+GE,Industrials,2016-01-04,2263
+GEHC,Health Care,2022-12-15,512
+GEN,Information Technology,2016-01-04,2263
+GILD,Health Care,2016-01-04,2263
+GIS,Consumer Staples,2016-01-04,2263
+GL,Financials,2016-01-04,2263
+GLW,Information Technology,2016-01-04,2263
+GM,Consumer Discretionary,2016-01-04,2263
+GNRC,Industrials,2016-01-04,2263
+GOOG,Communication Services,2016-01-04,2263
+GOOGL,Communication Services,2016-01-04,2263
+GPC,Consumer Discretionary,2016-01-04,2263
+GPN,Financials,2016-01-04,2263
+GRMN,Consumer Discretionary,2016-01-04,2263
+GS,Financials,2016-01-04,2263
+GWW,Industrials,2016-01-04,2263
+HAL,Energy,2016-01-04,2263
+HAS,Consumer Discretionary,2016-01-04,2263
+HBAN,Financials,2016-01-04,2263
+HCA,Health Care,2016-01-04,2263
+HD,Consumer Discretionary,2016-01-04,2263
+HIG,Financials,2016-01-04,2263
+HII,Industrials,2016-01-04,2263
+HLT,Consumer Discretionary,2016-01-04,2263
+HON,Industrials,2016-01-04,2263
+HOOD,Financials,2021-07-29,861
+HPE,Information Technology,2016-01-04,2263
+HPQ,Information Technology,2016-01-04,2263
+HRL,Consumer Staples,2016-01-04,2263
+HSIC,Health Care,2016-01-04,2263
+HST,Real Estate,2016-01-04,2263
+HSY,Consumer Staples,2016-01-04,2263
+HUBB,Industrials,2016-01-04,2263
+HUM,Health Care,2016-01-04,2263
+HWM,Industrials,2020-04-01,1195
+IBKR,Financials,2016-01-04,2263
+IBM,Information Technology,2016-01-04,2263
+ICE,Financials,2016-01-04,2263
+IDXX,Health Care,2016-01-04,2263
+IEX,Industrials,2016-01-04,2263
+IFF,Materials,2016-01-04,2263
+INCY,Health Care,2016-01-04,2263
+INTC,Information Technology,2016-01-04,2263
+INTU,Information Technology,2016-01-04,2263
+INVH,Real Estate,2017-02-01,1991
+IP,Materials,2016-01-04,2263
+IQV,Health Care,2016-01-04,2263
+IR,Industrials,2017-05-12,1921
+IRM,Real Estate,2016-01-04,2263
+ISRG,Health Care,2016-01-04,2263
+IT,Information Technology,2016-01-04,2263
+ITW,Industrials,2016-01-04,2263
+IVZ,Financials,2016-01-04,2263
+J,Industrials,2016-01-04,2263
+JBHT,Industrials,2016-01-04,2263
+JBL,Information Technology,2016-01-04,2263
+JCI,Industrials,2016-01-04,2263
+JKHY,Financials,2016-01-04,2263
+JNJ,Health Care,2016-01-04,2263
+JPM,Financials,2016-01-04,2263
+KDP,Consumer Staples,2016-01-04,2263
+KEY,Financials,2016-01-04,2263
+KEYS,Information Technology,2016-01-04,2263
+KHC,Consumer Staples,2016-01-04,2263
+KIM,Real Estate,2016-01-04,2263
+KKR,Financials,2016-01-04,2263
+KLAC,Information Technology,2016-01-04,2263
+KMB,Consumer Staples,2016-01-04,2263
+KMI,Energy,2016-01-04,2263
+KO,Consumer Staples,2016-01-04,2263
+KR,Consumer Staples,2016-01-04,2263
+L,Financials,2016-01-04,2263
+LDOS,Industrials,2016-01-04,2263
+LEN,Consumer Discretionary,2016-01-04,2263
+LH,Health Care,2016-01-04,2263
+LHX,Industrials,2016-01-04,2263
+LII,Industrials,2016-01-04,2263
+LIN,Materials,2018-10-31,1550
+LITE,Information Technology,2016-01-04,2263
+LLY,Health Care,2016-01-04,2263
+LMT,Industrials,2016-01-04,2263
+LNT,Utilities,2016-01-04,2263
+LOW,Consumer Discretionary,2016-01-04,2263
+LRCX,Information Technology,2016-01-04,2263
+LULU,Consumer Discretionary,2016-01-04,2263
+LUV,Industrials,2016-01-04,2263
+LVS,Consumer Discretionary,2016-01-04,2263
+LYB,Materials,2016-01-04,2263
+LYV,Communication Services,2016-01-04,2263
+MA,Financials,2016-01-04,2263
+MAA,Real Estate,2016-01-04,2263
+MAR,Consumer Discretionary,2016-01-04,2263
+MAS,Industrials,2016-01-04,2263
+MCD,Consumer Discretionary,2016-01-04,2263
+MCHP,Information Technology,2016-01-04,2263
+MCK,Health Care,2016-01-04,2263
+MCO,Financials,2016-01-04,2263
+MDLZ,Consumer Staples,2016-01-04,2263
+MDT,Health Care,2016-01-04,2263
+MET,Financials,2016-01-04,2263
+META,Communication Services,2016-01-04,2263
+MGM,Consumer Discretionary,2016-01-04,2263
+MKC,Consumer Staples,2016-01-04,2263
+MLM,Materials,2016-01-04,2263
+MMM,Industrials,2016-01-04,2263
+MNST,Consumer Staples,2016-01-04,2263
+MO,Consumer Staples,2016-01-04,2263
+MOS,Materials,2016-01-04,2263
+MPC,Energy,2016-01-04,2263
+MPWR,Information Technology,2016-01-04,2263
+MRK,Health Care,2016-01-04,2263
+MRNA,Health Care,2018-12-07,1525
+MRSH,Financials,2016-01-04,2263
+MS,Financials,2016-01-04,2263
+MSCI,Financials,2016-01-04,2263
+MSFT,Information Technology,2016-01-04,2263
+MSI,Information Technology,2016-01-04,2263
+MTB,Financials,2016-01-04,2263
+MTD,Health Care,2016-01-04,2263
+MU,Information Technology,2016-01-04,2263
+NCLH,Consumer Discretionary,2016-01-04,2263
+NDAQ,Financials,2016-01-04,2263
+NDSN,Industrials,2016-01-04,2263
+NEE,Utilities,2016-01-04,2263
+NEM,Materials,2016-01-04,2263
+NFLX,Communication Services,2016-01-04,2263
+NI,Utilities,2016-01-04,2263
+NKE,Consumer Discretionary,2016-01-04,2263
+NOC,Industrials,2016-01-04,2263
+NOW,Information Technology,2016-01-04,2263
+NRG,Utilities,2016-01-04,2263
+NSC,Industrials,2016-01-04,2263
+NTAP,Information Technology,2016-01-04,2263
+NTRS,Financials,2016-01-04,2263
+NUE,Materials,2016-01-04,2263
+NVDA,Information Technology,2016-01-04,2263
+NVR,Consumer Discretionary,2016-01-04,2263
+NWS,Communication Services,2016-01-04,2263
+NWSA,Communication Services,2016-01-04,2263
+NXPI,Information Technology,2016-01-04,2263
+O,Real Estate,2016-01-04,2263
+ODFL,Industrials,2016-01-04,2263
+OKE,Energy,2016-01-04,2263
+OMC,Communication Services,2016-01-04,2263
+ON,Information Technology,2016-01-04,2263
+ORCL,Information Technology,2016-01-04,2263
+ORLY,Consumer Discretionary,2016-01-04,2263
+OTIS,Industrials,2020-04-03,1193
+OXY,Energy,2016-01-04,2263
+PANW,Information Technology,2016-01-04,2263
+PAYX,Industrials,2016-01-04,2263
+PCAR,Industrials,2016-01-04,2263
+PCG,Utilities,2016-01-04,2263
+PEG,Utilities,2016-01-04,2263
+PEP,Consumer Staples,2016-01-04,2263
+PFE,Health Care,2016-01-04,2263
+PFG,Financials,2016-01-04,2263
+PG,Consumer Staples,2016-01-04,2263
+PGR,Financials,2016-01-04,2263
+PH,Industrials,2016-01-04,2263
+PHM,Consumer Discretionary,2016-01-04,2263
+PKG,Materials,2016-01-04,2263
+PLD,Real Estate,2016-01-04,2263
+PLTR,Information Technology,2020-09-30,1069
+PM,Consumer Staples,2016-01-04,2263
+PNC,Financials,2016-01-04,2263
+PNR,Industrials,2016-01-04,2263
+PNW,Utilities,2016-01-04,2263
+PODD,Health Care,2016-01-04,2263
+POOL,Consumer Discretionary,2016-01-04,2263
+PPG,Materials,2016-01-04,2263
+PPL,Utilities,2016-01-04,2263
+PRU,Financials,2016-01-04,2263
+PSA,Real Estate,2016-01-04,2263
+PSX,Energy,2016-01-04,2263
+PTC,Information Technology,2016-01-04,2263
+PWR,Industrials,2016-01-04,2263
+PYPL,Financials,2016-01-04,2263
+QCOM,Information Technology,2016-01-04,2263
+RCL,Consumer Discretionary,2016-01-04,2263
+REG,Real Estate,2016-01-04,2263
+REGN,Health Care,2016-01-04,2263
+RF,Financials,2016-01-04,2263
+RJF,Financials,2016-01-04,2263
+RL,Consumer Discretionary,2016-01-04,2263
+RMD,Health Care,2016-01-04,2263
+ROK,Industrials,2016-01-04,2263
+ROL,Industrials,2016-01-04,2263
+ROP,Information Technology,2016-01-04,2263
+ROST,Consumer Discretionary,2016-01-04,2263
+RSG,Industrials,2016-01-04,2263
+RTX,Industrials,2020-04-03,1193
+RVTY,Health Care,2016-01-04,2263
+SBAC,Real Estate,2016-01-04,2263
+SBUX,Consumer Discretionary,2016-01-04,2263
+SCHW,Financials,2016-01-04,2263
+SHW,Materials,2016-01-04,2263
+SJM,Consumer Staples,2016-01-04,2263
+SLB,Energy,2016-01-04,2263
+SMCI,Information Technology,2016-01-04,2263
+SNA,Industrials,2016-01-04,2263
+SNPS,Information Technology,2016-01-04,2263
+SO,Utilities,2016-01-04,2263
+SPG,Real Estate,2016-01-04,2263
+SPGI,Financials,2016-01-04,2263
+SRE,Utilities,2016-01-04,2263
+STE,Health Care,2016-01-04,2263
+STLD,Materials,2016-01-04,2263
+STT,Financials,2016-01-04,2263
+STX,Information Technology,2016-01-04,2263
+STZ,Consumer Staples,2016-01-04,2263
+SW,Materials,2016-05-16,2171
+SWK,Industrials,2016-01-04,2263
+SWKS,Information Technology,2016-01-04,2263
+SYF,Financials,2016-01-04,2263
+SYK,Health Care,2016-01-04,2263
+SYY,Consumer Staples,2016-01-04,2263
+T,Communication Services,2016-01-04,2263
+TAP,Consumer Staples,2016-01-04,2263
+TDG,Industrials,2016-01-04,2263
+TDY,Information Technology,2016-01-04,2263
+TECH,Health Care,2016-01-04,2263
+TEL,Information Technology,2016-01-04,2263
+TER,Information Technology,2016-01-04,2263
+TFC,Financials,2016-01-04,2263
+TGT,Consumer Staples,2016-01-04,2263
+TJX,Consumer Discretionary,2016-01-04,2263
+TKO,Communication Services,2016-01-04,2263
+TMO,Health Care,2016-01-04,2263
+TMUS,Communication Services,2016-01-04,2263
+TPL,Energy,2016-01-04,2263
+TPR,Consumer Discretionary,2016-01-04,2263
+TRGP,Energy,2016-01-04,2263
+TRMB,Information Technology,2016-01-04,2263
+TROW,Financials,2016-01-04,2263
+TRV,Financials,2016-01-04,2263
+TSCO,Consumer Discretionary,2016-01-04,2263
+TSLA,Consumer Discretionary,2016-01-04,2263
+TSN,Consumer Staples,2016-01-04,2263
+TT,Industrials,2016-01-04,2263
+TTD,Communication Services,2016-09-21,2082
+TTWO,Communication Services,2016-01-04,2263
+TXN,Information Technology,2016-01-04,2263
+TXT,Industrials,2016-01-04,2263
+TYL,Information Technology,2016-01-04,2263
+UAL,Industrials,2016-01-04,2263
+UBER,Industrials,2019-05-10,1420
+UDR,Real Estate,2016-01-04,2263
+UHS,Health Care,2016-01-04,2263
+ULTA,Consumer Discretionary,2016-01-04,2263
+UNH,Health Care,2016-01-04,2263
+UNP,Industrials,2016-01-04,2263
+UPS,Industrials,2016-01-04,2263
+URI,Industrials,2016-01-04,2263
+USB,Financials,2016-01-04,2263
+V,Financials,2016-01-04,2263
+VEEV,Health Care,2016-01-04,2263
+VICI,Real Estate,2018-02-01,1739
+VLO,Energy,2016-01-04,2263
+VMC,Materials,2016-01-04,2263
+VRSK,Industrials,2016-01-04,2263
+VRSN,Information Technology,2016-01-04,2263
+VRT,Industrials,2018-07-30,1616
+VRTX,Health Care,2016-01-04,2263
+VST,Utilities,2017-05-10,1923
+VTR,Real Estate,2016-01-04,2263
+VTRS,Health Care,2020-11-12,1038
+VZ,Communication Services,2016-01-04,2263
+WAB,Industrials,2016-01-04,2263
+WAT,Health Care,2016-01-04,2263
+WDAY,Information Technology,2016-01-04,2263
+WDC,Information Technology,2016-01-04,2263
+WEC,Utilities,2016-01-04,2263
+WELL,Real Estate,2016-01-04,2263
+WFC,Financials,2016-01-04,2263
+WM,Industrials,2016-01-04,2263
+WMB,Energy,2016-01-04,2263
+WMT,Consumer Staples,2016-01-04,2263
+WRB,Financials,2016-01-04,2263
+WSM,Consumer Discretionary,2016-01-04,2263
+WST,Health Care,2016-01-04,2263
+WTW,Financials,2016-01-05,2262
+WY,Real Estate,2016-01-04,2263
+WYNN,Consumer Discretionary,2016-01-04,2263
+XEL,Utilities,2016-01-04,2263
+XOM,Energy,2016-01-04,2263
+XYL,Industrials,2016-01-04,2263
+XYZ,Financials,2016-01-04,2263
+YUM,Consumer Discretionary,2016-01-04,2263
+ZBH,Health Care,2016-01-04,2263
+ZBRA,Information Technology,2016-01-04,2263
+ZTS,Health Care,2016-01-04,2263

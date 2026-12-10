@@ -1,0 +1,2 @@
+epsilon,duration,candidates,scored,acf_loss,tail_mse,joint_loss,mean_excess
+0.0001,130.0,100,26,0.4222564162317005,10.002156694272436,2.422687755086188,9.206137229732123

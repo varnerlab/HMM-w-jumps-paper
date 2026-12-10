@@ -1,0 +1,35 @@
+across_pairs = 107081
+complete_training_histories = 455
+holdout_days = 249
+julia = "1.12.7"
+min_training_returns = 512
+replications = 40
+sectors = 11
+single_asset_paths_per_group = 100
+stocks = 491
+training_days = 2263
+within_pairs = 13214
+
+[input_sha256]
+"fred-levels-2014-2024.csv" = "8ccf05604616beadbe4a9b664d49093f6d0d32a044a382d0bc8928ec1cf00db7"
+"prices.jld2" = "9b446e623ab72ea71e53d18b086c1be743f7e1f62a0069a9b2179ed5a7585377"
+"universe.csv" = "31cb31fb09f7a2e0ccf1201e745e96ef25b89f9612e06ac055459f3623c7ec91"
+
+[package_sha256]
+"Copula.jl" = "99e058309cffee147df82f38ae34e26a19ea3f78e07fb35810a56b2b00612d06"
+"Decode.jl" = "0002922f44a9defda2d3548ea7deb6a3bba45203429680bbd3aaa7fd5ce8193f"
+"EpisodeScore.jl" = "c6fa2207939163f0e6162993aa9ca39739b7cea8336e527616a564312b798c8f"
+"Estimate.jl" = "2077dcc4bd35099ea47c688e961c6e04a060063f0b6348bac91cf2d340834cd4"
+"Factory.jl" = "e8ba608193f2586a4ac5f69c32e59c9256dac191360ceff799256cc52871a644"
+"Finance.jl" = "648d13152383f210c9eb124589530ba1da29c955c6d2e767a20b3b568da6f317"
+"GeneralFactor.jl" = "3eb1b78de1b76b769f1003a1a1521decff7d21477bacb3627d124c8811dddbf0"
+"Include.jl" = "4de5e60a8e2414d3399dd7566f20f12bdd5f157485969398d015e9f8b0191ab6"
+"JumpHMM.jl" = "788de0c5b371da83f82326638474f00c9a2e99f35e005e8d9433983ddb02b3fd"
+"Portfolio.jl" = "964798ff999cfa22beeae7a1a97f0422c4440c051e45f19621acc98d65cdfc5c"
+"SectorFactor.jl" = "b0021f3028a6d97b0d19535623b5ab7c09efb09561529d1fdd4259a39796f39e"
+"Simulate.jl" = "1ea9d1b7aabf74f5a637e57b7b19668fb2999c68cbcd4aef503c3476889c7367"
+"SingleIndex.jl" = "80cf0a7421468f93c844ec3d176b2b2becfb6d8bf9e5860f44a92dec1586586a"
+"Tune.jl" = "791ce663bdf31c4220422edfc22823376d34bbcf17c6d63945aaf70d1924b064"
+"Types.jl" = "7c20384522f27ec89d6d827e66a6085fe165640430da6fd78456db59bc70f050"
+"Validate.jl" = "8911b13daa1c41a51335bdbd49e781d904043e7efe9c8a86f382a328f788a89d"
+"Vine.jl" = "b5fb96aa19df52360c91fa9f270cfc45a7b1fc80d48f9226ec2ccb47d3f421b7"

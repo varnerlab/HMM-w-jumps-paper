@@ -1,0 +1,35 @@
+\begin{table}[H]\centering
+\caption{\textbf{Distribution and serial dependence of observed SPY growth rates.} The observed columns use 2,263 daily growth rates in 2016--2024, 249 in 2025 and 225 through November 24, 2026. Gaussian and Laplace columns give the population moments and first percentiles of independent draws from maximum-likelihood fits to the training data. Volatility is the annualized standard deviation of the daily log price change, in percent. The final three rows give the Jarque--Bera normality statistic and the Ljung--Box statistics through lag 20 for signed and absolute growth rates, with reference $p$-values in parentheses.}\label{tab:observed}
+\small\setlength{\tabcolsep}{4pt}\input{sections/general-factor/observed-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{How closely do eight generators reproduce SPY growth rates and volatility clustering?} Each model supplied 100 paths per period, all of which entered the comparison. HMM-NJ and HMM-WJ use the same 100-state model with jumps disabled or enabled, respectively. HMM-WJ uses $\epsilon=0.000402$ and $\lambda=94.3$ days. The other columns give historical resampling, independent Gaussian and Laplace draws, Gaussian GARCH(1,1), a gated recurrent unit (GRU) and an eight-state semi-Markov model. Excess kurtosis is the mean of the 100 pathwise estimates. For each path, clustering error is the mean absolute gap between simulated and observed autocorrelations of absolute growth rates at lags 1--25. The table gives the median and the 10th and 90th percentiles of that error. Wasserstein and Kolmogorov--Smirnov (KS) distances are also path medians. Smaller errors and distances indicate closer agreement with SPY.}\label{tab:benchmarks}
+\footnotesize\setlength{\tabcolsep}{2.8pt}\input{sections/general-factor/benchmarks-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Dependence among SPY, NVIDIA, Johnson \& Johnson and JPMorgan Chase.} Each model was fitted on 2016--2024 growth rates. Each model column gives the median over 40 simulations matched to the number of daily growth rates in each period (2,263 in training, 249 in 2025 and 225 through November 24, 2026). Correlation error is the mean absolute difference between simulated and observed correlations across the six asset pairs. For each stock we measured the largest gap between its simulated and observed cumulative growth-rate distributions. The stock Kolmogorov--Smirnov (KS) distance is the mean of those three gaps. Joint losses are the percentage of pair-days when both assets' growth rates fell below their respective fifth percentiles.}\label{tab:four-assets}
+\small\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.15}\vspace{.5\baselineskip}
+\input{sections/general-factor/four-rows}
+\par\medskip
+\begin{minipage}{\linewidth}\small
+The two single-index models share the same simulated SPY path and differ in their stock residuals. One resamples historical residuals and the other generates residuals with a fitted jump model. The general factor model retains the fitted residual generators and adds four economic and 11 sector factors. Within each replication the three copulas use the same growth rates for each asset, assigning them to days according to their simulated ranks.
+\end{minipage}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Stock correlations, growth-rate distributions and variances across 491 stocks.} Both single-index models use the same simulated SPY path. One resamples stock residuals and the other fits a jump model to them. The general factor model adds four economic and 11 sector factors and simulates stock residuals with a jump model. Each model generated 40 joint markets per period.}\label{tab:fidelity}
+\small\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.15}\vspace{.5\baselineskip}
+\input{sections/general-factor/fidelity-rows}
+\par\medskip
+\begin{minipage}{\linewidth}\small
+Correlation error is the mean absolute difference between simulated and observed correlations over the 120,295 stock pairs, evaluated on each pair's shared dates and reported as the median over simulations. For each stock we took the median Kolmogorov--Smirnov (KS) distance and the median ratio of simulated to observed variance over simulations. The percentiles in the table summarize those stock-level values. Smaller errors and distances indicate a closer fit. A variance ratio of one matches the observed variance.
+\end{minipage}
+\end{table}

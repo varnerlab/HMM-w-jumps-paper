@@ -1,0 +1,109 @@
+\clearpage
+\section{Settings for the benchmark simulations}\label{app:benchmark}
+We used one conditional-variance benchmark and one empirical-duration benchmark to distinguish two ways in which a large move can influence subsequent observations. For Gaussian GARCH(1,1) we converted annualized growth rates to one-day log price changes in percentage points, $100\,\Delta t\,g_t$. Writing $e_t$ for the deviation from the fitted constant mean, the conditional variance was $h_t=\omega+\alpha e_{t-1}^2+\beta h_{t-1}$. Gaussian conditional likelihood gave $\omega=0.0367$, $\alpha=0.1884$ and $\beta=0.7845$ under the constraints $\omega>0$, $\alpha,\beta\geq0$ and $\alpha+\beta<1$. To allow the simulated variance to approach its fitted dynamics, we initialized it at $\omega/(1-\alpha-\beta)$ and discarded the first 1,000 days. Dividing subsequent daily percentage changes by $100\,\Delta t$ recovered growth rates in the units of the other generators. For the eight-state semi-Markov benchmark we labeled the training series by Laplace quantiles and fitted state-specific Student-$t$ emissions with five degrees of freedom. We drew the initial state according to its historical frequency. At each visit we sampled the duration and the next destination independently from the observed completed run lengths and exits for the current state, excluding the right-censored final run. Thus the duration applied to one state throughout a visit.
+
+The recurrent benchmark learned how the distribution of the next observation depended on its recent history. A gated recurrent unit with two layers of 64 hidden units predicted a Gaussian mean and log variance from 50 consecutive growth rates. We standardized the training observations using their mean and standard deviation, fitted the next observation by Gaussian likelihood using Adam with an initial learning rate of 0.001 and minibatches of 256, and retained the weights with the lowest monitored training loss within the 200-epoch budget. A simulation began with a randomly chosen 50-day training window. After drawing the next growth rate from the predicted distribution we advanced the window by one day, so subsequent predictions depended increasingly on the generator's own history.
+
+We used three copula specifications to examine cross-asset dependence under identical marginal draws. For each of SPY, NVDA, JNJ and JPM, we ranked the training growth rates and divided the ranks by one plus the number of observations. The Gaussian and Student-$t$ copulas used the correlation matrix of these rank scores, adjusted to a valid correlation matrix for simulation. For the Student-$t$ copula we maximized the fitted copula log likelihood over ten candidate degrees of freedom from 3 to 30. The vine decomposed the joint law into successive pairs, ordering the assets by their summed absolute Kendall rank correlations. At each edge we fitted Gaussian, Student-$t$, Clayton, Gumbel and Frank candidates and selected the family with the smallest Akaike information criterion~\cite{aasCzadoFrigessiBakken2009}.
+
+The dependence comparison held each asset's sample of growth rates fixed across the three copulas. Within a replication we drew one jump-enabled marginal path per asset, sorted its growth rates and reassigned them to trading days in the order of that copula's simulated ranks. Thus the worst daily loss for NVIDIA had exactly the same size in all three markets, although its date and JPMorgan Chase's loss or gain on that date could differ. Reordering preserves every marginal order statistic, including the KS distance to observed growth rates, while potentially changing both serial dependence and the frequency of simultaneous losses. For comparison we took the same four assets from each joint factor simulation, using the simulated market factor as SPY.
+
+\clearpage
+\section*{Supplementary tables}
+\setcounter{table}{0}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theHtable}{supp.\arabic{table}}
+
+\begin{table}[H]\centering
+\caption{\textbf{SPY controls for state count, episodes and emission distribution.} The upper panel varies the number of ordinary states and assigns five percent of the states at each end to the tails. O denotes jumps disabled and E denotes the episode model. The lower panel holds the state count at 100. The two episode rows use identical simulated state sequences and differ only in their growth-rate draws. The episode rows use the SPY settings fitted jointly to clustering and excess kurtosis ($\epsilon=0.000402$, $\lambda=94.3$ days). Each row summarizes 100 paths per group and horizon. KS is the Kolmogorov--Smirnov distance, $W_1$ is the Wasserstein distance in yr$^{-1}$, and clustering error averages the absolute gaps in the autocorrelation function (ACF) of absolute growth rates at lags 1--25. The kurtosis columns give the arithmetic mean of pathwise excess kurtosis. Other entries give medians or the stated range.}\label{tab:resolution}
+\small\setlength{\tabcolsep}{3.5pt}
+\textbf{Number of states}\par\smallskip
+\input{sections/general-factor/resolution-rows}\par\bigskip
+\textbf{Episode and emission controls at 100 states}\par\smallskip
+\input{sections/general-factor/spy-controls-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Direct single-stock fits for NVIDIA, Johnson \& Johnson and JPMorgan Chase.} The upper panel describes the observed growth rates of the three stocks, with annualized volatility in percent and lag-one correlation of absolute growth rates. The lower panel compares each generator with its own stock. Each ticker had its own fitted 100-state generator, using its own 2016--2024 growth rates and the SPY settings fitted jointly to clustering and excess kurtosis ($\epsilon=0.000402$, $\lambda=94.3$ days). At each horizon, simulated excess kurtosis is the mean over 100 paths per group. Distances and clustering errors are path medians. Jumps are disabled in the ordinary group, and every path in the episode group contains at least one forced day. Observed and simulated kurtosis columns give excess kurtosis. KS is the Kolmogorov--Smirnov distance. ACF error is the mean absolute error over lags 1--25 in the autocorrelation of absolute growth rates.}\label{tab:tickers}
+\small\setlength{\tabcolsep}{3pt}
+\textbf{Observed growth rates}\par\smallskip
+\input{sections/general-factor/observed-stocks-rows}\par\bigskip
+\textbf{Single-stock simulations}\par\smallskip
+\input{sections/general-factor/tickers-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{SPY paths without jumps and paths with a realized episode under the 2016--2024 fit.} Each simulated row summarizes 100 paths. Ordinary paths have jumps disabled. Each path in an episode row contains at least one forced day. Kept/drawn gives the number retained and the total number of candidates. The upper panel summarizes the 2,263-day paths plotted in Figs.~\ref{fig:spy-ordinary} and~\ref{fig:spy-episodes}. It gives mean pathwise correlations of absolute growth rates at three lags, mean excess kurtosis and the mean ratio of simulated to observed standard deviation. The fitted trigger probability is 0.000402 and the sensitivity run uses ten times that value, both at $\lambda=94.3$ days. The lower panel uses the fitted trigger probability at three horizons. It reports mean pathwise excess kurtosis and medians for the other simulated statistics. Volatility is annualized, the first percentile is in yr$^{-1}$, and persistence is the lag-one Pearson correlation of the lagged absolute growth rates.}\label{tab:market}
+\small\setlength{\tabcolsep}{4pt}
+\textbf{2016--2024 training paths at two trigger probabilities}\par\smallskip
+\input{sections/general-factor/lecture-rows}\par\bigskip
+\textbf{Fitted episode settings at each observed horizon}\par\smallskip
+\input{sections/general-factor/market-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Sector contributions and single-index regressions for 491 stocks.} Panel A summarizes fitted variation across the full panel. Panel B gives sector medians of the fraction of 2016--2024 stock growth-rate variance explained ($R^2$). Gain is the median within-stock increase in percentage points (pp) from adding the next factor block. Panel B reports the gain from adding the four economic series. The full fit includes 11 sector factors. Panel C summarizes the regressions on SPY alone. The intercept is in yr$^{-1}$ and the market loading is dimensionless. The 2025 row applies the 2016--2024 intercept and market loading to observed 2025 SPY growth rates. A negative $R^2$ means that those estimates produced more squared error than using the stock's own 2025 mean.}\label{tab:sectors}
+\small\setlength{\tabcolsep}{4pt}
+\textbf{A. Explained variance across 491 stocks}\par\smallskip
+\input{sections/general-factor/fits-rows}\par\bigskip
+\textbf{B. Explained variance by sector}\par\smallskip
+\input{sections/general-factor/sectors-rows}\par\bigskip
+\textbf{C. Single-index coefficients and fit across stocks}\par\smallskip
+\input{sections/general-factor/single-index-fits-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Sensitivity of the fitted SPY settings to tail tolerance and simulation draws.} The upper panel gives the smallest clustering error found at each allowed percentage discrepancy in training excess kurtosis (11.82), using 400 paths per setting. The lower panel compares independent simulations at the settings selected by the 10\% rule from the grid and the combined grid and Pareto Optimal Ensemble Techniques search. The first three numerical columns use statistics averaged over 1,000 paths before taking absolute differences. The final columns give the range of tail gaps over ten batches of 100 paths and the number of batches with a gap at or below 1.18. Each batch used the same seed across settings and a different seed from every other batch.}\label{tab:calibration}
+\small\setlength{\tabcolsep}{3pt}
+\textbf{Changing the allowed tail gap}\par\smallskip
+\input{sections/general-factor/calibration-rows}\par\bigskip
+\textbf{Independent batches at the 10\% settings}\par\smallskip
+\input{sections/general-factor/clustering-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Historical comparison of excess kurtosis in the original SPY examples fitted on 2014--2024 prices.} The first example~\cite{cheme5660spyexample} generated 200 paths with jumps disabled and 200 with jumps enabled. Of the enabled paths, 54 contained at least one realized episode. The second example~\cite{cheme5660spyoos} used later prices and sampled until it had 200 enabled paths in each episode group. It also drew 200 paths with jumps disabled. In both examples, $\epsilon=10^{-4}$ and $\lambda=100$ days when jumps are enabled. Dates are the first and last closing prices in the observed series. Simulated entries are arithmetic means of the pathwise excess kurtosis of signed growth rates. Supplementary Table~\ref{tab:market} gives the corresponding 100-path comparisons for the 2016--2024 fit used in this paper.}\label{tab:source-kurtosis}
+\small\input{sections/general-factor/source-kurtosis-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Effect of episode duration at a fixed trigger probability.} We held $\epsilon=0.0003$, the trigger probability of the grid choice at 10\% tolerance, and varied the mean duration $\lambda$ in trading days. Each row retains all 400 training-length draws. Lag 5 and Lag 25 give ensemble mean correlations of absolute growth rates. Excess kurtosis is the mean of the pathwise estimates on signed growth rates. SPY had correlations of 0.371 and 0.162 at those lags and excess kurtosis of 11.82. The final columns give the two errors in Eq.~\eqref{eq:episode-tuning}.}\label{tab:clustering}
+\small\input{sections/general-factor/duration-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Which shared factors recover dependence and joint losses?} Within and Across are mean correlations of distinct stocks in the same and different sectors, respectively. Pair error averages absolute correlation errors over all pairs. Joint loss is the percentage of available pair-days when both stocks fall below their own fifth percentiles in the series being scored. Simulated entries are medians over 40 joint markets. All models include SPY and modeled stock residuals. Direct draws use independent generators for the original factors. Mixed draws use the fitted Cholesky transformation. General includes both economic and sector factors with mixing.}\label{tab:dependence}
+\small\input{sections/general-factor/dependence-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Volatility of the mean stock growth rate and behavior of individual stocks.} Volatility is $100\,\mathrm{sd}(\bar g_t)/\sqrt{252}$ percent, where $\bar g_t$ is the mean growth rate across available stocks on day $t$. Stock excess kurtosis and the lag-one correlation of absolute growth rates are medians across 491 stocks within each market. Simulated entries are medians across 40 markets at the observed horizon. All specifications include SPY and modeled stock residuals. General includes all four economic series and all 11 sector factors with mixing.}\label{tab:assets}
+\small\input{sections/general-factor/asset-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Choosing SPY episode settings for volatility clustering and fat tails.} The upper panel compares training estimates from 400 paths per setting. Clustering error measures the mean absolute difference between observed and ensemble mean correlations of absolute growth rates across lags 1--25. Tail gap is the absolute difference between the observed excess kurtosis (11.82) and the mean pathwise excess kurtosis of signed growth rates. Grid and combined grid/POETs choices minimize clustering error subject to a tail gap of at most 10\% of the observed value. The lower panel counts paths containing an episode and gives both errors on 100 fresh draws per period at the selected setting. Table~\ref{tab:benchmarks} reports the observed and simulated excess kurtosis for these draws.}\label{tab:joint-fit}
+\small\setlength{\tabcolsep}{3.4pt}
+\textbf{Training estimates for the two objectives}\par\smallskip
+\input{sections/general-factor/joint-frontier-rows}\par\bigskip
+\textbf{Performance at the observed horizon}\par\smallskip
+\input{sections/general-factor/joint-periods-rows}
+\end{table}

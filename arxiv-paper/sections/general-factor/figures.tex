@@ -1,0 +1,56 @@
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{figs/main/Fig01-Empirical-Motivation.pdf}
+\caption{\textbf{Historical illustration of the stylized facts of SPY daily excess growth rates, 2014--2024.} The September 2026 version of this paper used daily volume-weighted average prices and subtracted an annual risk-free rate of $4.3\%$. (a) The observed growth rates cluster more tightly around the center than the fitted Gaussian density. The Laplace fit also has a sharp central peak. (b) The outer quantiles of the standardized data depart from the Gaussian reference. (c,d) Autocorrelations through 252 trading days are small at most lags for signed growth rates and persist at longer lags for their absolute values. Dashed lines give approximate pointwise 95\% white-noise bounds.}\label{fig:spy-facts}
+\end{figure}
+
+\clearpage
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{figs/single-asset/Fig-L13a-JumpHMM-Schematic.pdf}
+\caption{\textbf{Ordinary transitions and jump episodes in the single-asset generator.} States run from low to high growth rates. On an ordinary day the model can move to any state assigned positive probability in the current row of $\hat P$. The central jump box gives the trigger probability $\epsilon$ and Poisson duration with mean $\lambda$. On every forced day the red and blue arrows select the lower or upper tail, respectively. The bell curves denote the state-specific Student-$t$ emissions. The schematic uses $\mu_k$, $\sigma_k$ and $p_{\mathrm{neg}}$ for the location $m_k$, scale $d_k$ and lower-tail probability $p_-$ used in the model. Reproduced from CHEME 5660 lecture L13a~\cite{cheme5660factor}.}\label{fig:spy-schematic}
+\end{figure}
+
+\clearpage
+
+\newcommand{\spypanel}[2]{%
+  \noindent\begin{minipage}[t]{.04\linewidth}\vspace{0pt}\sffamily\bfseries #1\end{minipage}%
+  \begin{minipage}[t]{.96\linewidth}\vspace{0pt}\centering
+    #2%
+  \end{minipage}\par}
+
+\begin{figure}[H]\centering
+\spypanel{A}{\includegraphics[trim=-3.282bp 2bp -0.153bp 4bp,clip,width=\linewidth]{figs/single-asset/L13a-no-jumps-density.pdf}}\smallskip
+\spypanel{B}{\includegraphics[trim=4.489bp 2bp -0.042bp 4bp,clip,width=\linewidth]{figs/single-asset/L13a-no-jumps-raw-acf.pdf}}\smallskip
+\spypanel{C}{\includegraphics[trim=-9.382bp 2bp -0.240bp 4bp,clip,width=\linewidth]{figs/single-asset/L13a-no-jumps-absolute-acf.pdf}}
+\caption{\textbf{SPY growth rates on 100 paths generated without jumps.} Navy denotes the 2,263 daily growth rates from adjusted SPY closing prices in 2016--2024. (A) Each light-blue curve gives the density on one simulated path. (B,C) Navy bars give the observed autocorrelations of signed growth rates (B) and absolute growth rates (C) through 252 trading days. The light-blue line and shading give the mean and pointwise 5th to 95th percentiles across the same 100 paths. Dashed lines mark approximate 95\% white-noise bounds. The panels use the L13a SPY plotting code~\cite{cheme5660spyexample}.}\label{fig:spy-ordinary}
+\end{figure}
+
+\clearpage
+
+\begin{figure}[H]\centering
+% Compensate for the source PDFs' different axis margins so the plot borders align.
+\spypanel{A}{\includegraphics[trim=-9.375bp 2bp -0.247bp 4bp,clip,width=\linewidth]{figs/single-asset/L13a-jump-episode-acf.pdf}}\smallskip
+\spypanel{B}{\includegraphics[trim=-13.137bp 2bp -1.365bp 4bp,clip,width=\linewidth]{figs/single-asset/L13a-frequent-episodes-density-acf.pdf}}\smallskip
+\spypanel{C}{\includegraphics[trim=0.240bp 2bp -0.637bp 4bp,clip,width=\linewidth]{figs/single-asset/L13a-frequent-episodes-path.pdf}}
+\caption{\textbf{SPY growth rates on paths with a realized jump episode.} At each trigger rate we retained 100 paths that each contained at least one episode, holding mean duration fixed at 94.3 days. (A) At the fitted $\epsilon=0.000402$, red gives the mean autocorrelation of absolute growth rates, navy the observed SPY values and light blue the no-jump mean from Fig.~\ref{fig:spy-ordinary}C. (B) At ten times the fitted rate ($\epsilon=0.00402$), red gives individual path densities (left) and mean autocorrelations of absolute growth rates (right). Shading spans the pointwise 5th to 95th percentiles, and dashed lines mark approximate 95\% white-noise bounds. (C) The observed 2016--2024 history appears above the first retained higher-rate path, with forced days shaded red. Panels use the L13a SPY plotting code~\cite{cheme5660spyexample}.}\label{fig:spy-episodes}
+\end{figure}
+
+\clearpage
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{figs/general-factor/spy-pareto.pdf}
+\caption{\textbf{Trade-off between volatility clustering and excess kurtosis in SPY simulations.} Each point represents one setting of the episode parameters evaluated on 400 unfiltered paths of the same length as the 2016--2024 training history. The two coordinates measure discrepancies from observed clustering and excess kurtosis, with smaller values indicating a closer fit. Panel A gives all 170 tested settings. For each navy point, no other tested setting reduced either error without increasing the other. Panel B enlarges the region around the allowed tail gap of 1.18 (dashed line). The star marks the tested setting with the smallest clustering error among those meeting this tolerance.}\label{fig:spy-pareto}
+\end{figure}
+\clearpage
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{figs/general-factor/factor-comparison.pdf}
+\caption{\textbf{Factor contributions to historical stock variation and simulated stock-pair correlations.} (A) For each of 491 stocks, we measured the gain in explained variance from adding four economic series to a regression on SPY over the stock's available 2016--2024 trading days. The vertical tick marks the sector median. (B) For each simulated market, we averaged the absolute difference between simulated and observed growth-rate correlations over 120,295 stock pairs, using each pair's shared trading dates. Circles and diamonds mark the medians across 40 markets per model and period. Horizontal lines span the 10th to 90th percentiles across stocks within a sector in (A) and across markets in (B). All models include SPY. The single-index models use resampled or modeled stock residuals. Direct draws simulate factors independently in their original units, and mixed draws apply the fitted Cholesky transformation. The general model includes all four economic and 11 sector factors.}\label{fig:factor-comparison}
+\end{figure}
+
+\clearpage
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{figs/general-factor/sector-correlations.pdf}
+\caption{\textbf{Correlations of daily growth rates within and between sectors, 2016--2024.} Each row and column of the left-hand matrices represents one of the 491 stocks, ordered by sector and then by ticker on both axes, following the sector-factor example~\cite{cheme5660factor}. Each off-diagonal cell gives one stock pair's Pearson correlation on its shared trading dates. Row A shows the observed correlations. Rows B and C show the mean correlation for each pair across the same 40 simulation seeds, with independent factor draws in the original units (B) or Cholesky mixing (C). The outlined region is enlarged at right. Its diagonal blocks contain pairs within real estate (29 stocks) or utilities (31 stocks), and its off-diagonal blocks contain the 899 pairs spanning the two sectors. The circle marks the pair formed by Crown Castle and SBA Communications. All panels share one color scale.}\label{fig:blocks}
+\end{figure}
