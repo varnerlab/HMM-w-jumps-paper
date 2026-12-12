@@ -63,13 +63,13 @@ plot_stock_correlations(DATA, FIG/"sector-correlations.pdf")
 
 def panel_rows(frame, model_names, fields):
     rows = []
-    for w in windows:
+    for w in ["Training", "2025", "2026"]:
         rows.append(fmt_row([r"\emph{"+w+"}"] + [""] * len(fields)))
         for m, display in model_names.items():
             sample = frame[(frame.window==w)&(frame.model==m)]
             assert len(sample)>0
             rows.append(fmt_row([display]+[f"{sample[f].median():.{digits}f}" for f,digits in fields]))
-        if w==windows[0]:
+        if w != "2026":
             rows.append(r"\midrule")
     return rows
 

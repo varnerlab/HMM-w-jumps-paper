@@ -88,12 +88,14 @@ function calibrate(model, g)
 end
 
 function evaluate_windows(model, dates, prices, setting)
+    temporal = NamedTuple[]
     rows = NamedTuple[]
     for (window,idx) in [("Training",findall(d->2016<=year(d)<=2024,dates)),
                          ("2025",findall(d->year(d)==2025,dates)),("2026",findall(d->year(d)==2026,dates))]
         g = excess_growth_rates(prices[idx];rf=0.0)
-        ref = (sorted=sort(g),curve=lag_curve(g))
+        ref = score_reference(g)
         function record(label,e,d,seed,candidate,forced,x)
+            record_autocorrelations!(temporal, window, label, seed, "SPY", x)
             curve = lag_curve(x)
             push!(rows,(;window,first_close=first(dates[idx]),last_close=last(dates[idx]),days=length(x),
                 model=label,epsilon=e,duration=d,seed,candidate,forced,score(x,ref)...,
@@ -118,6 +120,7 @@ function evaluate_windows(model, dates, prices, setting)
         end
     end
     CSV.write(joinpath(OUT,"spy-pareto-paths.csv"),DataFrame(rows))
+    CSV.write(joinpath(OUT,"single-spy-acf.csv.gz"), DataFrame(temporal); compress=true)
 end
 
 function run_pareto()

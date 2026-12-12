@@ -1,0 +1,45 @@
+sector,ticker
+Communication Services,NWSA
+Communication Services,CMCSA
+Communication Services,TTWO
+Communication Services,TMUS
+Consumer Discretionary,HAS
+Consumer Discretionary,EBAY
+Consumer Discretionary,LVS
+Consumer Discretionary,ULTA
+Consumer Staples,TGT
+Consumer Staples,GIS
+Consumer Staples,KHC
+Consumer Staples,COST
+Energy,HAL
+Energy,CVX
+Energy,PSX
+Energy,KMI
+Financials,HBAN
+Financials,APO
+Financials,MTB
+Financials,NTRS
+Health Care,PFE
+Health Care,HUM
+Health Care,HCA
+Health Care,MRK
+Industrials,ALLE
+Industrials,LII
+Industrials,TXT
+Industrials,LHX
+Information Technology,NVDA
+Information Technology,AVGO
+Information Technology,TXN
+Information Technology,ACN
+Materials,BALL
+Materials,SHW
+Materials,CRH
+Materials,PKG
+Real Estate,KIM
+Real Estate,WELL
+Real Estate,HST
+Real Estate,REG
+Utilities,CMS
+Utilities,NI
+Utilities,SRE
+Utilities,EXC

@@ -18,7 +18,7 @@ function episode_comparator()
     return (epsilon=choice.epsilon, duration=choice.duration)
 end
 
-function panel()
+function panel(; save_roster=true)
     dates, tickers, closes = jldopen(PRICES, "r") do f
         f["dates"], f["tickers"], f["close"]
     end
@@ -41,7 +41,9 @@ function panel()
         @assert all(isfinite, closes[training[first_price:end],j])
     end
     stocks.training_returns = [count(isfinite, col) for col in eachcol(G)]
-    CSV.write(joinpath(OUT,"universe.csv"),stocks)
+    if save_roster
+        CSV.write(joinpath(OUT,"universe.csv"),stocks)
+    end
     fred = CSV.read(FRED,DataFrame)
     @assert allunique(fred.date)
     lookup = Dict(d => i for (i,d) in enumerate(fred.date))
@@ -120,6 +122,20 @@ function spy!(scores, curves, g, window, model, seed)
     end
 end
 
+# Match the within-year growth rates used for the partial-2026 SPY comparison.
+function panel_2026(tickers)
+    observed = jldopen(PRICES, "r") do f
+        dates = f["dates"]
+        days = findall(d -> Date(2026,1,2) <= d <= Date(2026,11,24), dates)
+        @assert length(days) == 226 && dates[first(days)] == Date(2026,1,2) && dates[last(days)] == Date(2026,11,24)
+        columns = Dict(t => i for (i,t) in enumerate(f["tickers"]))
+        f["close"][days, [columns[t] for t in ["SPY"; tickers]]]
+    end
+    @assert all(isfinite, observed) && all(>(0), observed)
+    rates = excess_growth_rates(observed; rf=0.0)
+    return rates[:,2:end], rates[:,1]
+end
+
 function main()
     mkpath(OUT)
     BLAS.set_num_threads(1)
@@ -130,7 +146,8 @@ function main()
     within = [CartesianIndex(i,j) for j in eachindex(labels) for i in 1:j-1 if labels[i] == labels[j]]
     across = [CartesianIndex(i,j) for j in eachindex(labels) for i in 1:j-1 if labels[i] != labels[j]]
     jump = episode_comparator()
-    windows = [("Training", p.G, p.market), ("2025", p.H, p.future_market)]
+    later, later_spy = panel_2026(p.tickers)
+    windows = [("Training", p.G, p.market), ("2025", p.H, p.future_market), ("2026", later, later_spy)]
     common = (growth_rates = p.G, market_growth_rates = p.market)
     stocks, blocks, spy, acfs = (NamedTuple[] for _ in 1:4)
     training_correlations = Dict{String,Matrix{Float64}}()
@@ -217,7 +234,7 @@ function main()
     package_dir = dirname(pathof(JumpHMM))
     package_hashes = Dict(f => bytes2hex(sha256(read(joinpath(package_dir,f)))) for f in sort(readdir(package_dir)) if endswith(f,".jl"))
     open(joinpath(OUT,"run.toml"),"w") do io
-        TOML.print(io, Dict("julia"=>string(VERSION),"training_days"=>size(p.G,1),"holdout_days"=>size(p.H,1),
+        TOML.print(io, Dict("julia"=>string(VERSION),"training_days"=>size(p.G,1),"holdout_days"=>size(p.H,1), "partial_2026_days"=>size(later,1),
             "stocks"=>length(labels),"sectors"=>length(sectors),"within_pairs"=>length(within),"across_pairs"=>length(across),
             "complete_training_histories"=>count(==(size(p.G,1)),fits.training_returns),
             "min_training_returns"=>minimum(fits.training_returns),"replications"=>REPLICATIONS,"single_asset_paths_per_group"=>SINGLE_ASSET_PATHS,"input_sha256"=>digests,"package_sha256"=>package_hashes); sorted=true)

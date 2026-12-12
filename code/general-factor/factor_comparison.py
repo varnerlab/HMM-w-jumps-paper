@@ -58,9 +58,10 @@ def plot_factor_comparison(data, output):
                ncol=2, loc="upper left", bbox_to_anchor=(.006, .956), frameon=False,
                fontsize=8.6, borderaxespad=0, handlelength=2, columnspacing=1.6)
 
-    periods = [("Training", "2016–2024 training", navy, "o"), ("2025", "2025 out of sample", rust, "D")]
+    periods = [("Training", "2016–2024", navy, "o", -.20), ("2025", "2025", rust, "D", 0),
+               ("2026", "2026 to Nov. 24", "#357662", "^", .20)]
     period_keys = []
-    for window, label, color, marker in periods:
+    for window, label, color, marker, offset in periods:
         face = color if window == "Training" else "white"
         period_keys.append(Line2D([], [], color=color, lw=1.5, marker=marker, ms=5,
                                   markerfacecolor=face, label=label))
@@ -68,16 +69,16 @@ def plot_factor_comparison(data, output):
             sample = markets[(markets["window"] == window) & (markets["model"] == model)]
             assert len(sample) == sample["seed"].nunique() == 40
             low, median, high = sample["pair_error"].quantile([.10, .50, .90])
-            error_ax.hlines(row, low, high, color=color, linewidth=1.5)
-            error_ax.plot(median, row, marker=marker, ms=5, markerfacecolor=face,
+            error_ax.hlines(row+offset, low, high, color=color, linewidth=1.5)
+            error_ax.plot(median, row+offset, marker=marker, ms=5, markerfacecolor=face,
                           markeredgecolor=color, markeredgewidth=1.1, zorder=3)
 
     error_ax.set(yticks=np.arange(len(models)), yticklabels=[label for _, label in models],
-                 ylim=(len(models)-.45, -.55), xlim=(0, .20), xticks=[0, .04, .08, .12, .16, .20],
+                 ylim=(len(models)-.45, -.55), xlim=(0, .29), xticks=[0, .04, .08, .12, .16, .20, .24, .28],
                  xlabel="Mean absolute error in stock-pair correlations")
     fig.text(.006, .444, "B   Correlation error across simulated markets",
              va="top", fontsize=11.5, fontweight="bold")
-    fig.legend(handles=period_keys, ncol=2, loc="upper left", bbox_to_anchor=(.006, .416),
+    fig.legend(handles=period_keys, ncol=3, loc="upper left", bbox_to_anchor=(.006, .416),
                frameon=False, fontsize=8.6, borderaxespad=0, handlelength=2.8, columnspacing=1.6)
     fig.savefig(output, bbox_inches="tight", pad_inches=.025)
     plt.close(fig)

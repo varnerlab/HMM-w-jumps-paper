@@ -1,12 +1,18 @@
 \clearpage
 \section{Settings for the benchmark simulations}\label{app:benchmark}
-We used one conditional-variance benchmark and one empirical-duration benchmark to distinguish two ways in which a large move can influence subsequent observations. For Gaussian GARCH(1,1) we converted annualized growth rates to one-day log price changes in percentage points, $100\,\Delta t\,g_t$. Writing $e_t$ for the deviation from the fitted constant mean, the conditional variance was $h_t=\omega+\alpha e_{t-1}^2+\beta h_{t-1}$. Gaussian conditional likelihood gave $\omega=0.0367$, $\alpha=0.1884$ and $\beta=0.7845$ under the constraints $\omega>0$, $\alpha,\beta\geq0$ and $\alpha+\beta<1$. To allow the simulated variance to approach its fitted dynamics, we initialized it at $\omega/(1-\alpha-\beta)$ and discarded the first 1,000 days. Dividing subsequent daily percentage changes by $100\,\Delta t$ recovered growth rates in the units of the other generators. For the eight-state semi-Markov benchmark we labeled the training series by Laplace quantiles and fitted state-specific Student-$t$ emissions with five degrees of freedom. We drew the initial state according to its historical frequency. At each visit we sampled the duration and the next destination independently from the observed completed run lengths and exits for the current state, excluding the right-censored final run. Thus the duration applied to one state throughout a visit.
+We fitted Gaussian and Student-$t$ GARCH(1,1) to one-day SPY log price changes in percentage points, $100\,\Delta t\,g_t$. For a deviation $e_t$ from the fitted constant mean, the conditional variance was $h_t=\omega+\alpha e_{t-1}^2+\beta h_{t-1}$. With $\omega>0$, $\alpha,\beta\geq0$ and $\alpha+\beta<1$, we maximized each conditional likelihood from three starting points, initializing the recursion at the training sample variance. Gaussian shocks gave $(\omega,\alpha,\beta)=(0.0367,0.1884,0.7845)$. For the second fit the innovation was $\sqrt{h_t}\,T_\nu\sqrt{(\nu-2)/\nu}$, where $T_\nu$ has a Student-$t$ distribution. It gave $(0.0175,0.1709,0.8290)$ and $\nu=5.44$. Each simulation began at $\omega/(1-\alpha-\beta)$ and discarded 1,000 days before scoring. The Gaussian fourth-moment condition $3\alpha^2+2\alpha\beta+\beta^2<1$ fails at the fitted values (1.017). The standardized Student-$t$ fit also fails the corresponding condition with $\mathbb E[Z^4]=3(\nu-2)/(\nu-4)$ replacing 3. The excess kurtoses reported for both models summarize the finite paths at each horizon.
+
+For the eight-state semi-Markov benchmark we labeled the training series by Laplace quantiles and fitted state-specific Student-$t$ emissions with five degrees of freedom. We drew the initial state according to its historical frequency. At each visit we sampled the duration and the next destination independently from the observed completed run lengths and exits for the current state, excluding the right-censored final run. Thus the duration applied to one state throughout a visit.
 
 The recurrent benchmark learned how the distribution of the next observation depended on its recent history. A gated recurrent unit with two layers of 64 hidden units predicted a Gaussian mean and log variance from 50 consecutive growth rates. We standardized the training observations using their mean and standard deviation, fitted the next observation by Gaussian likelihood using Adam with an initial learning rate of 0.001 and minibatches of 256, and retained the weights with the lowest monitored training loss within the 200-epoch budget. A simulation began with a randomly chosen 50-day training window. After drawing the next growth rate from the predicted distribution we advanced the window by one day, so subsequent predictions depended increasingly on the generator's own history.
 
-We used three copula specifications to examine cross-asset dependence under identical marginal draws. For each of SPY, NVDA, JNJ and JPM, we ranked the training growth rates and divided the ranks by one plus the number of observations. The Gaussian and Student-$t$ copulas used the correlation matrix of these rank scores, adjusted to a valid correlation matrix for simulation. For the Student-$t$ copula we maximized the fitted copula log likelihood over ten candidate degrees of freedom from 3 to 30. The vine decomposed the joint law into successive pairs, ordering the assets by their summed absolute Kendall rank correlations. At each edge we fitted Gaussian, Student-$t$, Clayton, Gumbel and Frank candidates and selected the family with the smallest Akaike information criterion~\cite{aasCzadoFrigessiBakken2009}.
+To reproduce the 44 holdings, restrict the 491-stock panel to tickers with complete 2016--2024 histories. For each eligible ticker, concatenate the fixed string \texttt{JumpHMM-5660/} and the ticker exactly as listed in the roster. Within each sector sort the SHA-256 digests of these strings in ascending hexadecimal order and take the first four. For each alternative roster, insert its number (1 through 20) and a slash immediately before the ticker. Each roster uses the same stock eligibility and sector assignments. Supplementary Table~\ref{tab:sector-sleeves} lists the original holdings.
 
-The dependence comparison held each asset's sample of growth rates fixed across the three copulas. Within a replication we drew one jump-enabled marginal path per asset, sorted its growth rates and reassigned them to trading days in the order of that copula's simulated ranks. Thus the worst daily loss for NVIDIA had exactly the same size in all three markets, although its date and JPMorgan Chase's loss or gain on that date could differ. Reordering preserves every marginal order statistic, including the KS distance to observed growth rates, while potentially changing both serial dependence and the frequency of simultaneous losses. For comparison we took the same four assets from each joint factor simulation, using the simulated market factor as SPY.
+We used three copula specifications to examine cross-asset dependence under identical marginal draws. For each asset in a given portfolio, we ranked its training growth rates and divided the ranks by one plus the number of observations. The Gaussian and Student-$t$ copulas used the correlation matrix of these rank scores, adjusted to a valid correlation matrix for simulation. For the Student-$t$ copula we maximized the fitted copula log likelihood over ten candidate degrees of freedom from 3 to 30. The fixed-order C-vine decomposed the joint law into successive pairs, ordering the assets by their summed absolute Kendall rank correlations. At each edge we fitted Gaussian, Student-$t$, Clayton, Gumbel and Frank candidates and selected the family with the smallest Akaike information criterion~\cite{aasCzadoFrigessiBakken2009}.
+
+To draw a C-vine observation we drew one independent uniform rank per ordered asset. Working backward through the trees, each inverse conditional distribution used the root rank conditional on preceding roots. This distinction affects the third and subsequent assets. An analytic three-asset Gaussian case checks the inverse recursion in the package tests.
+
+The dependence comparison held each asset's sample of growth rates fixed across the three copulas. Within a replication we drew one jump-enabled marginal path per asset, sorted its growth rates and reassigned them to trading days in the order of that copula's simulated ranks. For example, in the historical four-asset comparison the worst daily loss for NVIDIA had exactly the same size in all three copulas, although its date and JPMorgan Chase's loss or gain on that date could differ. Reordering preserves every marginal order statistic, including the KS distance to observed growth rates, while potentially changing both serial dependence and the frequency of simultaneous losses. For each factor simulation we took the corresponding stock columns from the joint market. In the historical four-asset comparison the simulated market factor supplied SPY.
 
 \clearpage
 \section*{Supplementary tables}
@@ -15,7 +21,7 @@ The dependence comparison held each asset's sample of growth rates fixed across 
 \renewcommand{\theHtable}{supp.\arabic{table}}
 
 \begin{table}[H]\centering
-\caption{\textbf{SPY controls for state count, episodes and emission distribution.} The upper panel varies the number of ordinary states and assigns five percent of the states at each end to the tails. O denotes jumps disabled and E denotes the episode model. The lower panel holds the state count at 100. The two episode rows use identical simulated state sequences and differ only in their growth-rate draws. The episode rows use the SPY settings fitted jointly to clustering and excess kurtosis ($\epsilon=0.000402$, $\lambda=94.3$ days). Each row summarizes 100 paths per group and horizon. KS is the Kolmogorov--Smirnov distance, $W_1$ is the Wasserstein distance in yr$^{-1}$, and clustering error averages the absolute gaps in the autocorrelation function (ACF) of absolute growth rates at lags 1--25. The kurtosis columns give the arithmetic mean of pathwise excess kurtosis. Other entries give medians or the stated range.}\label{tab:resolution}
+\caption{\textbf{SPY controls for state count, episodes and emission distribution.} The upper panel varies the number of ordinary states and assigns five percent of the states at each end to the tails. O denotes jumps disabled and E denotes the episode model. The lower panel holds the state count at 100. The two episode rows use identical simulated state sequences and use the same state-specific location and scale $\sigma$. The Gaussian draw has conditional variance $\sigma^2$, and the Student-$t_5$ draw has conditional variance $5\sigma^2/3$. The episode rows use the SPY settings fitted jointly to clustering and excess kurtosis ($\epsilon=0.000402$, $\lambda=94.3$ days). Each row summarizes 100 paths per group and horizon. KS is the Kolmogorov--Smirnov distance, $W_1$ is the Wasserstein distance in yr$^{-1}$, and clustering error averages the absolute gaps in the autocorrelation function (ACF) of absolute growth rates at lags 1--25. The kurtosis columns give the arithmetic mean of pathwise excess kurtosis. Other entries give medians or the stated range.}\label{tab:resolution}
 \small\setlength{\tabcolsep}{3.5pt}
 \textbf{Number of states}\par\smallskip
 \input{sections/general-factor/resolution-rows}\par\bigskip
@@ -48,7 +54,7 @@ The dependence comparison held each asset's sample of growth rates fixed across 
 \clearpage
 
 \begin{table}[H]\centering
-\caption{\textbf{Sector contributions and single-index regressions for 491 stocks.} Panel A summarizes fitted variation across the full panel. Panel B gives sector medians of the fraction of 2016--2024 stock growth-rate variance explained ($R^2$). Gain is the median within-stock increase in percentage points (pp) from adding the next factor block. Panel B reports the gain from adding the four economic series. The full fit includes 11 sector factors. Panel C summarizes the regressions on SPY alone. The intercept is in yr$^{-1}$ and the market loading is dimensionless. The 2025 row applies the 2016--2024 intercept and market loading to observed 2025 SPY growth rates. A negative $R^2$ means that those estimates produced more squared error than using the stock's own 2025 mean.}\label{tab:sectors}
+\caption{\textbf{Sector contributions and single-index regressions for 491 stocks.} Panel A summarizes fitted variation across the full panel. Panel B gives sector medians of the fraction of 2016--2024 stock growth-rate variance explained ($R^2$). Gain is the median within-stock increase in percentage points (pp) from adding the next factor block. Panel B reports the gain from adding the four economic series. The full fit includes 11 sector factors. Excluding each stock from its own sector average reduced median full-model explained variance from 52.90\% to 51.02\% across the same stocks. Panel C summarizes the regressions on SPY alone. The intercept is in yr$^{-1}$ and the market loading is dimensionless. The 2025 row applies the 2016--2024 intercept and market loading to observed 2025 SPY growth rates. A negative $R^2$ means that those estimates produced more squared error than using the stock's own 2025 mean.}\label{tab:sectors}
 \small\setlength{\tabcolsep}{4pt}
 \textbf{A. Explained variance across 491 stocks}\par\smallskip
 \input{sections/general-factor/fits-rows}\par\bigskip
@@ -106,4 +112,94 @@ The dependence comparison held each asset's sample of growth rates fixed across 
 \input{sections/general-factor/joint-frontier-rows}\par\bigskip
 \textbf{Performance at the observed horizon}\par\smallskip
 \input{sections/general-factor/joint-periods-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Autocorrelation of signed and absolute SPY daily growth at one day, one week and five weeks.} We computed the Pearson correlation between overlapping lagged segments of each path and report its median across simulations. The last column gives mean pathwise excess kurtosis of signed growth. The first three simulated rows in each period use the single-asset SPY fit. Each has 100 paths, with an episode required only in the realized-episode row. The remaining rows use the joint-market settings and 40 paths per period. Each copula reorders exactly the SPY values in the before-reordering row. The general factor row draws the shared market path within the joint factor model.}\label{tab:paired-acf}
+\small\setlength{\tabcolsep}{3.5pt}
+\input{sections/general-factor/paired-acf-rows}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{Uncertainty in observed four-asset losses and the simulated difference in 491-stock correlation error.} The first three rows in each period describe the four-asset basket. The later periods also give statistics for all 491 stocks, including average correlations within and across sectors. For both panels, each resampled 20-day block retained the entire cross-section on each date. Joint losses count pairs below their respective daily fifth percentiles. The 21-day rows use the equally weighted basket rebalanced daily and the observed training cutoff of $-8.61\%$. The last row in each period gives the median paired difference across simulation seeds, general factor model minus modeled single index. A negative difference favors the general model. Its interval resamples seeds while holding the fitted models and observed series fixed. Each interval uses 2,000 resamples.}\label{tab:uncertainty}
+\small\setlength{\tabcolsep}{5pt}
+\input{sections/general-factor/uncertainty-rows}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{Four-asset stress tests after refitting on five preceding calendar years.} Each column compares 40 simulations per model with the subsequent year's SPY, NVDA, JNJ and JPM growth rates. The first fit used 2016--2020 and the last used 2020--2024. Sector construction used the same 455 stocks with complete histories. For each simulated market we averaged the absolute errors of six same-day correlations. The upper panel reports the median of this error over the 40 markets. The lower panel reports the median simulated fifth percentile of overlapping 21-day log changes for the daily rebalanced equal-weight basket. The observed row gives that year's realized fifth percentile.}\label{tab:rolling}
+\small\setlength{\tabcolsep}{5pt}
+\input{sections/general-factor/rolling-rows}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{Dependence among SPY, NVIDIA, Johnson \& Johnson and JPMorgan Chase.} Each model was fitted on 2016--2024 growth rates. Each model column gives the median over 40 simulations matched to the number of daily growth rates in each period (2,263 in training, 249 in 2025 and 225 through November 24, 2026). Correlation error compares the six same-day asset pairs. The two ACF errors compare simulated and observed autocorrelations for signed daily growth $g_t$ and absolute daily growth $|g_t|$. For each simulated market we averaged absolute errors over lags 1--25 and all four assets. For each stock we measured the largest gap between its simulated and observed cumulative growth-rate distributions. The stock Kolmogorov--Smirnov (KS) distance is the mean of those three gaps. Joint losses are the percentage of pair-days when both assets' growth rates fell below their respective fifth percentiles.}\label{tab:four-assets}
+\footnotesize\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.10}\vspace{.5\baselineskip}
+\input{sections/general-factor/four-rows}
+\par\medskip
+\begin{minipage}{\linewidth}\small
+The two single-index models share the same simulated SPY path and differ in their stock residuals. One resamples historical residuals and the other generates residuals with a fitted jump model. The general factor model adds four economic and 11 sector factors and fits a jump model to the resulting residuals. Within each replication the three copulas use the same growth rates for each asset, assigning them to days according to their simulated ranks. The last two rows use the same equal-weight portfolio rebalanced daily. They give the fifth percentile of overlapping 21-day log changes and the frequency of changes below the observed training fifth percentile ($-8.61\%$).
+\end{minipage}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{Holdings and 21-day losses within sectors and across the 44-stock portfolio.} Each sector row gives the fifth percentile of 21-day log changes in percent for its four-stock, daily rebalanced portfolio. The general-model value is the median over 40 simulated markets from the fixed 2016--2024 fit. The middle panel uses all 44 stocks together. Its last two columns give the observed percentage of 21-day changes below the training cutoff and its interval. The intervals use 2,000 resamples of 20-day blocks within each window. The final panel reselects four stocks per sector in each of 20 alternative rosters. For each roster the gap is the observed fifth percentile minus the median simulated fifth percentile, in log percentage points. A positive gap means the model produced a larger loss. Larger loss counts rosters with a positive gap.}\label{tab:sector-sleeves}
+\smallskip
+\footnotesize\setlength{\tabcolsep}{3pt}
+\textbf{Four stocks per sector}\par\smallskip
+\input{sections/general-factor/sector-sleeves-rows}
+\par\bigskip
+\textbf{Observed 21-day outcomes across all 44 stocks (\%)}\par\smallskip
+\input{sections/general-factor/sector-intervals-rows}
+\par\bigskip
+\textbf{Sensitivity to stock selection (log percentage points)}\par\smallskip
+\input{sections/general-factor/sector-roster-rows}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{Annual stress tests after refitting on the previous five calendar years.} Each column evaluates the same 44-stock, sector-balanced portfolio in the named year. Each generator supplied 40 joint markets per year. Historical blocks resampled the 44 stocks together in runs of 21 training days. For each market the two correlation errors average the absolute differences from observed correlations over 66 within-sector or 880 across-sector pairs. For each observed or simulated market we computed the fifth percentile of overlapping 21-day portfolio log changes with equal weights restored daily. The first three panels report medians for simulated markets. The final two give the 10th and 90th percentiles across the 40 market-specific fifth percentiles and the number of markets with a value below the observed fifth percentile.}\label{tab:sector-rolling}
+\footnotesize\setlength{\tabcolsep}{2.2pt}
+\input{sections/general-factor/sector-rolling-rows}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{How much do simulated losses change when the general model is refitted?} We resampled 21-day blocks of the 2016--2024 training data 100 times. Each refit used the same 40 path seeds per period as the original fit. The first row in each period gives the percentage of pair-days on which two of the 491 stocks both fell below their own daily fifth percentiles. The remaining rows describe the 44-stock portfolio or the pairs among its holdings. Autocorrelation (ACF) error is the mean absolute difference from observed autocorrelations over lags 1--25 for daily growth $g_t$ or its magnitude. Within each fit we averaged excess kurtosis over the 40 markets and took the median for the other measures. The final five columns summarize the 100 fit-level estimates from the minimum to the maximum. The 21-day growth cutoff was fixed at the original training fifth percentile ($-5.86\%$).}\label{tab:portfolio-refits}
+\footnotesize\setlength{\tabcolsep}{2.8pt}
+\input{sections/general-factor/portfolio-refits-rows}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{Effect of block length when generating the 44-stock portfolio from historical growth rates.} Each block draws the same consecutive training dates for all four stocks in each of 11 sectors. Each period uses 40 markets for each block length and for the general model fitted on 2016--2024. The stock weights are restored daily for all methods. The portfolio holding period is 21 trading days in every column. Entries are medians across markets except for mean pathwise excess kurtosis. Autocorrelation (ACF) errors compare the signed and absolute daily growth curves with their observed values over lags 1--25. Daily joint losses count pair-days on which both stocks fell below their own daily fifth percentiles. The final row gives the percentage of overlapping holdings below the observed training cutoff of $-5.86\%$.}\label{tab:portfolio-history}
+\footnotesize\setlength{\tabcolsep}{4.5pt}
+\input{sections/general-factor/portfolio-history-rows}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{Daily growth-rate fidelity under two training windows.} Each year compares one observed history with 200 markets from each fit. The expanding window began in 2016, and the five-year window began five calendar years before evaluation. Both ended the preceding December. The stock columns give the median across eligible stocks in each market. The portfolio columns use the daily growth of the same 44 stocks, rebalanced to equal weights. The lag-one correlations $\rho_g$ and $\rho_{|g|}$ describe signed growth and its magnitude. Excess kurtosis measures tail weight. Each error is the mean absolute difference from the observed portfolio correlations over lags 1--25. Simulated entries are medians over markets, including for excess kurtosis.}\label{tab:annual-daily}
+\footnotesize\setlength{\tabcolsep}{3.7pt}
+\input{sections/general-factor/annual-daily-rows}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{Joint daily losses and 21-day portfolio growth under two training windows.} Joint losses are the percentage of stock-pair days on which both growth rates fell below their respective fifth percentiles in that market. The 21-day fifth percentile is computed from overlapping cumulative log changes (\%) of the 44-stock portfolio with daily rebalancing. The Wasserstein distance $W_1$ is the mean absolute gap in percentage points between the sorted observed and simulated 21-day changes. Smaller distances indicate closer agreement over the full distribution. Each fit row gives medians over 200 markets and intervals from the 10th to 90th simulation percentiles. Difference rows subtract the expanding median from the five-year median. Their intervals are 95\% percentile intervals from 10,000 paired resamples of the simulation seeds, conditional on the fitted models and observed year.}\label{tab:annual-risk}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\input{sections/general-factor/annual-risk-rows}
+\end{table}
+
+\clearpage
+\begin{table}[H]\centering
+\caption{\textbf{Sensitivity of joint daily losses in partial 2026 to the training years and fitted components.} All entries are percentages of pair-days with both stocks below their own fifth percentiles across 491 stocks. The observation covers 225 trading days through November 24. Each fit generated 200 markets of that length with the same seeds, including the 40 used in the primary comparison. In the lower panel each row updates the named components from a 2020--2024 fit using 2021--2025 observations. For transitions and emissions we expressed the new data in the original factor and residual coordinates and kept the state boundaries fixed. Updating transitions also updated the stationary initial distribution. For stock exposures and common factor moments we replayed the original factor-coordinate and residual draws with the indicated loadings, factor means or factor covariance updated. A full refit also re-estimated the state boundaries and the stock residual histories.}\label{tab:refresh-joint}
+\footnotesize\setlength{\tabcolsep}{5pt}
+\input{sections/general-factor/refresh-joint-rows}
 \end{table}

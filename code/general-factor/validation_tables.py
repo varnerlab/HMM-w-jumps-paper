@@ -1,4 +1,4 @@
-"""Tabulate the direct comparisons on the practicum panel, including a Gaussian GARCH benchmark."""
+"""Tabulate the direct comparisons on the practicum panel, including Gaussian and Student-t GARCH benchmarks."""
 from pathlib import Path
 
 import numpy as np
@@ -6,6 +6,7 @@ import pandas as pd
 from scipy.stats import chi2, jarque_bera, kurtosis, laplace, norm, skew
 from scipy.optimize import minimize
 from scipy.signal import lfilter
+from scipy.special import gammaln
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "results"
@@ -22,35 +23,47 @@ def spy_daily():
                       for name in ("spy-daily.csv", "spy-2026-daily.csv")], ignore_index=True)
 
 
-def garch_fit(returns):
-    """Gaussian GARCH(1,1) likelihood, initialized at the training sample variance."""
+def garch_fit(daily_percent, student=False):
+    """Fit a constant-mean GARCH(1,1) with unit-variance innovations."""
     def likelihood(params):
-        mu, omega, alpha, beta = params
-        innovation = returns - mu
+        mu, omega, alpha, beta = params[:4]
+        innovation = daily_percent - mu
         history = omega + alpha * innovation[:-1] ** 2
-        variance = np.r_[returns.var(), lfilter([1], [1, -beta], history, zi=[beta * returns.var()])[0]]
+        variance = np.r_[daily_percent.var(), lfilter([1], [1, -beta], history, zi=[beta * daily_percent.var()])[0]]
+        if student:
+            nu = params[4]
+            normalizer = gammaln(nu/2) - gammaln((nu+1)/2) + .5*np.log(np.pi*(nu-2))
+            tail = (nu+1) * np.log1p(innovation**2 / ((nu-2)*variance))
+            return len(daily_percent)*normalizer + .5*np.sum(np.log(variance) + tail)
         return .5 * np.sum(np.log(variance) + innovation ** 2 / variance)
 
     stationary = {"type": "ineq", "fun": lambda x: .99999 - x[2] - x[3]}
     fits = []
-    for a, b in [(.05, .92), (.1, .8), (.15, .83)]:
-        start = [returns.mean(), returns.var() * (1-a-b), a, b]
+    for a, b, df in [(.05, .92, 5), (.1, .8, 9), (.15, .83, 16)]:
+        start = [daily_percent.mean(), daily_percent.var() * (1-a-b), a, b]
+        bounds = [(None, None), (1e-8, None), (0, .99999), (0, .99999)]
+        if student:
+            start.append(df)
+            bounds.append((2.05, 200))
         fit = minimize(likelihood, start, method="SLSQP", constraints=[stationary],
-                       bounds=[(None, None), (1e-8, None), (0, .99999), (0, .99999)],
+                       bounds=bounds,
                        options={"maxiter": 500, "ftol": 1e-9})
         if fit.success and np.isfinite(fit.fun) and stationary["fun"](fit.x) >= -1e-8:
             fits.append(fit)
     if not fits:
-        raise RuntimeError("No stationary Gaussian GARCH fit converged")
+        raise RuntimeError("No stationary GARCH fit converged")
     return min(fits, key=lambda f: f.fun).x
 
 
 def acf(x):
-    a = np.abs(x)
-    return np.array([np.corrcoef(a[:-k], a[k:])[0, 1] for k in range(1, 26)])
+    return lag_correlations(np.abs(x))
 
 
-def path_score(g, observed, observed_acf, window, model, seed):
+def lag_correlations(x):
+    return np.array([np.corrcoef(x[:-k], x[k:])[0, 1] for k in range(1, 26)])
+
+
+def path_score(g, observed, observed_acf, observed_signed, window, model, seed):
     ordered = np.sort(g)
     union = np.union1d(ordered, observed)
     gap = np.searchsorted(ordered, union, side="right") - np.searchsorted(observed, union, side="right")
@@ -58,34 +71,43 @@ def path_score(g, observed, observed_acf, window, model, seed):
     return dict(ticker="SPY", window=window, model=model, states=0, seed=seed,
                 ks=np.abs(gap).max()/len(g), w1=np.abs(ordered-observed).mean(),
                 acf=np.abs(acf(g)-observed_acf).mean(),
+                signed_acf=np.abs(lag_correlations(g)-observed_signed).mean(),
                 kurt=np.mean(centered**4)/np.mean(centered**2)**2-3)
 
 
 def garch_scores():
     prices = spy_daily()
     training = prices[prices.window == "Training"].daily_percent.to_numpy()
-    mu, omega, alpha, beta = garch_fit(training)
     rows = []
-    for window in SPY_WINDOWS:
-        y = prices[prices.window == window].daily_percent.to_numpy()
-        observed, observed_acf = np.sort(y), acf(y)
-        for seed in SINGLE_ASSET_SEEDS:
-            rng = np.random.default_rng(seed)
-            # Discard the initial 1,000 days from a path started at the unconditional variance.
-            variance = omega / (1 - alpha - beta)
-            innovation = np.zeros(len(y) + 1000)
-            for t, z in enumerate(rng.standard_normal(len(innovation))):
-                innovation[t] = np.sqrt(variance) * z
-                variance = omega + alpha * innovation[t]**2 + beta * variance
-            g = mu + innovation[1000:]
-            rows.append(path_score(g, observed, observed_acf, window, "GARCH", seed))
-            rng = np.random.default_rng(seed)
-            location = np.median(training)
-            laplace = rng.laplace(location,np.mean(np.abs(training-location)),len(y))
-            rows.append(path_score(laplace, observed, observed_acf, window, "Laplace iid", seed))
+    for model, student, file in [("GARCH", False, "garch-fit.csv"), ("t-GARCH", True, "garch-t-fit.csv")]:
+        params = garch_fit(training, student)
+        mu, omega, alpha, beta = params[:4]
+        labels = ["mu", "omega", "alpha", "beta", "nu"][:len(params)]
+        pd.DataFrame([dict(zip(labels, params))]).to_csv(DATA/file, index=False)
+        for window in SPY_WINDOWS:
+            y = prices.loc[prices.window == window, "daily_percent"].to_numpy()
+            observed, observed_acf, observed_signed = np.sort(y), acf(y), lag_correlations(y)
+            for seed in SINGLE_ASSET_SEEDS:
+                rng = np.random.default_rng(seed)
+                variance = omega / (1 - alpha - beta)
+                innovation = np.empty(len(y) + 1000)
+                if student:
+                    nu = params[4]
+                    z = rng.standard_t(nu, len(innovation)) * np.sqrt((nu-2)/nu)
+                else:
+                    z = rng.standard_normal(len(innovation))
+                for day, shock in enumerate(z):
+                    innovation[day] = np.sqrt(variance) * shock
+                    variance = omega + alpha * innovation[day]**2 + beta * variance
+                g = mu + innovation[1000:]
+                rows.append(path_score(g, observed, observed_acf, observed_signed, window, model, seed))
+                if not student:
+                    rng = np.random.default_rng(seed)
+                    location = np.median(training)
+                    draws = rng.laplace(location, np.mean(np.abs(training-location)), len(y))
+                    rows.append(path_score(draws, observed, observed_acf, observed_signed, window, "Laplace iid", seed))
     frame = pd.DataFrame(rows)
     frame.to_csv(DATA/"parametric-validation.csv", index=False)
-    pd.DataFrame([dict(mu=mu, omega=omega, alpha=alpha, beta=beta)]).to_csv(DATA/"garch-fit.csv",index=False)
     return frame
 
 
@@ -134,6 +156,7 @@ def spy_description():
     values("Excess kurtosis", [kurtosis(x) for x in samples], [0,3], 2)
     values(r"1st percentile (yr$^{-1}$)", [np.quantile(x,.01)*ANNUAL_RATE_PER_DAILY_PERCENT for x in samples],
            [f.ppf(.01)*ANNUAL_RATE_PER_DAILY_PERCENT for f in laws], 2)
+    values(r"Lag-one correlation of $g_t$", [lag_correlations(x)[0] for x in samples], [0,0], 3)
     values(r"Lag-one correlation of $|g_t|$", [acf(x)[0] for x in samples], [0,0], 3)
     def ljung_box(x):
         a = x-x.mean()
@@ -155,16 +178,16 @@ def spy_description():
 
 def spy_comparison(single, direct):
     models = [("Resample","Resamp."),("Gaussian iid","Gaussian"),("Laplace iid","Laplace"),
-              ("GARCH","GARCH"),("GRU","GRU"),("Semi-Markov",r"\shortstack{Semi-\\Markov}"),
+              ("GARCH",r"\shortstack{GARCH\\Normal}"),("t-GARCH",r"\shortstack{GARCH\\Student-$t$}"),("GRU","GRU"),("Semi-Markov",r"\shortstack{Semi-\\Markov}"),
               ("Ordinary","HMM-NJ"),("Unconditional","HMM-WJ")]
     periods = ["2016--2024 training (2,263 days)", "2025 (249 days)", "2026 through November 24 (225 days)"]
     rows = []
     for w, period in zip(SPY_WINDOWS,periods):
         if rows:
             rows.append(r"\midrule")
-        rows.append(group(period,9))
+        rows.append(group(period,1+len(models)))
         observed, = direct.loc[(direct.window==w)&(direct.model=="Observed"), "kurt"]
-        rows.append(row("Observed excess kurtosis", rf"\multicolumn{{8}}{{c}}{{{observed:.2f}}}"))
+        rows.append(row("SPY excess kurtosis", rf"\multicolumn{{{len(models)}}}{{c}}{{{observed:.2f}}}"))
         columns = []
         for name, _ in models:
             if name in ("Ordinary","Unconditional"):
@@ -175,10 +198,10 @@ def spy_comparison(single, direct):
             else:
                 data = single[(single.ticker=="SPY")&(single.window==w)&(single.model==name)]
             assert len(data)==SINGLE_ASSET_PATHS and data.seed.is_unique
-            columns.append([f"{data['kurt'].mean():.2f}",f"{data.acf.median():.3f}",
+            columns.append([f"{data['kurt'].mean():.2f}",f"{data.signed_acf.median():.3f}",f"{data.acf.median():.3f}",
                             f"{data.acf.quantile(.1):.3f}",f"{data.acf.quantile(.9):.3f}",
                             f"{ANNUAL_RATE_PER_DAILY_PERCENT*data.w1.median():.3f}",f"{data.ks.median():.3f}"])
-        for name, cells in zip(["Simulated excess kurtosis","Clustering error","~~10th percentile",
+        for name, cells in zip(["Mean excess kurtosis",r"ACF error, $g_t$",r"ACF error, $|g_t|$","~~10th percentile",
                                 "~~90th percentile",r"Wasserstein (yr$^{-1}$)","KS distance"],zip(*columns)):
             rows.append(row(name,*cells))
     write("benchmarks", ["Measure",*[label for _,label in models]], rows)
@@ -193,7 +216,48 @@ FACTOR_MODELS = [
 ]
 
 
+def add_temporal_errors(portfolio, curves):
+    keys = ["window", "ticker", "lag"]
+    observed = curves[curves.model == "Observed"][keys + ["signed", "magnitude"]]
+    compared = curves.merge(observed, on=keys, suffixes=("", "_observed"), validate="many_to_one")
+    for column in ["signed", "magnitude"]:
+        compared[column] = (compared[column] - compared[column + "_observed"]).abs()
+    groups = ["window", "model", "seed"]
+    errors = compared.groupby(groups)[["signed", "magnitude"]].mean().reset_index()
+    return portfolio.merge(errors, on=groups, validate="one_to_one")
+
+
+def write_spy_acf_table(single, four):
+    sources = [(single, "Ordinary", "Jumps disabled"),
+               (single, "Episode", "Realized episode"),
+               (single, "Unconditional", "Jumps enabled, all draws"),
+               (four, "Marginals in time order", "Before copula reordering"),
+               (four, "Gaussian copula", "Gaussian copula"),
+               (four, "Student-t copula", "Student-$t$ copula"),
+               (four, "Vine copula", "Vine copula"),
+               (four, "General", "General factor model")]
+    records = []
+    for window in SPY_WINDOWS:
+        if records:
+            records.append(r"\midrule")
+        heading = {"Training": "2016--2024", "2025": "2025", "2026": "2026 through November 24"}[window]
+        records.append(group(heading, 8))
+        for data, model, label in [(single, "Observed", "Observed"), *sources]:
+            paths = data[(data.ticker == "SPY") & (data.window == window) & (data.model == model)]
+            values = paths.groupby("lag")[["signed", "magnitude"]].median()
+            measures = [f"{values.loc[k, series]:.3f}" for series in ["signed", "magnitude"] for k in [1,5,25]]
+            excess = paths.loc[paths.lag == 1, "excess_kurtosis"].mean()
+            records.append(row(label, *measures, f"{excess:.2f}"))
+    lines = [r"\begin{tabular}{lrrrrrrr}\toprule",
+             row("", r"\multicolumn{3}{c}{Signed growth $g_t$}", r"\multicolumn{3}{c}{Magnitude $|g_t|$}", ""),
+             r"\cmidrule(lr){2-4}\cmidrule(lr){5-7}",
+             row("SPY series", "Lag 1", "Lag 5", "Lag 25", "Lag 1", "Lag 5", "Lag 25", "Ex. kurt."),
+             *records, r"\bottomrule\end{tabular}"]
+    (TABLE / "paired-acf-rows.tex").write_text("\n".join(lines) + "\n")
+
+
 def write_four_asset_table(portfolio):
+    horizon, = portfolio.holding_days.unique()
     copulas = [("Gaussian copula", "Gaussian"), ("Student-t copula", "Student-$t$"), ("Vine copula", "Vine")]
     models = [("Observed", "Observed"), *FACTOR_MODELS, *copulas]
     entries = [
@@ -210,10 +274,14 @@ def write_four_asset_table(portfolio):
         for name, _ in models:
             draws = samples.get_group(name)
             assert len(draws) == draws.seed.nunique() == (1 if name == "Observed" else 40)
-        medians = samples[["pair_error", "stock_ks", "joint"]].median()
-        for label, key, digits in [("Correlation error", "pair_error", 3), ("Stock KS distance", "stock_ks", 3),
-                                   (r"Joint losses (\%)", "joint", 2)]:
-            cells = ["---" if name == "Observed" and key != "joint" else f"{medians.loc[name, key]:.{digits}f}"
+        medians = samples[["pair_error", "signed", "magnitude", "stock_ks", "joint", "stress_q05", "stress_rate"]].median()
+        for label, key, digits in [("Correlation error", "pair_error", 3),
+                                   (r"ACF error, $g_t$", "signed", 3), (r"ACF error, $|g_t|$", "magnitude", 3),
+                                   ("Stock KS distance", "stock_ks", 3),
+                                   (r"Joint losses (\%)", "joint", 2),
+                                   (rf"{horizon}-day 5th pct. (\%)", "stress_q05", 2),
+                                   (r"Below training cutoff (\%)", "stress_rate", 2)]:
+            cells = ["---" if name == "Observed" and key not in ("joint", "stress_q05", "stress_rate") else f"{medians.loc[name, key]:.{digits}f}"
                      for name, _ in models]
             entries.append(row(label, *cells))
     entries.append(r"\bottomrule\end{tabular}")
@@ -222,7 +290,7 @@ def write_four_asset_table(portfolio):
 
 def write_stock_panel_table(stocks, correlations):
     entries = []
-    for window, heading in zip(WINDOWS, ["2016--2024 training", "2025 out of sample"]):
+    for window, heading in zip(SPY_WINDOWS, ["2016--2024 training", "2025 out of sample", "2026 through November 24"]):
         if entries:
             entries.append(r"\midrule")
         entries.append(group(heading, 4))
@@ -327,7 +395,10 @@ def main():
                 rows.append(row(ticker,m,f"{target['kurt']:.2f}",f"{d['kurt'].mean():.2f}",f"{d.ks.median():.3f}",f"{d.acf.median():.3f}"))
         return rows
     write("tickers",["Stock","Generator","Obs. kurt.","Mean sim. kurt.","KS","ACF error"],panels(WINDOWS,6,tickers))
-    write_four_asset_table(small)
+    curves = pd.read_csv(DATA / "four-asset-acf.csv.gz", dtype={"window": str})
+    spy_curves = pd.read_csv(DATA / "single-spy-acf.csv.gz", dtype={"window": str})
+    write_spy_acf_table(spy_curves, curves)
+    write_four_asset_table(add_temporal_errors(small, curves))
 
     rows=[]
     for sector, d in details.groupby("sector"):

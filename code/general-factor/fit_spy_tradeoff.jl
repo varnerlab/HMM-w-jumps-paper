@@ -73,7 +73,7 @@ function tradeoff()
     for (window,idx) in [("Training",training_dates),("2025",findall(d -> year(d)==2025, dates)),
                           ("2026",findall(d -> year(d)==2026, dates))]
         g = excess_growth_rates(prices[idx];rf=0.0)
-        target = (sorted=sort(g),curve=lag_curve(g))
+        target = score_reference(g)
         function record!(name,e,d,seed,candidate,forced,x)
             push!(rows,(;window,first_close=first(dates[idx]),last_close=last(dates[idx]),days=length(g),
                 model=name,epsilon=e,duration=d,seed,candidate,forced,score(x,target)...,

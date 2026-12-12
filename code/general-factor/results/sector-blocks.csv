@@ -131,6 +131,72 @@ Training,Observed,Utilities,Utilities,0.6055801918539708
 2025,Observed,Materials,Utilities,0.18909273613544347
 2025,Observed,Real Estate,Utilities,0.32781985824924875
 2025,Observed,Utilities,Utilities,0.45823317954511245
+2026,Observed,Communication Services,Communication Services,0.21317546009170107
+2026,Observed,Communication Services,Consumer Discretionary,0.17307775064954575
+2026,Observed,Consumer Discretionary,Consumer Discretionary,0.3030488208768557
+2026,Observed,Communication Services,Consumer Staples,0.14401610368755977
+2026,Observed,Consumer Discretionary,Consumer Staples,0.18087403095548069
+2026,Observed,Consumer Staples,Consumer Staples,0.32556650342865134
+2026,Observed,Communication Services,Energy,-0.037450456151518666
+2026,Observed,Consumer Discretionary,Energy,-0.13174500187631277
+2026,Observed,Consumer Staples,Energy,-0.008307404991690692
+2026,Observed,Energy,Energy,0.4892186240218652
+2026,Observed,Communication Services,Financials,0.173142251816117
+2026,Observed,Consumer Discretionary,Financials,0.21385812702482448
+2026,Observed,Consumer Staples,Financials,0.11680518894025801
+2026,Observed,Energy,Financials,-0.03464255124424131
+2026,Observed,Financials,Financials,0.30553869497483116
+2026,Observed,Communication Services,Health Care,0.12903945559246044
+2026,Observed,Consumer Discretionary,Health Care,0.1893137185943063
+2026,Observed,Consumer Staples,Health Care,0.1509426544561171
+2026,Observed,Energy,Health Care,-0.04990929754665947
+2026,Observed,Financials,Health Care,0.16980307872654773
+2026,Observed,Health Care,Health Care,0.22638616282276283
+2026,Observed,Communication Services,Industrials,0.09802091379030184
+2026,Observed,Consumer Discretionary,Industrials,0.2071280397887165
+2026,Observed,Consumer Staples,Industrials,0.0926154659086365
+2026,Observed,Energy,Industrials,-0.03175056383781106
+2026,Observed,Financials,Industrials,0.17736227113031844
+2026,Observed,Health Care,Industrials,0.14253459749247385
+2026,Observed,Industrials,Industrials,0.25231234939342956
+2026,Observed,Communication Services,Information Technology,0.05384585834047468
+2026,Observed,Consumer Discretionary,Information Technology,0.09254542494293831
+2026,Observed,Consumer Staples,Information Technology,-0.05806722650596256
+2026,Observed,Energy,Information Technology,-0.0030501715911757194
+2026,Observed,Financials,Information Technology,0.09022698184672213
+2026,Observed,Health Care,Information Technology,0.04741055707662946
+2026,Observed,Industrials,Information Technology,0.1242806712340682
+2026,Observed,Information Technology,Information Technology,0.1985526370813819
+2026,Observed,Communication Services,Materials,0.10828906840474518
+2026,Observed,Consumer Discretionary,Materials,0.21610580658405348
+2026,Observed,Consumer Staples,Materials,0.14654179252788047
+2026,Observed,Energy,Materials,-0.020969706343276186
+2026,Observed,Financials,Materials,0.150805422120854
+2026,Observed,Health Care,Materials,0.148254118273394
+2026,Observed,Industrials,Materials,0.215180960635325
+2026,Observed,Information Technology,Materials,0.08845545711624356
+2026,Observed,Materials,Materials,0.2770190109674694
+2026,Observed,Communication Services,Real Estate,0.1578895618453018
+2026,Observed,Consumer Discretionary,Real Estate,0.22854999310831045
+2026,Observed,Consumer Staples,Real Estate,0.22383849866138242
+2026,Observed,Energy,Real Estate,-0.043203525013306626
+2026,Observed,Financials,Real Estate,0.20417080846979874
+2026,Observed,Health Care,Real Estate,0.18255625610205137
+2026,Observed,Industrials,Real Estate,0.1801880712269147
+2026,Observed,Information Technology,Real Estate,0.02789436614780973
+2026,Observed,Materials,Real Estate,0.19024474553439988
+2026,Observed,Real Estate,Real Estate,0.3743299450413052
+2026,Observed,Communication Services,Utilities,0.05068574367048699
+2026,Observed,Consumer Discretionary,Utilities,0.10317994213605977
+2026,Observed,Consumer Staples,Utilities,0.2071275925823941
+2026,Observed,Energy,Utilities,0.04322525008294488
+2026,Observed,Financials,Utilities,0.07785540789662757
+2026,Observed,Health Care,Utilities,0.09057866368352713
+2026,Observed,Industrials,Utilities,0.12471392789110826
+2026,Observed,Information Technology,Utilities,-0.039275915120729386
+2026,Observed,Materials,Utilities,0.13476582797640277
+2026,Observed,Real Estate,Utilities,0.2717679905496414
+2026,Observed,Utilities,Utilities,0.5173314388427367
 Training,Market,Communication Services,Communication Services,0.28636414451618436
 Training,Market,Communication Services,Consumer Discretionary,0.29614866396929196
 Training,Market,Consumer Discretionary,Consumer Discretionary,0.30542213176957966
@@ -263,6 +329,72 @@ Training,Market,Utilities,Utilities,0.20431105230522162
 2025,Market,Materials,Utilities,0.26956526545335036
 2025,Market,Real Estate,Utilities,0.264297623235122
 2025,Market,Utilities,Utilities,0.2175258166409259
+2026,Market,Communication Services,Communication Services,0.28671424087185216
+2026,Market,Communication Services,Consumer Discretionary,0.29676598831720785
+2026,Market,Consumer Discretionary,Consumer Discretionary,0.30700789062930395
+2026,Market,Communication Services,Consumer Staples,0.22330739926362408
+2026,Market,Consumer Discretionary,Consumer Staples,0.23089577174856735
+2026,Market,Consumer Staples,Consumer Staples,0.17297358885355896
+2026,Market,Communication Services,Energy,0.2624562271878229
+2026,Market,Consumer Discretionary,Energy,0.2716240043087407
+2026,Market,Consumer Staples,Energy,0.2040255008759177
+2026,Market,Energy,Energy,0.24007531332666895
+2026,Market,Communication Services,Financials,0.3391429514274204
+2026,Market,Consumer Discretionary,Financials,0.3509211054989978
+2026,Market,Consumer Staples,Financials,0.26387504415155816
+2026,Market,Energy,Financials,0.310415439991043
+2026,Market,Financials,Financials,0.4012426740156111
+2026,Market,Communication Services,Health Care,0.2748134990474077
+2026,Market,Consumer Discretionary,Health Care,0.2842342794949448
+2026,Market,Consumer Staples,Health Care,0.21386909644354843
+2026,Market,Energy,Health Care,0.2513386103796328
+2026,Market,Financials,Health Care,0.32478417661095854
+2026,Market,Health Care,Health Care,0.2628079626148962
+2026,Market,Communication Services,Industrials,0.32478875962126297
+2026,Market,Consumer Discretionary,Industrials,0.3361713168994412
+2026,Market,Consumer Staples,Industrials,0.2527328055577113
+2026,Market,Energy,Industrials,0.2974027036464574
+2026,Market,Financials,Industrials,0.38452328125260715
+2026,Market,Health Care,Industrials,0.310838518323027
+2026,Market,Industrials,Industrials,0.36787263470547404
+2026,Market,Communication Services,Information Technology,0.32667342290596485
+2026,Market,Consumer Discretionary,Information Technology,0.33814077149706534
+2026,Market,Consumer Staples,Information Technology,0.2544985326212195
+2026,Market,Energy,Information Technology,0.2988690079749483
+2026,Market,Financials,Information Technology,0.386782187175321
+2026,Market,Health Care,Information Technology,0.31302393247397725
+2026,Market,Industrials,Information Technology,0.370255763489991
+2026,Market,Information Technology,Information Technology,0.37275918053735274
+2026,Market,Communication Services,Materials,0.30151906153686225
+2026,Market,Consumer Discretionary,Materials,0.31172241067116097
+2026,Market,Consumer Staples,Materials,0.23453023983551483
+2026,Market,Energy,Materials,0.2755216257340246
+2026,Market,Financials,Materials,0.35652310056175496
+2026,Market,Health Care,Materials,0.28869002576072644
+2026,Market,Industrials,Materials,0.3412224578027641
+2026,Market,Information Technology,Materials,0.34353848861396097
+2026,Market,Materials,Materials,0.31687638046031386
+2026,Market,Communication Services,Real Estate,0.2949531382458169
+2026,Market,Consumer Discretionary,Real Estate,0.3051172156818137
+2026,Market,Consumer Staples,Real Estate,0.22968274867974178
+2026,Market,Energy,Real Estate,0.26970373127459296
+2026,Market,Financials,Real Estate,0.34901459874354035
+2026,Market,Health Care,Real Estate,0.2828523469060606
+2026,Market,Industrials,Real Estate,0.3341793873083593
+2026,Market,Information Technology,Real Estate,0.3363620144975892
+2026,Market,Materials,Real Estate,0.31034552109109614
+2026,Market,Real Estate,Real Estate,0.30287306999557106
+2026,Market,Communication Services,Utilities,0.24255707413645494
+2026,Market,Consumer Discretionary,Utilities,0.25076763322137446
+2026,Market,Consumer Staples,Utilities,0.18852510949822293
+2026,Market,Energy,Utilities,0.2213589937835207
+2026,Market,Financials,Utilities,0.2865287478578399
+2026,Market,Health Care,Utilities,0.2312409992725371
+2026,Market,Industrials,Utilities,0.2739968404192016
+2026,Market,Information Technology,Utilities,0.27598556040110356
+2026,Market,Materials,Utilities,0.2540260780841506
+2026,Market,Real Estate,Utilities,0.24922550152698725
+2026,Market,Utilities,Utilities,0.20491052078663544
 Training,Sector raw,Communication Services,Communication Services,0.37296541459558213
 Training,Sector raw,Communication Services,Consumer Discretionary,0.2964549862100726
 Training,Sector raw,Consumer Discretionary,Consumer Discretionary,0.39371299804089055
@@ -395,6 +527,72 @@ Training,Sector raw,Utilities,Utilities,0.6151873277056499
 2025,Sector raw,Materials,Utilities,0.27729058699101394
 2025,Sector raw,Real Estate,Utilities,0.27634204762843606
 2025,Sector raw,Utilities,Utilities,0.6143547719217606
+2026,Sector raw,Communication Services,Communication Services,0.37731632168068524
+2026,Sector raw,Communication Services,Consumer Discretionary,0.2947167683417862
+2026,Sector raw,Consumer Discretionary,Consumer Discretionary,0.3980787758988476
+2026,Sector raw,Communication Services,Consumer Staples,0.23863562362348545
+2026,Sector raw,Consumer Discretionary,Consumer Staples,0.2338407808553716
+2026,Sector raw,Consumer Staples,Consumer Staples,0.3521575250986526
+2026,Sector raw,Communication Services,Energy,0.2621550242261055
+2026,Sector raw,Consumer Discretionary,Energy,0.25506143294510897
+2026,Sector raw,Consumer Staples,Energy,0.19691575713212014
+2026,Sector raw,Energy,Energy,0.6222842708487334
+2026,Sector raw,Communication Services,Financials,0.34906195241480586
+2026,Sector raw,Consumer Discretionary,Financials,0.3511189920038297
+2026,Sector raw,Consumer Staples,Financials,0.27383704248066276
+2026,Sector raw,Energy,Financials,0.2993999161658033
+2026,Sector raw,Financials,Financials,0.5194104515885287
+2026,Sector raw,Communication Services,Health Care,0.279406987402045
+2026,Sector raw,Consumer Discretionary,Health Care,0.2820691420185283
+2026,Sector raw,Consumer Staples,Health Care,0.22160528212889014
+2026,Sector raw,Energy,Health Care,0.23979038509834857
+2026,Sector raw,Financials,Health Care,0.33061009601325997
+2026,Sector raw,Health Care,Health Care,0.3666063864845654
+2026,Sector raw,Communication Services,Industrials,0.3289923683665136
+2026,Sector raw,Consumer Discretionary,Industrials,0.3298829616796251
+2026,Sector raw,Consumer Staples,Industrials,0.2641682279444132
+2026,Sector raw,Energy,Industrials,0.27793124434305405
+2026,Sector raw,Financials,Industrials,0.3871676414907953
+2026,Sector raw,Health Care,Industrials,0.31370266401625
+2026,Sector raw,Industrials,Industrials,0.4624151819634334
+2026,Sector raw,Communication Services,Information Technology,0.329973352813627
+2026,Sector raw,Consumer Discretionary,Information Technology,0.33572913808349
+2026,Sector raw,Consumer Staples,Information Technology,0.2602040583632914
+2026,Sector raw,Energy,Information Technology,0.28609709526686433
+2026,Sector raw,Financials,Information Technology,0.3909759215864482
+2026,Sector raw,Health Care,Information Technology,0.3128037073430306
+2026,Sector raw,Industrials,Information Technology,0.37288536122120697
+2026,Sector raw,Information Technology,Information Technology,0.4431362282294664
+2026,Sector raw,Communication Services,Materials,0.30397715115724355
+2026,Sector raw,Consumer Discretionary,Materials,0.3079238823330717
+2026,Sector raw,Consumer Staples,Materials,0.23686063319319767
+2026,Sector raw,Energy,Materials,0.2566732274034972
+2026,Sector raw,Financials,Materials,0.35729940110352054
+2026,Sector raw,Health Care,Materials,0.2909575867032764
+2026,Sector raw,Industrials,Materials,0.33752029891584867
+2026,Sector raw,Information Technology,Materials,0.3386328557542918
+2026,Sector raw,Materials,Materials,0.4471383069272332
+2026,Sector raw,Communication Services,Real Estate,0.28918053845528574
+2026,Sector raw,Consumer Discretionary,Real Estate,0.29046348478787476
+2026,Sector raw,Consumer Staples,Real Estate,0.23305651293618862
+2026,Sector raw,Energy,Real Estate,0.2492556395587678
+2026,Sector raw,Financials,Real Estate,0.34447035052359704
+2026,Sector raw,Health Care,Real Estate,0.2800701170220477
+2026,Sector raw,Industrials,Real Estate,0.3270696392807242
+2026,Sector raw,Information Technology,Real Estate,0.33492530903798456
+2026,Sector raw,Materials,Real Estate,0.30081722544974476
+2026,Sector raw,Real Estate,Real Estate,0.5690642561253744
+2026,Sector raw,Communication Services,Utilities,0.25411402387849163
+2026,Sector raw,Consumer Discretionary,Utilities,0.24947232482235057
+2026,Sector raw,Consumer Staples,Utilities,0.20614852639402548
+2026,Sector raw,Energy,Utilities,0.2130913416544625
+2026,Sector raw,Financials,Utilities,0.2981871739113622
+2026,Sector raw,Health Care,Utilities,0.24130616297300472
+2026,Sector raw,Industrials,Utilities,0.2867104753132472
+2026,Sector raw,Information Technology,Utilities,0.28478204102022164
+2026,Sector raw,Materials,Utilities,0.257097972515677
+2026,Sector raw,Real Estate,Utilities,0.2620861661528635
+2026,Sector raw,Utilities,Utilities,0.6118188826779958
 Training,Sectors,Communication Services,Communication Services,0.35894794027068916
 Training,Sectors,Communication Services,Consumer Discretionary,0.312918532473305
 Training,Sectors,Consumer Discretionary,Consumer Discretionary,0.38838266484923445
@@ -527,6 +725,72 @@ Training,Sectors,Utilities,Utilities,0.6060492497947445
 2025,Sectors,Materials,Utilities,0.2989401307310353
 2025,Sectors,Real Estate,Utilities,0.4448498320020803
 2025,Sectors,Utilities,Utilities,0.6142221611288049
+2026,Sectors,Communication Services,Communication Services,0.3665669741371399
+2026,Sectors,Communication Services,Consumer Discretionary,0.31167700202646076
+2026,Sectors,Consumer Discretionary,Consumer Discretionary,0.39271631447649286
+2026,Sectors,Communication Services,Consumer Staples,0.2269736053430841
+2026,Sectors,Consumer Discretionary,Consumer Staples,0.2241534781251798
+2026,Sectors,Consumer Staples,Consumer Staples,0.34929096181088937
+2026,Sectors,Communication Services,Energy,0.26582314584548145
+2026,Sectors,Consumer Discretionary,Energy,0.292965717275388
+2026,Sectors,Consumer Staples,Energy,0.1885916334030126
+2026,Sectors,Energy,Energy,0.6218507578777023
+2026,Sectors,Communication Services,Financials,0.3502040092086883
+2026,Sectors,Consumer Discretionary,Financials,0.3779997500561706
+2026,Sectors,Consumer Staples,Financials,0.2740153977746907
+2026,Sectors,Energy,Financials,0.3831129117165137
+2026,Sectors,Financials,Financials,0.5104959705009331
+2026,Sectors,Communication Services,Health Care,0.27354540612848255
+2026,Sectors,Consumer Discretionary,Health Care,0.2795560806096773
+2026,Sectors,Consumer Staples,Health Care,0.2435358801382806
+2026,Sectors,Energy,Health Care,0.22581282593770893
+2026,Sectors,Financials,Health Care,0.3293338522657068
+2026,Sectors,Health Care,Health Care,0.3656219953056635
+2026,Sectors,Communication Services,Industrials,0.3280173483773209
+2026,Sectors,Consumer Discretionary,Industrials,0.3712151688677193
+2026,Sectors,Consumer Staples,Industrials,0.2679047645177991
+2026,Sectors,Energy,Industrials,0.3457131126947194
+2026,Sectors,Financials,Industrials,0.4361528170742817
+2026,Sectors,Health Care,Industrials,0.31833153472526404
+2026,Sectors,Industrials,Industrials,0.45761232142479075
+2026,Sectors,Communication Services,Information Technology,0.3317296967079123
+2026,Sectors,Consumer Discretionary,Information Technology,0.34475380286914253
+2026,Sectors,Consumer Staples,Information Technology,0.21591230046135007
+2026,Sectors,Energy,Information Technology,0.2666517414598916
+2026,Sectors,Financials,Information Technology,0.3704343765064703
+2026,Sectors,Health Care,Information Technology,0.3098586823709143
+2026,Sectors,Industrials,Information Technology,0.37055545697230713
+2026,Sectors,Information Technology,Information Technology,0.44069955248389264
+2026,Sectors,Communication Services,Materials,0.3074625714401391
+2026,Sectors,Consumer Discretionary,Materials,0.3442186134150441
+2026,Sectors,Consumer Staples,Materials,0.2540847793715363
+2026,Sectors,Energy,Materials,0.36353366608404036
+2026,Sectors,Financials,Materials,0.411877774059883
+2026,Sectors,Health Care,Materials,0.29625720759749835
+2026,Sectors,Industrials,Materials,0.4088338707662567
+2026,Sectors,Information Technology,Materials,0.3347676305497062
+2026,Sectors,Materials,Materials,0.44794085972007025
+2026,Sectors,Communication Services,Real Estate,0.29857242158061326
+2026,Sectors,Consumer Discretionary,Real Estate,0.3370010307803486
+2026,Sectors,Consumer Staples,Real Estate,0.2944417843977959
+2026,Sectors,Energy,Real Estate,0.29169689026080087
+2026,Sectors,Financials,Real Estate,0.38372706202841844
+2026,Sectors,Health Care,Real Estate,0.3008159336503717
+2026,Sectors,Industrials,Real Estate,0.36397444799061207
+2026,Sectors,Information Technology,Real Estate,0.3072250734353196
+2026,Sectors,Materials,Real Estate,0.3450370014503711
+2026,Sectors,Real Estate,Real Estate,0.5568554726208073
+2026,Sectors,Communication Services,Utilities,0.23806578099098813
+2026,Sectors,Consumer Discretionary,Utilities,0.23823209220609015
+2026,Sectors,Consumer Staples,Utilities,0.3288142890714468
+2026,Sectors,Energy,Utilities,0.23307274704288877
+2026,Sectors,Financials,Utilities,0.3125111828138568
+2026,Sectors,Health Care,Utilities,0.2711873709066621
+2026,Sectors,Industrials,Utilities,0.3008546872597472
+2026,Sectors,Information Technology,Utilities,0.22256668451701284
+2026,Sectors,Materials,Utilities,0.28886658317481473
+2026,Sectors,Real Estate,Utilities,0.4414342867360763
+2026,Sectors,Utilities,Utilities,0.6053702316261902
 Training,Economic,Communication Services,Communication Services,0.28639129860897866
 Training,Economic,Communication Services,Consumer Discretionary,0.2955842172911847
 Training,Economic,Consumer Discretionary,Consumer Discretionary,0.304419741133008
@@ -659,6 +923,72 @@ Training,Economic,Utilities,Utilities,0.21814267818412433
 2025,Economic,Materials,Utilities,0.265271793271381
 2025,Economic,Real Estate,Utilities,0.2780970822520042
 2025,Economic,Utilities,Utilities,0.23139768483657347
+2026,Economic,Communication Services,Communication Services,0.2847332217274084
+2026,Economic,Communication Services,Consumer Discretionary,0.29581305087080795
+2026,Economic,Consumer Discretionary,Consumer Discretionary,0.30672123787591715
+2026,Economic,Communication Services,Consumer Staples,0.22422658265275092
+2026,Economic,Consumer Discretionary,Consumer Staples,0.23142775139246416
+2026,Economic,Consumer Staples,Consumer Staples,0.17676480837944225
+2026,Economic,Communication Services,Energy,0.25276101365867676
+2026,Economic,Consumer Discretionary,Energy,0.26773974566681924
+2026,Economic,Consumer Staples,Energy,0.1882243382239235
+2026,Economic,Energy,Energy,0.34616977334852417
+2026,Economic,Communication Services,Financials,0.3381070642248171
+2026,Economic,Consumer Discretionary,Financials,0.3500610802521482
+2026,Economic,Consumer Staples,Financials,0.2604346633730967
+2026,Economic,Energy,Financials,0.32851186390665704
+2026,Economic,Financials,Financials,0.4124719638671193
+2026,Economic,Communication Services,Health Care,0.27445662555209227
+2026,Economic,Consumer Discretionary,Health Care,0.2839034148083169
+2026,Economic,Consumer Staples,Health Care,0.2152174164347152
+2026,Economic,Energy,Health Care,0.24162736777762212
+2026,Economic,Financials,Health Care,0.32301013030304454
+2026,Economic,Health Care,Health Care,0.262693847034645
+2026,Economic,Communication Services,Industrials,0.3216504030791896
+2026,Economic,Consumer Discretionary,Industrials,0.3335786534776445
+2026,Economic,Consumer Staples,Industrials,0.24949222222968737
+2026,Economic,Energy,Industrials,0.30156205604221487
+2026,Economic,Financials,Industrials,0.3868426614240784
+2026,Economic,Health Care,Industrials,0.30788690556379594
+2026,Economic,Industrials,Industrials,0.3655349715551534
+2026,Economic,Communication Services,Information Technology,0.32700581645092675
+2026,Economic,Consumer Discretionary,Information Technology,0.3385786646877965
+2026,Economic,Consumer Staples,Information Technology,0.25596902456771914
+2026,Economic,Energy,Information Technology,0.292942654598811
+2026,Economic,Financials,Information Technology,0.3867946242013153
+2026,Economic,Health Care,Information Technology,0.3134974536257789
+2026,Economic,Industrials,Information Technology,0.36828349021107193
+2026,Economic,Information Technology,Information Technology,0.3739575338244322
+2026,Economic,Communication Services,Materials,0.3002913183549404
+2026,Economic,Consumer Discretionary,Materials,0.3125125334352413
+2026,Economic,Consumer Staples,Materials,0.23151105407533726
+2026,Economic,Energy,Materials,0.29246577601867013
+2026,Economic,Financials,Materials,0.36328855684499567
+2026,Economic,Health Care,Materials,0.2865351243325612
+2026,Economic,Industrials,Materials,0.34278031707630796
+2026,Economic,Information Technology,Materials,0.34286954953832904
+2026,Economic,Materials,Materials,0.32397323422487856
+2026,Economic,Communication Services,Real Estate,0.29394631759287015
+2026,Economic,Consumer Discretionary,Real Estate,0.306691287257192
+2026,Economic,Consumer Staples,Real Estate,0.23235707115555176
+2026,Economic,Energy,Real Estate,0.25581883897642566
+2026,Economic,Financials,Real Estate,0.3378134191011765
+2026,Economic,Health Care,Real Estate,0.28198729785519183
+2026,Economic,Industrials,Real Estate,0.32760886791824706
+2026,Economic,Information Technology,Real Estate,0.33599182158856444
+2026,Economic,Materials,Real Estate,0.30716256535036907
+2026,Economic,Real Estate,Real Estate,0.3153791184302413
+2026,Economic,Communication Services,Utilities,0.2434783043571437
+2026,Economic,Consumer Discretionary,Utilities,0.253978351299338
+2026,Economic,Consumer Staples,Utilities,0.19373261479250853
+2026,Economic,Energy,Utilities,0.20752991535132725
+2026,Economic,Financials,Utilities,0.27667180728686513
+2026,Economic,Health Care,Utilities,0.23455242936711945
+2026,Economic,Industrials,Utilities,0.2696685004167008
+2026,Economic,Information Technology,Utilities,0.27878884071368876
+2026,Economic,Materials,Utilities,0.25173656009134665
+2026,Economic,Real Estate,Utilities,0.26394585506209955
+2026,Economic,Utilities,Utilities,0.22081220966566337
 Training,Unmixed,Communication Services,Communication Services,0.3723176767113114
 Training,Unmixed,Communication Services,Consumer Discretionary,0.2947053460173473
 Training,Unmixed,Consumer Discretionary,Consumer Discretionary,0.3859986436717304
@@ -791,6 +1121,72 @@ Training,Unmixed,Utilities,Utilities,0.6249791628407808
 2025,Unmixed,Materials,Utilities,0.24900692281841078
 2025,Unmixed,Real Estate,Utilities,0.3056975758380094
 2025,Unmixed,Utilities,Utilities,0.6243292067483085
+2026,Unmixed,Communication Services,Communication Services,0.3747955810965645
+2026,Unmixed,Communication Services,Consumer Discretionary,0.2927614299291702
+2026,Unmixed,Consumer Discretionary,Consumer Discretionary,0.391382271029118
+2026,Unmixed,Communication Services,Consumer Staples,0.24387762240015354
+2026,Unmixed,Consumer Discretionary,Consumer Staples,0.23475277861824112
+2026,Unmixed,Consumer Staples,Consumer Staples,0.3605991221912012
+2026,Unmixed,Communication Services,Energy,0.2087697752882917
+2026,Unmixed,Consumer Discretionary,Energy,0.20980718600337034
+2026,Unmixed,Consumer Staples,Energy,0.15329451515901443
+2026,Unmixed,Energy,Energy,0.6008663271792156
+2026,Unmixed,Communication Services,Financials,0.33320118937176846
+2026,Unmixed,Consumer Discretionary,Financials,0.32294826828411993
+2026,Unmixed,Consumer Staples,Financials,0.2572965155067547
+2026,Unmixed,Energy,Financials,0.2613985794118583
+2026,Unmixed,Financials,Financials,0.49905698556644734
+2026,Unmixed,Communication Services,Health Care,0.2800570393514456
+2026,Unmixed,Consumer Discretionary,Health Care,0.27676216265354125
+2026,Unmixed,Consumer Staples,Health Care,0.22552018695062076
+2026,Unmixed,Energy,Health Care,0.19287235696017577
+2026,Unmixed,Financials,Health Care,0.3103895455663011
+2026,Unmixed,Health Care,Health Care,0.3607654777113758
+2026,Unmixed,Communication Services,Industrials,0.3249704433033752
+2026,Unmixed,Consumer Discretionary,Industrials,0.3204302354695724
+2026,Unmixed,Consumer Staples,Industrials,0.25968241358806277
+2026,Unmixed,Energy,Industrials,0.2450218490726202
+2026,Unmixed,Financials,Industrials,0.37153169329179514
+2026,Unmixed,Health Care,Industrials,0.3060438167204532
+2026,Unmixed,Industrials,Industrials,0.446902436810087
+2026,Unmixed,Communication Services,Information Technology,0.32871968400398516
+2026,Unmixed,Consumer Discretionary,Information Technology,0.3285153261579903
+2026,Unmixed,Consumer Staples,Information Technology,0.26577318429837554
+2026,Unmixed,Energy,Information Technology,0.23008330655068657
+2026,Unmixed,Financials,Information Technology,0.36458618575662227
+2026,Unmixed,Health Care,Information Technology,0.3118344902500261
+2026,Unmixed,Industrials,Information Technology,0.3625472486729612
+2026,Unmixed,Information Technology,Information Technology,0.4364021282309426
+2026,Unmixed,Communication Services,Materials,0.2885480396924506
+2026,Unmixed,Consumer Discretionary,Materials,0.2876080707401826
+2026,Unmixed,Consumer Staples,Materials,0.21986933876533726
+2026,Unmixed,Energy,Materials,0.22039856712190717
+2026,Unmixed,Financials,Materials,0.33469681108751637
+2026,Unmixed,Health Care,Materials,0.27121953044877206
+2026,Unmixed,Industrials,Materials,0.32094647227445966
+2026,Unmixed,Information Technology,Materials,0.3168538157045393
+2026,Unmixed,Materials,Materials,0.41571443249122425
+2026,Unmixed,Communication Services,Real Estate,0.29539723455643285
+2026,Unmixed,Consumer Discretionary,Real Estate,0.30218009383823774
+2026,Unmixed,Consumer Staples,Real Estate,0.2448207049234245
+2026,Unmixed,Energy,Real Estate,0.20073761339013782
+2026,Unmixed,Financials,Real Estate,0.3080273878329978
+2026,Unmixed,Health Care,Real Estate,0.2870807315294891
+2026,Unmixed,Industrials,Real Estate,0.31790622660860945
+2026,Unmixed,Information Technology,Real Estate,0.33537787380111383
+2026,Unmixed,Materials,Real Estate,0.2828895262668075
+2026,Unmixed,Real Estate,Real Estate,0.5640147575201293
+2026,Unmixed,Communication Services,Utilities,0.26074142795086874
+2026,Unmixed,Consumer Discretionary,Utilities,0.2586707761166663
+2026,Unmixed,Consumer Staples,Utilities,0.22434884400316704
+2026,Unmixed,Energy,Utilities,0.1636000434536191
+2026,Unmixed,Financials,Utilities,0.2601839624594887
+2026,Unmixed,Health Care,Utilities,0.24341314927126567
+2026,Unmixed,Industrials,Utilities,0.2695453597596024
+2026,Unmixed,Information Technology,Utilities,0.2865959060661253
+2026,Unmixed,Materials,Utilities,0.23368513469939328
+2026,Unmixed,Real Estate,Utilities,0.28986278912478625
+2026,Unmixed,Utilities,Utilities,0.6272362030733
 Training,General,Communication Services,Communication Services,0.3597375928804875
 Training,General,Communication Services,Consumer Discretionary,0.31396711721824555
 Training,General,Consumer Discretionary,Consumer Discretionary,0.3894645440689112
@@ -923,3 +1319,69 @@ Training,General,Utilities,Utilities,0.6066618411840704
 2025,General,Materials,Utilities,0.30383161268850334
 2025,General,Real Estate,Utilities,0.44990448552332946
 2025,General,Utilities,Utilities,0.6149991437614667
+2026,General,Communication Services,Communication Services,0.3616588187646691
+2026,General,Communication Services,Consumer Discretionary,0.3106655368709252
+2026,General,Consumer Discretionary,Consumer Discretionary,0.39713213368452005
+2026,General,Communication Services,Consumer Staples,0.22421365401409124
+2026,General,Consumer Discretionary,Consumer Staples,0.22511356955429696
+2026,General,Consumer Staples,Consumer Staples,0.3613402838663506
+2026,General,Communication Services,Energy,0.2677362732225227
+2026,General,Consumer Discretionary,Energy,0.2975836405793506
+2026,General,Consumer Staples,Energy,0.19218318063198228
+2026,General,Energy,Energy,0.6383976503448369
+2026,General,Communication Services,Financials,0.3487301218903364
+2026,General,Consumer Discretionary,Financials,0.3759487134987269
+2026,General,Consumer Staples,Financials,0.27503779892270974
+2026,General,Energy,Financials,0.39048155073172
+2026,General,Financials,Financials,0.5123299733482233
+2026,General,Communication Services,Health Care,0.2720354914176056
+2026,General,Consumer Discretionary,Health Care,0.2734977891887451
+2026,General,Consumer Staples,Health Care,0.24489512090656787
+2026,General,Energy,Health Care,0.23135041979463605
+2026,General,Financials,Health Care,0.32629683383359287
+2026,General,Health Care,Health Care,0.3553811813557596
+2026,General,Communication Services,Industrials,0.3290083524089761
+2026,General,Consumer Discretionary,Industrials,0.3748009250785097
+2026,General,Consumer Staples,Industrials,0.27187365278847475
+2026,General,Energy,Industrials,0.35730494845977095
+2026,General,Financials,Industrials,0.4397302797257653
+2026,General,Health Care,Industrials,0.31637281049595456
+2026,General,Industrials,Industrials,0.4590202140215722
+2026,General,Communication Services,Information Technology,0.32729135578832735
+2026,General,Consumer Discretionary,Information Technology,0.3425085340570686
+2026,General,Consumer Staples,Information Technology,0.2104287733099314
+2026,General,Energy,Information Technology,0.2707435537542624
+2026,General,Financials,Information Technology,0.36329087759146816
+2026,General,Health Care,Information Technology,0.3029086322358757
+2026,General,Industrials,Information Technology,0.3648714791377034
+2026,General,Information Technology,Information Technology,0.4340272791605749
+2026,General,Communication Services,Materials,0.30780928513187283
+2026,General,Consumer Discretionary,Materials,0.34693805628202556
+2026,General,Consumer Staples,Materials,0.2568133620465951
+2026,General,Energy,Materials,0.36990475191632405
+2026,General,Financials,Materials,0.41464282277891484
+2026,General,Health Care,Materials,0.29384002736496473
+2026,General,Industrials,Materials,0.41124591613935524
+2026,General,Information Technology,Materials,0.33203497256597664
+2026,General,Materials,Materials,0.4461876709986979
+2026,General,Communication Services,Real Estate,0.2997041871158224
+2026,General,Consumer Discretionary,Real Estate,0.3405126612361695
+2026,General,Consumer Staples,Real Estate,0.3006492560189503
+2026,General,Energy,Real Estate,0.30289564432576943
+2026,General,Financials,Real Estate,0.38854190707129543
+2026,General,Health Care,Real Estate,0.3003085890585392
+2026,General,Industrials,Real Estate,0.3711998078176909
+2026,General,Information Technology,Real Estate,0.30179391246469367
+2026,General,Materials,Real Estate,0.3526013439936587
+2026,General,Real Estate,Real Estate,0.5534529398587468
+2026,General,Communication Services,Utilities,0.23940534358234172
+2026,General,Consumer Discretionary,Utilities,0.2376758100601883
+2026,General,Consumer Staples,Utilities,0.34428756426249457
+2026,General,Energy,Utilities,0.23718154308552566
+2026,General,Financials,Utilities,0.3210414476974418
+2026,General,Health Care,Utilities,0.27167550642669364
+2026,General,Industrials,Utilities,0.3036462964243673
+2026,General,Information Technology,Utilities,0.21204366662169516
+2026,General,Materials,Utilities,0.29078162557258713
+2026,General,Real Estate,Utilities,0.4378900155866979
+2026,General,Utilities,Utilities,0.6165661141198405

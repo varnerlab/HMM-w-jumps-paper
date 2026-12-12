@@ -4,17 +4,29 @@
 Measure & Observed & \shortstack[r]{Single index\\(resampled)} & \shortstack[r]{Single index\\(modeled)} & \shortstack[r]{General\\factor model} & Gaussian & Student-$t$ & Vine \\
 \midrule
 \multicolumn{8}{l}{\emph{2016--2024 training}} \\
-Correlation error & --- & 0.064 & 0.063 & 0.026 & 0.103 & 0.078 & 0.169 \\
+Correlation error & --- & 0.064 & 0.063 & 0.026 & 0.103 & 0.078 & 0.068 \\
+ACF error, $g_t$ & --- & 0.044 & 0.044 & 0.043 & 0.045 & 0.046 & 0.045 \\
+ACF error, $|g_t|$ & --- & 0.179 & 0.171 & 0.174 & 0.189 & 0.189 & 0.189 \\
 Stock KS distance & --- & 0.037 & 0.038 & 0.056 & 0.020 & 0.020 & 0.020 \\
-Joint losses (\%) & 1.75 & 1.94 & 1.92 & 1.83 & 1.03 & 1.45 & 1.36 \\
+Joint losses (\%) & 1.75 & 1.94 & 1.92 & 1.83 & 1.03 & 1.45 & 1.53 \\
+21-day 5th pct. (\%) & -8.61 & -8.91 & -8.65 & -8.60 & -7.93 & -7.99 & -8.38 \\
+Below training cutoff (\%) & 5.04 & 5.39 & 5.08 & 4.97 & 4.06 & 4.01 & 4.70 \\
 \midrule
 \multicolumn{8}{l}{\emph{2025 out of sample}} \\
-Correlation error & --- & 0.259 & 0.258 & 0.240 & 0.216 & 0.223 & 0.175 \\
+Correlation error & --- & 0.259 & 0.258 & 0.240 & 0.216 & 0.223 & 0.195 \\
+ACF error, $g_t$ & --- & 0.073 & 0.072 & 0.074 & 0.073 & 0.072 & 0.074 \\
+ACF error, $|g_t|$ & --- & 0.105 & 0.104 & 0.103 & 0.104 & 0.106 & 0.105 \\
 Stock KS distance & --- & 0.086 & 0.082 & 0.098 & 0.083 & 0.083 & 0.083 \\
-Joint losses (\%) & 1.47 & 1.91 & 2.01 & 1.94 & 1.00 & 1.41 & 1.34 \\
+Joint losses (\%) & 1.47 & 1.91 & 2.01 & 1.94 & 1.00 & 1.41 & 1.51 \\
+21-day 5th pct. (\%) & -7.85 & -6.95 & -7.63 & -7.49 & -6.80 & -6.29 & -6.94 \\
+Below training cutoff (\%) & 3.06 & 1.75 & 3.28 & 3.71 & 1.75 & 1.75 & 1.75 \\
 \midrule
 \multicolumn{8}{l}{\emph{2026 out of sample through November 24}} \\
-Correlation error & --- & 0.294 & 0.294 & 0.248 & 0.172 & 0.181 & 0.136 \\
+Correlation error & --- & 0.294 & 0.294 & 0.248 & 0.172 & 0.181 & 0.186 \\
+ACF error, $g_t$ & --- & 0.084 & 0.084 & 0.085 & 0.083 & 0.082 & 0.083 \\
+ACF error, $|g_t|$ & --- & 0.091 & 0.094 & 0.093 & 0.093 & 0.093 & 0.092 \\
 Stock KS distance & --- & 0.107 & 0.111 & 0.101 & 0.116 & 0.116 & 0.116 \\
-Joint losses (\%) & 1.04 & 1.93 & 1.93 & 1.78 & 1.07 & 1.48 & 1.41 \\
+Joint losses (\%) & 1.04 & 1.93 & 1.93 & 1.78 & 1.07 & 1.48 & 1.56 \\
+21-day 5th pct. (\%) & -5.93 & -7.62 & -8.61 & -7.10 & -6.94 & -7.43 & -6.39 \\
+Below training cutoff (\%) & 1.95 & 4.39 & 5.12 & 2.44 & 3.17 & 3.41 & 1.95 \\
 \bottomrule\end{tabular}

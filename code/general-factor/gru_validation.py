@@ -5,7 +5,7 @@ import sys
 import numpy as np
 import pandas as pd
 import torch
-from validation_tables import DATA, SPY_WINDOWS, spy_daily, SINGLE_ASSET_SEEDS, acf, path_score
+from validation_tables import DATA, SPY_WINDOWS, spy_daily, SINGLE_ASSET_SEEDS, acf, lag_correlations, path_score
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"baseline-comparison"/"neural-baseline"))
 import train_gru as baseline
@@ -38,8 +38,9 @@ def main():
     for window in SPY_WINDOWS:
         y = frame[frame.window==window].daily_percent.to_numpy()
         ref, curve = np.sort(y), acf(y)
+        signed = lag_correlations(y)
         for j,seed in enumerate(seeds):
-            rows.append(path_score(result[:len(y),j],ref,curve,window,"GRU",seed))
+            rows.append(path_score(result[:len(y),j],ref,curve,signed,window,"GRU",seed))
     pd.DataFrame(rows).to_csv(DATA/"gru-validation.csv",index=False)
 
 

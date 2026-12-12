@@ -1,0 +1,925 @@
+roster,sector,ticker
+0,Communication Services,NWSA
+0,Communication Services,CMCSA
+0,Communication Services,TTWO
+0,Communication Services,TMUS
+0,Consumer Discretionary,HAS
+0,Consumer Discretionary,EBAY
+0,Consumer Discretionary,LVS
+0,Consumer Discretionary,ULTA
+0,Consumer Staples,TGT
+0,Consumer Staples,GIS
+0,Consumer Staples,KHC
+0,Consumer Staples,COST
+0,Energy,HAL
+0,Energy,CVX
+0,Energy,PSX
+0,Energy,KMI
+0,Financials,HBAN
+0,Financials,APO
+0,Financials,MTB
+0,Financials,NTRS
+0,Health Care,PFE
+0,Health Care,HUM
+0,Health Care,HCA
+0,Health Care,MRK
+0,Industrials,ALLE
+0,Industrials,LII
+0,Industrials,TXT
+0,Industrials,LHX
+0,Information Technology,NVDA
+0,Information Technology,AVGO
+0,Information Technology,TXN
+0,Information Technology,ACN
+0,Materials,BALL
+0,Materials,SHW
+0,Materials,CRH
+0,Materials,PKG
+0,Real Estate,KIM
+0,Real Estate,WELL
+0,Real Estate,HST
+0,Real Estate,REG
+0,Utilities,CMS
+0,Utilities,NI
+0,Utilities,SRE
+0,Utilities,EXC
+1,Communication Services,T
+1,Communication Services,CHTR
+1,Communication Services,NFLX
+1,Communication Services,NWS
+1,Consumer Discretionary,DHI
+1,Consumer Discretionary,LOW
+1,Consumer Discretionary,AZO
+1,Consumer Discretionary,LVS
+1,Consumer Staples,CL
+1,Consumer Staples,MKC
+1,Consumer Staples,MO
+1,Consumer Staples,MNST
+1,Energy,PSX
+1,Energy,HAL
+1,Energy,WMB
+1,Energy,COP
+1,Financials,CINF
+1,Financials,HIG
+1,Financials,PFG
+1,Financials,GL
+1,Health Care,LH
+1,Health Care,DHR
+1,Health Care,HCA
+1,Health Care,UNH
+1,Industrials,AXON
+1,Industrials,GE
+1,Industrials,NDSN
+1,Industrials,CPRT
+1,Information Technology,TXN
+1,Information Technology,ANET
+1,Information Technology,GDDY
+1,Information Technology,CTSH
+1,Materials,CF
+1,Materials,SHW
+1,Materials,NEM
+1,Materials,DD
+1,Real Estate,O
+1,Real Estate,CCI
+1,Real Estate,KIM
+1,Real Estate,SBAC
+1,Utilities,CMS
+1,Utilities,PEG
+1,Utilities,WEC
+1,Utilities,NRG
+2,Communication Services,TKO
+2,Communication Services,LYV
+2,Communication Services,DIS
+2,Communication Services,TMUS
+2,Consumer Discretionary,LULU
+2,Consumer Discretionary,GRMN
+2,Consumer Discretionary,SBUX
+2,Consumer Discretionary,LOW
+2,Consumer Staples,MO
+2,Consumer Staples,PEP
+2,Consumer Staples,SYY
+2,Consumer Staples,KDP
+2,Energy,TPL
+2,Energy,KMI
+2,Energy,WMB
+2,Energy,FANG
+2,Financials,BEN
+2,Financials,JKHY
+2,Financials,BLK
+2,Financials,AIZ
+2,Health Care,RMD
+2,Health Care,ABBV
+2,Health Care,HCA
+2,Health Care,GILD
+2,Industrials,GWW
+2,Industrials,IEX
+2,Industrials,LMT
+2,Industrials,UNP
+2,Information Technology,ADBE
+2,Information Technology,QCOM
+2,Information Technology,FFIV
+2,Information Technology,TRMB
+2,Materials,MLM
+2,Materials,ECL
+2,Materials,FCX
+2,Materials,SHW
+2,Real Estate,CCI
+2,Real Estate,CPT
+2,Real Estate,CBRE
+2,Real Estate,EQIX
+2,Utilities,ED
+2,Utilities,LNT
+2,Utilities,XEL
+2,Utilities,CMS
+3,Communication Services,OMC
+3,Communication Services,CHTR
+3,Communication Services,DIS
+3,Communication Services,GOOG
+3,Consumer Discretionary,BKNG
+3,Consumer Discretionary,TJX
+3,Consumer Discretionary,CCL
+3,Consumer Discretionary,ORLY
+3,Consumer Staples,DLTR
+3,Consumer Staples,CHD
+3,Consumer Staples,KDP
+3,Consumer Staples,MDLZ
+3,Energy,EOG
+3,Energy,APA
+3,Energy,MPC
+3,Energy,TRGP
+3,Financials,CINF
+3,Financials,BNY
+3,Financials,PRU
+3,Financials,USB
+3,Health Care,LLY
+3,Health Care,DXCM
+3,Health Care,TECH
+3,Health Care,ABBV
+3,Industrials,BA
+3,Industrials,LII
+3,Industrials,GD
+3,Industrials,CMI
+3,Information Technology,APH
+3,Information Technology,MSI
+3,Information Technology,NTAP
+3,Information Technology,WDC
+3,Materials,MOS
+3,Materials,BALL
+3,Materials,VMC
+3,Materials,PPG
+3,Real Estate,IRM
+3,Real Estate,REG
+3,Real Estate,AMT
+3,Real Estate,HST
+3,Utilities,NI
+3,Utilities,D
+3,Utilities,AWK
+3,Utilities,AEE
+4,Communication Services,FOX
+4,Communication Services,LYV
+4,Communication Services,TTWO
+4,Communication Services,T
+4,Consumer Discretionary,RL
+4,Consumer Discretionary,ULTA
+4,Consumer Discretionary,NKE
+4,Consumer Discretionary,MCD
+4,Consumer Staples,STZ
+4,Consumer Staples,BG
+4,Consumer Staples,DG
+4,Consumer Staples,CASY
+4,Energy,OKE
+4,Energy,COP
+4,Energy,SLB
+4,Energy,TPL
+4,Financials,SPGI
+4,Financials,MSCI
+4,Financials,IVZ
+4,Financials,WRB
+4,Health Care,UHS
+4,Health Care,REGN
+4,Health Care,HCA
+4,Health Care,LH
+4,Industrials,NSC
+4,Industrials,MAS
+4,Industrials,TXT
+4,Industrials,ALLE
+4,Information Technology,ANET
+4,Information Technology,KLAC
+4,Information Technology,CDW
+4,Information Technology,SWKS
+4,Materials,IP
+4,Materials,SHW
+4,Materials,STLD
+4,Materials,APD
+4,Real Estate,IRM
+4,Real Estate,ESS
+4,Real Estate,ARE
+4,Real Estate,PLD
+4,Utilities,PCG
+4,Utilities,ES
+4,Utilities,CMS
+4,Utilities,ATO
+5,Communication Services,T
+5,Communication Services,VZ
+5,Communication Services,NWSA
+5,Communication Services,TTWO
+5,Consumer Discretionary,TSLA
+5,Consumer Discretionary,EXPE
+5,Consumer Discretionary,GPC
+5,Consumer Discretionary,MAR
+5,Consumer Staples,HSY
+5,Consumer Staples,COST
+5,Consumer Staples,TAP
+5,Consumer Staples,SYY
+5,Energy,OXY
+5,Energy,FANG
+5,Energy,PSX
+5,Energy,TRGP
+5,Financials,XYZ
+5,Financials,BRK.B
+5,Financials,ICE
+5,Financials,RJF
+5,Health Care,SYK
+5,Health Care,IQV
+5,Health Care,AMGN
+5,Health Care,HUM
+5,Industrials,EFX
+5,Industrials,PWR
+5,Industrials,TT
+5,Industrials,GD
+5,Information Technology,PANW
+5,Information Technology,GDDY
+5,Information Technology,GEN
+5,Information Technology,MCHP
+5,Materials,MOS
+5,Materials,AVY
+5,Materials,IP
+5,Materials,IFF
+5,Real Estate,PLD
+5,Real Estate,KIM
+5,Real Estate,ARE
+5,Real Estate,IRM
+5,Utilities,NI
+5,Utilities,PEG
+5,Utilities,EXC
+5,Utilities,D
+6,Communication Services,TKO
+6,Communication Services,T
+6,Communication Services,VZ
+6,Communication Services,CMCSA
+6,Consumer Discretionary,NVR
+6,Consumer Discretionary,HAS
+6,Consumer Discretionary,CMG
+6,Consumer Discretionary,SBUX
+6,Consumer Staples,WMT
+6,Consumer Staples,ADM
+6,Consumer Staples,KO
+6,Consumer Staples,BF.B
+6,Energy,WMB
+6,Energy,OKE
+6,Energy,TRGP
+6,Energy,EOG
+6,Financials,STT
+6,Financials,FIS
+6,Financials,AXP
+6,Financials,IBKR
+6,Health Care,JNJ
+6,Health Care,IDXX
+6,Health Care,ZBH
+6,Health Care,BMY
+6,Industrials,URI
+6,Industrials,BR
+6,Industrials,ETN
+6,Industrials,EME
+6,Information Technology,VRSN
+6,Information Technology,GLW
+6,Information Technology,NVDA
+6,Information Technology,ZBRA
+6,Materials,VMC
+6,Materials,SHW
+6,Materials,FCX
+6,Materials,BALL
+6,Real Estate,KIM
+6,Real Estate,ESS
+6,Real Estate,SBAC
+6,Real Estate,MAA
+6,Utilities,EXC
+6,Utilities,ES
+6,Utilities,ED
+6,Utilities,CNP
+7,Communication Services,GOOGL
+7,Communication Services,META
+7,Communication Services,TKO
+7,Communication Services,OMC
+7,Consumer Discretionary,EBAY
+7,Consumer Discretionary,MAR
+7,Consumer Discretionary,ULTA
+7,Consumer Discretionary,BBY
+7,Consumer Staples,CL
+7,Consumer Staples,SJM
+7,Consumer Staples,KDP
+7,Consumer Staples,WMT
+7,Energy,EOG
+7,Energy,COP
+7,Energy,HAL
+7,Energy,OXY
+7,Financials,ARES
+7,Financials,BLK
+7,Financials,L
+7,Financials,TRV
+7,Health Care,CNC
+7,Health Care,HSIC
+7,Health Care,DGX
+7,Health Care,ZTS
+7,Industrials,EXPD
+7,Industrials,SNA
+7,Industrials,ALLE
+7,Industrials,FIX
+7,Information Technology,CSCO
+7,Information Technology,NTAP
+7,Information Technology,ORCL
+7,Information Technology,MPWR
+7,Materials,IP
+7,Materials,PKG
+7,Materials,LYB
+7,Materials,IFF
+7,Real Estate,CPT
+7,Real Estate,AMT
+7,Real Estate,DOC
+7,Real Estate,SPG
+7,Utilities,PEG
+7,Utilities,CNP
+7,Utilities,AEP
+7,Utilities,SRE
+8,Communication Services,CMCSA
+8,Communication Services,CHTR
+8,Communication Services,FOXA
+8,Communication Services,OMC
+8,Consumer Discretionary,HD
+8,Consumer Discretionary,MAR
+8,Consumer Discretionary,GPC
+8,Consumer Discretionary,GRMN
+8,Consumer Staples,TGT
+8,Consumer Staples,HSY
+8,Consumer Staples,KR
+8,Consumer Staples,DG
+8,Energy,KMI
+8,Energy,DVN
+8,Energy,PSX
+8,Energy,XOM
+8,Financials,MTB
+8,Financials,BAC
+8,Financials,AMP
+8,Financials,HIG
+8,Health Care,COO
+8,Health Care,RMD
+8,Health Care,ISRG
+8,Health Care,AMGN
+8,Industrials,DAL
+8,Industrials,PAYX
+8,Industrials,NSC
+8,Industrials,CAT
+8,Information Technology,PTC
+8,Information Technology,HPE
+8,Information Technology,WDC
+8,Information Technology,LITE
+8,Materials,PPG
+8,Materials,LYB
+8,Materials,SHW
+8,Materials,CF
+8,Real Estate,O
+8,Real Estate,CBRE
+8,Real Estate,REG
+8,Real Estate,ARE
+8,Utilities,PPL
+8,Utilities,NRG
+8,Utilities,ED
+8,Utilities,CMS
+9,Communication Services,TMUS
+9,Communication Services,LYV
+9,Communication Services,OMC
+9,Communication Services,NWS
+9,Consumer Discretionary,NCLH
+9,Consumer Discretionary,EXPE
+9,Consumer Discretionary,NVR
+9,Consumer Discretionary,DPZ
+9,Consumer Staples,TGT
+9,Consumer Staples,HRL
+9,Consumer Staples,KDP
+9,Consumer Staples,WMT
+9,Energy,FANG
+9,Energy,HAL
+9,Energy,KMI
+9,Energy,EOG
+9,Financials,L
+9,Financials,GL
+9,Financials,SYF
+9,Financials,BX
+9,Health Care,LH
+9,Health Care,WAT
+9,Health Care,BDX
+9,Health Care,LLY
+9,Industrials,URI
+9,Industrials,TDG
+9,Industrials,TT
+9,Industrials,CSX
+9,Information Technology,GLW
+9,Information Technology,MSI
+9,Information Technology,FSLR
+9,Information Technology,ADBE
+9,Materials,CRH
+9,Materials,AVY
+9,Materials,PPG
+9,Materials,VMC
+9,Real Estate,CSGP
+9,Real Estate,WY
+9,Real Estate,SBAC
+9,Real Estate,FRT
+9,Utilities,SO
+9,Utilities,ETR
+9,Utilities,SRE
+9,Utilities,D
+10,Communication Services,GOOG
+10,Communication Services,OMC
+10,Communication Services,META
+10,Communication Services,FOXA
+10,Consumer Discretionary,NVR
+10,Consumer Discretionary,HD
+10,Consumer Discretionary,NCLH
+10,Consumer Discretionary,CMG
+10,Consumer Staples,KDP
+10,Consumer Staples,CL
+10,Consumer Staples,STZ
+10,Consumer Staples,CHD
+10,Energy,PSX
+10,Energy,DVN
+10,Energy,VLO
+10,Energy,TPL
+10,Financials,CME
+10,Financials,CBOE
+10,Financials,WRB
+10,Financials,C
+10,Health Care,UNH
+10,Health Care,LLY
+10,Health Care,MDT
+10,Health Care,VEEV
+10,Industrials,GWW
+10,Industrials,GD
+10,Industrials,BLDR
+10,Industrials,FIX
+10,Information Technology,LRCX
+10,Information Technology,JBL
+10,Information Technology,CSCO
+10,Information Technology,KLAC
+10,Materials,FCX
+10,Materials,ALB
+10,Materials,SHW
+10,Materials,IFF
+10,Real Estate,KIM
+10,Real Estate,CSGP
+10,Real Estate,PLD
+10,Real Estate,SBAC
+10,Utilities,AWK
+10,Utilities,PPL
+10,Utilities,AEP
+10,Utilities,CNP
+11,Communication Services,DIS
+11,Communication Services,TTWO
+11,Communication Services,VZ
+11,Communication Services,GOOG
+11,Consumer Discretionary,PHM
+11,Consumer Discretionary,DRI
+11,Consumer Discretionary,LVS
+11,Consumer Discretionary,RL
+11,Consumer Staples,GIS
+11,Consumer Staples,MO
+11,Consumer Staples,CPB
+11,Consumer Staples,SJM
+11,Energy,KMI
+11,Energy,OXY
+11,Energy,APA
+11,Energy,WMB
+11,Financials,GS
+11,Financials,GL
+11,Financials,PNC
+11,Financials,AMP
+11,Health Care,UHS
+11,Health Care,JNJ
+11,Health Care,ABT
+11,Health Care,COO
+11,Industrials,BA
+11,Industrials,RSG
+11,Industrials,ROL
+11,Industrials,BLDR
+11,Information Technology,TYL
+11,Information Technology,ORCL
+11,Information Technology,MCHP
+11,Information Technology,NXPI
+11,Materials,FCX
+11,Materials,IP
+11,Materials,PPG
+11,Materials,STLD
+11,Real Estate,EQIX
+11,Real Estate,CBRE
+11,Real Estate,PLD
+11,Real Estate,O
+11,Utilities,ES
+11,Utilities,AEP
+11,Utilities,AES
+11,Utilities,NEE
+12,Communication Services,OMC
+12,Communication Services,NFLX
+12,Communication Services,FOX
+12,Communication Services,TKO
+12,Consumer Discretionary,MAR
+12,Consumer Discretionary,MCD
+12,Consumer Discretionary,LEN
+12,Consumer Discretionary,TPR
+12,Consumer Staples,WMT
+12,Consumer Staples,COST
+12,Consumer Staples,TSN
+12,Consumer Staples,EL
+12,Energy,OKE
+12,Energy,SLB
+12,Energy,PSX
+12,Energy,EOG
+12,Financials,WRB
+12,Financials,TROW
+12,Financials,GL
+12,Financials,CINF
+12,Health Care,PFE
+12,Health Care,MTD
+12,Health Care,HUM
+12,Health Care,MDT
+12,Industrials,DAL
+12,Industrials,TDG
+12,Industrials,CMI
+12,Industrials,UAL
+12,Information Technology,WDAY
+12,Information Technology,ON
+12,Information Technology,ORCL
+12,Information Technology,MCHP
+12,Materials,DD
+12,Materials,PKG
+12,Materials,CF
+12,Materials,MOS
+12,Real Estate,VTR
+12,Real Estate,SPG
+12,Real Estate,IRM
+12,Real Estate,HST
+12,Utilities,AEE
+12,Utilities,ED
+12,Utilities,CMS
+12,Utilities,XEL
+13,Communication Services,CMCSA
+13,Communication Services,VZ
+13,Communication Services,OMC
+13,Communication Services,TKO
+13,Consumer Discretionary,POOL
+13,Consumer Discretionary,NVR
+13,Consumer Discretionary,F
+13,Consumer Discretionary,MGM
+13,Consumer Staples,CAG
+13,Consumer Staples,CASY
+13,Consumer Staples,MNST
+13,Consumer Staples,MO
+13,Energy,COP
+13,Energy,EOG
+13,Energy,PSX
+13,Energy,APA
+13,Financials,L
+13,Financials,MSCI
+13,Financials,KKR
+13,Financials,FITB
+13,Health Care,HCA
+13,Health Care,WAT
+13,Health Care,CRL
+13,Health Care,REGN
+13,Industrials,LUV
+13,Industrials,ODFL
+13,Industrials,FIX
+13,Industrials,ITW
+13,Information Technology,NTAP
+13,Information Technology,WDC
+13,Information Technology,ADBE
+13,Information Technology,IBM
+13,Materials,DD
+13,Materials,ALB
+13,Materials,NUE
+13,Materials,NEM
+13,Real Estate,WELL
+13,Real Estate,DLR
+13,Real Estate,HST
+13,Real Estate,MAA
+13,Utilities,PCG
+13,Utilities,ES
+13,Utilities,DUK
+13,Utilities,NI
+14,Communication Services,T
+14,Communication Services,VZ
+14,Communication Services,META
+14,Communication Services,OMC
+14,Consumer Discretionary,CMG
+14,Consumer Discretionary,HD
+14,Consumer Discretionary,AMZN
+14,Consumer Discretionary,ORLY
+14,Consumer Staples,GIS
+14,Consumer Staples,DLTR
+14,Consumer Staples,STZ
+14,Consumer Staples,TAP
+14,Energy,KMI
+14,Energy,OXY
+14,Energy,CVX
+14,Energy,HAL
+14,Financials,USB
+14,Financials,FDS
+14,Financials,MET
+14,Financials,AFL
+14,Health Care,CVS
+14,Health Care,CNC
+14,Health Care,COO
+14,Health Care,IQV
+14,Industrials,GNRC
+14,Industrials,ITW
+14,Industrials,MAS
+14,Industrials,BR
+14,Information Technology,ZBRA
+14,Information Technology,ADBE
+14,Information Technology,NOW
+14,Information Technology,VRSN
+14,Materials,APD
+14,Materials,DD
+14,Materials,IFF
+14,Materials,MLM
+14,Real Estate,CSGP
+14,Real Estate,PLD
+14,Real Estate,HST
+14,Real Estate,SBAC
+14,Utilities,ES
+14,Utilities,AWK
+14,Utilities,SRE
+14,Utilities,NEE
+15,Communication Services,DIS
+15,Communication Services,T
+15,Communication Services,OMC
+15,Communication Services,CMCSA
+15,Consumer Discretionary,WSM
+15,Consumer Discretionary,SBUX
+15,Consumer Discretionary,DECK
+15,Consumer Discretionary,F
+15,Consumer Staples,KMB
+15,Consumer Staples,PM
+15,Consumer Staples,KHC
+15,Consumer Staples,STZ
+15,Energy,EOG
+15,Energy,VLO
+15,Energy,COP
+15,Energy,TRGP
+15,Financials,KKR
+15,Financials,AJG
+15,Financials,GS
+15,Financials,ICE
+15,Health Care,DHR
+15,Health Care,WST
+15,Health Care,RVTY
+15,Health Care,ABT
+15,Industrials,CSX
+15,Industrials,SWK
+15,Industrials,FAST
+15,Industrials,HUBB
+15,Information Technology,MPWR
+15,Information Technology,CDW
+15,Information Technology,AMD
+15,Information Technology,ADBE
+15,Materials,MOS
+15,Materials,IFF
+15,Materials,ALB
+15,Materials,VMC
+15,Real Estate,CBRE
+15,Real Estate,CCI
+15,Real Estate,HST
+15,Real Estate,WY
+15,Utilities,EIX
+15,Utilities,NRG
+15,Utilities,FE
+15,Utilities,ETR
+16,Communication Services,OMC
+16,Communication Services,TTWO
+16,Communication Services,VZ
+16,Communication Services,CHTR
+16,Consumer Discretionary,MCD
+16,Consumer Discretionary,HD
+16,Consumer Discretionary,TSLA
+16,Consumer Discretionary,WYNN
+16,Consumer Staples,TGT
+16,Consumer Staples,ADM
+16,Consumer Staples,TAP
+16,Consumer Staples,CAG
+16,Energy,FANG
+16,Energy,TPL
+16,Energy,COP
+16,Energy,WMB
+16,Financials,L
+16,Financials,BAC
+16,Financials,GS
+16,Financials,MS
+16,Health Care,JNJ
+16,Health Care,MTD
+16,Health Care,RMD
+16,Health Care,INCY
+16,Industrials,ETN
+16,Industrials,ALLE
+16,Industrials,NSC
+16,Industrials,VRSK
+16,Information Technology,JBL
+16,Information Technology,ACN
+16,Information Technology,LRCX
+16,Information Technology,MU
+16,Materials,MLM
+16,Materials,IFF
+16,Materials,ECL
+16,Materials,NUE
+16,Real Estate,VTR
+16,Real Estate,WY
+16,Real Estate,DOC
+16,Real Estate,AMT
+16,Utilities,WEC
+16,Utilities,DUK
+16,Utilities,AEE
+16,Utilities,AES
+17,Communication Services,LYV
+17,Communication Services,FOXA
+17,Communication Services,TTWO
+17,Communication Services,GOOGL
+17,Consumer Discretionary,EXPE
+17,Consumer Discretionary,POOL
+17,Consumer Discretionary,TSLA
+17,Consumer Discretionary,AMZN
+17,Consumer Staples,CHD
+17,Consumer Staples,ADM
+17,Consumer Staples,EL
+17,Consumer Staples,TAP
+17,Energy,EOG
+17,Energy,XOM
+17,Energy,KMI
+17,Energy,FANG
+17,Financials,SCHW
+17,Financials,PYPL
+17,Financials,BNY
+17,Financials,NTRS
+17,Health Care,DVA
+17,Health Care,BIIB
+17,Health Care,SYK
+17,Health Care,GILD
+17,Industrials,JCI
+17,Industrials,XYL
+17,Industrials,JBHT
+17,Industrials,NDSN
+17,Information Technology,FTNT
+17,Information Technology,HPQ
+17,Information Technology,CRM
+17,Information Technology,JBL
+17,Materials,FCX
+17,Materials,DD
+17,Materials,AVY
+17,Materials,IP
+17,Real Estate,O
+17,Real Estate,BXP
+17,Real Estate,EXR
+17,Real Estate,WELL
+17,Utilities,AWK
+17,Utilities,FE
+17,Utilities,PCG
+17,Utilities,D
+18,Communication Services,CHTR
+18,Communication Services,DIS
+18,Communication Services,LYV
+18,Communication Services,META
+18,Consumer Discretionary,MAR
+18,Consumer Discretionary,F
+18,Consumer Discretionary,WYNN
+18,Consumer Discretionary,DECK
+18,Consumer Staples,SJM
+18,Consumer Staples,EL
+18,Consumer Staples,HSY
+18,Consumer Staples,KHC
+18,Energy,APA
+18,Energy,OKE
+18,Energy,DVN
+18,Energy,WMB
+18,Financials,COF
+18,Financials,MA
+18,Financials,AIG
+18,Financials,C
+18,Health Care,STE
+18,Health Care,DGX
+18,Health Care,BMY
+18,Health Care,SYK
+18,Industrials,LDOS
+18,Industrials,DAL
+18,Industrials,FAST
+18,Industrials,JBHT
+18,Information Technology,ADBE
+18,Information Technology,TXN
+18,Information Technology,COHR
+18,Information Technology,TRMB
+18,Materials,AVY
+18,Materials,LYB
+18,Materials,SHW
+18,Materials,CF
+18,Real Estate,WELL
+18,Real Estate,SPG
+18,Real Estate,EQIX
+18,Real Estate,HST
+18,Utilities,PEG
+18,Utilities,ES
+18,Utilities,AEP
+18,Utilities,NEE
+19,Communication Services,FOX
+19,Communication Services,TTWO
+19,Communication Services,NWS
+19,Communication Services,GOOGL
+19,Consumer Discretionary,DECK
+19,Consumer Discretionary,POOL
+19,Consumer Discretionary,NKE
+19,Consumer Discretionary,LOW
+19,Consumer Staples,COST
+19,Consumer Staples,CASY
+19,Consumer Staples,CHD
+19,Consumer Staples,MKC
+19,Energy,DVN
+19,Energy,APA
+19,Energy,CVX
+19,Energy,WMB
+19,Financials,HBAN
+19,Financials,GS
+19,Financials,L
+19,Financials,PFG
+19,Health Care,MRK
+19,Health Care,IQV
+19,Health Care,ELV
+19,Health Care,REGN
+19,Industrials,TT
+19,Industrials,PH
+19,Industrials,CAT
+19,Industrials,CMI
+19,Information Technology,GDDY
+19,Information Technology,GLW
+19,Information Technology,CTSH
+19,Information Technology,KEYS
+19,Materials,BALL
+19,Materials,MOS
+19,Materials,APD
+19,Materials,LYB
+19,Real Estate,PSA
+19,Real Estate,O
+19,Real Estate,BXP
+19,Real Estate,FRT
+19,Utilities,AEP
+19,Utilities,CMS
+19,Utilities,ES
+19,Utilities,EXC
+20,Communication Services,META
+20,Communication Services,GOOG
+20,Communication Services,CHTR
+20,Communication Services,CMCSA
+20,Consumer Discretionary,POOL
+20,Consumer Discretionary,NVR
+20,Consumer Discretionary,TJX
+20,Consumer Discretionary,NKE
+20,Consumer Staples,MNST
+20,Consumer Staples,WMT
+20,Consumer Staples,CASY
+20,Consumer Staples,DG
+20,Energy,XOM
+20,Energy,SLB
+20,Energy,OKE
+20,Energy,WMB
+20,Financials,SPGI
+20,Financials,RJF
+20,Financials,CME
+20,Financials,NTRS
+20,Health Care,HSIC
+20,Health Care,SYK
+20,Health Care,ABBV
+20,Health Care,TMO
+20,Industrials,UPS
+20,Industrials,ADP
+20,Industrials,BLDR
+20,Industrials,LMT
+20,Information Technology,AMAT
+20,Information Technology,ADBE
+20,Information Technology,AKAM
+20,Information Technology,AMD
+20,Materials,AVY
+20,Materials,STLD
+20,Materials,DOW
+20,Materials,DD
+20,Real Estate,PSA
+20,Real Estate,IRM
+20,Real Estate,ARE
+20,Real Estate,CCI
+20,Utilities,LNT
+20,Utilities,PEG
+20,Utilities,NRG
+20,Utilities,NEE
