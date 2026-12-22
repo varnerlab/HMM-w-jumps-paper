@@ -1,0 +1,4 @@
+/results/fit.jld2
+/results/pilot-*.csv
+/results/*.log
+/__pycache__/

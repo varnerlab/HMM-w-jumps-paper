@@ -1,0 +1,92 @@
+% Generated numerical Results. Source: report.py and frozen revision CSVs.
+\subsection{Single-asset tails and jump-active trajectories}
+
+Jump-active trajectories retained heavy tails even when their sample kurtosis
+was below the no-jump value (Table~\ref{tab:revision-single};
+Fig.~\ref{fig:revision-single}). For closing-price SPY, the mean excess
+kurtosis was $14.00$ without jumps and
+$12.06$ among the
+$938$ jump-active training-length paths.
+The corresponding medians were $12.15$
+and $10.81$.
+
+The tail-survival curves and exact mixture calculation distinguished finite
+return ranges from the asymptotic law (Fig.~\ref{fig:revision-single}).
+Both jump settings converged to survival-tail exponent five, as required
+by Proposition~\ref{prop:heavy-tails}. Occupancy changed the probability
+of returns in a finite range without removing the polynomial tail.
+
+The same distinction held for NVDA, JNJ, and JPM
+(Table~\ref{tab:revision-single}). Their jump-active mean excess
+kurtoses were $8.36$,
+$9.36$, and
+$12.66$, respectively.
+These values described finite simulated histories, not fitted tail exponents.
+
+For NVDA, the jump-active sample mean kurtosis was
+$8.36$ against
+$8.26$ without jumps
+(Table~\ref{tab:revision-single}).
+The direction of the sample-mean change was therefore not universal
+across these assets, even though all settings retained polynomial tails.
+
+\subsection{Current multi-asset generator}
+
+The current comparison used 378 stocks in 11 sectors, with complete 2025
+histories for all 378 (Tables~\ref{tab:revision-training} and
+\ref{tab:revision-holdout}). The remaining 45 non-market assets in the
+original 424-asset universe lacked a sector label in the frozen file.
+Every current method was evaluated on this same eligible universe.
+
+The own-residual construction retained substantial excess kurtosis with
+all three jump layers enabled (Table~\ref{tab:revision-training};
+Fig.~\ref{fig:revision-multi}). The mean across stocks and replications
+was $12.85$, compared with
+$13.40$ with jumps disabled.
+Shared and own episodes changed finite-path distributions without converting
+the independent heavy-tailed component sums into thin-tailed return laws.
+
+Jump activation also changed variance and temporal fit
+(Tables~\ref{tab:revision-training} and \ref{tab:revision-holdout};
+Fig.~\ref{fig:revision-factorial}). The training mean ratio of generated
+to observed stock variance was $1.057$
+with jumps off and $1.110$ with all
+layers on. The corresponding absolute-return autocorrelation errors were
+$0.139$ and
+$0.120$.
+
+The 2025 historical evaluation separated the same quantities
+(Table~\ref{tab:revision-holdout}). Its mean variance ratios were
+$1.193$ and
+$1.250$, while autocorrelation
+errors were $0.073$ and
+$0.075$.
+The frozen historical variance budget therefore did not establish exact
+variance recovery after enabling jumps.
+
+\subsection{Dependence and shared loss risk}
+
+Explicit sector factors changed joint losses and the variance of the
+equal-weight growth basket (Fig.~\ref{fig:revision-joint}).
+With jumps disabled, the mean within-sector joint loss frequency was
+$0.429\%$, compared with
+$0.378\%$ for independent
+residual-fit models. All-layer jump activation gave
+$0.445\%$.
+
+The basket's mean generated-to-observed variance ratios were
+$0.964$ for
+independent residual-fit models,
+$1.000$ for the factor
+model without jumps, and
+$1.041$ with all layers
+enabled (Fig.~\ref{fig:revision-joint}).
+Recovering sector dependence and matching its magnitude were separate tests.
+
+The one-year factorial comparison included $35$
+jump-active market histories among 2,048 replications
+(Table~\ref{tab:revision-holdout}). Its universe-level Monte Carlo
+intervals retained shared market and sector draws, rather than treating
+378 stocks as independent market histories.
+Conditional jump diagnostics and the 100,000-step simulations were reported
+separately from this historical comparison.

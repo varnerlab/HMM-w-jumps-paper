@@ -1,0 +1,379 @@
+ticker,sector,complete_2025
+A,Health Care,true
+AAPL,Information Technology,true
+ABBV,Health Care,true
+ABT,Health Care,true
+ACN,Information Technology,true
+ADBE,Information Technology,true
+ADI,Information Technology,true
+ADM,Consumer Staples,true
+ADP,Industrials,true
+ADSK,Information Technology,true
+AEE,Utilities,true
+AEP,Utilities,true
+AES,Utilities,true
+AFL,Financials,true
+AIG,Financials,true
+AIZ,Financials,true
+AJG,Financials,true
+AKAM,Information Technology,true
+ALB,Materials,true
+ALGN,Health Care,true
+ALL,Financials,true
+ALLE,Industrials,true
+AMAT,Information Technology,true
+AMD,Information Technology,true
+AME,Industrials,true
+AMGN,Health Care,true
+AMP,Financials,true
+AMT,Real Estate,true
+AMZN,Consumer Discretionary,true
+AON,Financials,true
+AOS,Industrials,true
+APA,Energy,true
+APD,Materials,true
+APH,Information Technology,true
+ARE,Real Estate,true
+ATO,Utilities,true
+AVB,Real Estate,true
+AVGO,Information Technology,true
+AVY,Materials,true
+AWK,Utilities,true
+AXP,Financials,true
+AZO,Consumer Discretionary,true
+BA,Industrials,true
+BAC,Financials,true
+BAX,Health Care,true
+BBY,Consumer Discretionary,true
+BDX,Health Care,true
+BEN,Financials,true
+BF.B,Consumer Staples,true
+BK,Financials,true
+BLK,Financials,true
+BMY,Health Care,true
+BR,Industrials,true
+BRK.B,Financials,true
+BRO,Financials,true
+BSX,Health Care,true
+BXP,Real Estate,true
+C,Financials,true
+CAG,Consumer Staples,true
+CAH,Health Care,true
+CAT,Industrials,true
+CB,Financials,true
+CBOE,Financials,true
+CCI,Real Estate,true
+CCL,Consumer Discretionary,true
+CDNS,Information Technology,true
+CDW,Information Technology,true
+CF,Materials,true
+CHD,Consumer Staples,true
+CHRW,Industrials,true
+CHTR,Communication Services,true
+CI,Health Care,true
+CINF,Financials,true
+CL,Consumer Staples,true
+CLX,Consumer Staples,true
+CMCSA,Communication Services,true
+CME,Financials,true
+CMG,Consumer Discretionary,true
+CMI,Industrials,true
+CMS,Utilities,true
+CNC,Health Care,true
+CNP,Utilities,true
+COF,Financials,true
+COO,Health Care,true
+COP,Energy,true
+COST,Consumer Staples,true
+CPB,Consumer Staples,true
+CPRT,Industrials,true
+CRL,Health Care,true
+CRM,Information Technology,true
+CSCO,Information Technology,true
+CSX,Industrials,true
+CTAS,Industrials,true
+CTSH,Information Technology,true
+CVS,Health Care,true
+CVX,Energy,true
+D,Utilities,true
+DAL,Industrials,true
+DE,Industrials,true
+DG,Consumer Staples,true
+DGX,Health Care,true
+DHI,Consumer Discretionary,true
+DHR,Health Care,true
+DIS,Communication Services,true
+DLR,Real Estate,true
+DLTR,Consumer Staples,true
+DOV,Industrials,true
+DPZ,Consumer Discretionary,true
+DRI,Consumer Discretionary,true
+DTE,Utilities,true
+DUK,Utilities,true
+DVA,Health Care,true
+DVN,Energy,true
+EA,Communication Services,true
+EBAY,Consumer Discretionary,true
+ECL,Materials,true
+ED,Utilities,true
+EFX,Industrials,true
+EIX,Utilities,true
+EL,Consumer Staples,true
+EMR,Industrials,true
+EOG,Energy,true
+EQIX,Real Estate,true
+EQR,Real Estate,true
+ESS,Real Estate,true
+ETN,Industrials,true
+ETR,Utilities,true
+EW,Health Care,true
+EXC,Utilities,true
+EXPD,Industrials,true
+EXPE,Consumer Discretionary,true
+EXR,Real Estate,true
+F,Consumer Discretionary,true
+FANG,Energy,true
+FAST,Industrials,true
+FCX,Materials,true
+FDX,Industrials,true
+FE,Utilities,true
+FFIV,Information Technology,true
+FIS,Financials,true
+FITB,Financials,true
+FOX,Communication Services,true
+FOXA,Communication Services,true
+FRT,Real Estate,true
+FTNT,Information Technology,true
+GD,Industrials,true
+GE,Industrials,true
+GILD,Health Care,true
+GIS,Consumer Staples,true
+GLW,Information Technology,true
+GM,Consumer Discretionary,true
+GNRC,Industrials,true
+GOOG,Communication Services,true
+GPC,Consumer Discretionary,true
+GPN,Financials,true
+GRMN,Consumer Discretionary,true
+GS,Financials,true
+GWW,Industrials,true
+HAL,Energy,true
+HAS,Consumer Discretionary,true
+HBAN,Financials,true
+HCA,Health Care,true
+HD,Consumer Discretionary,true
+HIG,Financials,true
+HII,Industrials,true
+HLT,Consumer Discretionary,true
+HOLX,Health Care,true
+HON,Industrials,true
+HPQ,Information Technology,true
+HRL,Consumer Staples,true
+HSIC,Health Care,true
+HST,Real Estate,true
+HSY,Consumer Staples,true
+HUM,Health Care,true
+IBM,Information Technology,true
+ICE,Financials,true
+IDXX,Health Care,true
+IEX,Industrials,true
+IFF,Materials,true
+INCY,Health Care,true
+INTC,Information Technology,true
+INTU,Information Technology,true
+IP,Materials,true
+IR,Industrials,true
+IRM,Real Estate,true
+ISRG,Health Care,true
+IT,Information Technology,true
+ITW,Industrials,true
+IVZ,Financials,true
+JBHT,Industrials,true
+JCI,Industrials,true
+JKHY,Financials,true
+JNJ,Health Care,true
+JPM,Financials,true
+KEY,Financials,true
+KIM,Real Estate,true
+KLAC,Information Technology,true
+KMB,Consumer Staples,true
+KMI,Energy,true
+KO,Consumer Staples,true
+KR,Consumer Staples,true
+L,Financials,true
+LDOS,Industrials,true
+LEN,Consumer Discretionary,true
+LH,Health Care,true
+LLY,Health Care,true
+LMT,Industrials,true
+LNT,Utilities,true
+LOW,Consumer Discretionary,true
+LRCX,Information Technology,true
+LUV,Industrials,true
+LVS,Consumer Discretionary,true
+LYB,Materials,true
+LYV,Communication Services,true
+MA,Financials,true
+MAA,Real Estate,true
+MAR,Consumer Discretionary,true
+MAS,Industrials,true
+MCD,Consumer Discretionary,true
+MCHP,Information Technology,true
+MCK,Health Care,true
+MCO,Financials,true
+MDLZ,Consumer Staples,true
+MDT,Health Care,true
+MET,Financials,true
+MGM,Consumer Discretionary,true
+MKC,Consumer Staples,true
+MLM,Materials,true
+MMM,Industrials,true
+MNST,Consumer Staples,true
+MO,Consumer Staples,true
+MOS,Materials,true
+MPC,Energy,true
+MPWR,Information Technology,true
+MRK,Health Care,true
+MS,Financials,true
+MSCI,Financials,true
+MSFT,Information Technology,true
+MSI,Information Technology,true
+MTB,Financials,true
+MTD,Health Care,true
+MU,Information Technology,true
+NCLH,Consumer Discretionary,true
+NDAQ,Financials,true
+NEE,Utilities,true
+NEM,Materials,true
+NFLX,Communication Services,true
+NI,Utilities,true
+NKE,Consumer Discretionary,true
+NOC,Industrials,true
+NOW,Information Technology,true
+NRG,Utilities,true
+NSC,Industrials,true
+NTAP,Information Technology,true
+NTRS,Financials,true
+NUE,Materials,true
+NVDA,Information Technology,true
+NVR,Consumer Discretionary,true
+NWS,Communication Services,true
+NWSA,Communication Services,true
+NXPI,Information Technology,true
+O,Real Estate,true
+ODFL,Industrials,true
+OKE,Energy,true
+OMC,Communication Services,true
+ORCL,Information Technology,true
+ORLY,Consumer Discretionary,true
+OXY,Energy,true
+PAYX,Industrials,true
+PCAR,Industrials,true
+PEG,Utilities,true
+PEP,Consumer Staples,true
+PFE,Health Care,true
+PFG,Financials,true
+PG,Consumer Staples,true
+PGR,Financials,true
+PH,Industrials,true
+PHM,Consumer Discretionary,true
+PKG,Materials,true
+PLD,Real Estate,true
+PM,Consumer Staples,true
+PNC,Financials,true
+PNR,Industrials,true
+PNW,Utilities,true
+POOL,Consumer Discretionary,true
+PPG,Materials,true
+PPL,Utilities,true
+PRU,Financials,true
+PSA,Real Estate,true
+PSX,Energy,true
+PTC,Information Technology,true
+PWR,Industrials,true
+QCOM,Information Technology,true
+RCL,Consumer Discretionary,true
+REG,Real Estate,true
+RF,Financials,true
+RJF,Financials,true
+RL,Consumer Discretionary,true
+RMD,Health Care,true
+ROK,Industrials,true
+ROL,Industrials,true
+ROP,Information Technology,true
+ROST,Consumer Discretionary,true
+RSG,Industrials,true
+SBAC,Real Estate,true
+SBUX,Consumer Discretionary,true
+SCHW,Financials,true
+SHW,Materials,true
+SJM,Consumer Staples,true
+SLB,Energy,true
+SNA,Industrials,true
+SNPS,Information Technology,true
+SO,Utilities,true
+SPG,Real Estate,true
+SRE,Utilities,true
+STE,Health Care,true
+STT,Financials,true
+STX,Information Technology,true
+STZ,Consumer Staples,true
+SWK,Industrials,true
+SWKS,Information Technology,true
+SYK,Health Care,true
+SYY,Consumer Staples,true
+T,Communication Services,true
+TAP,Consumer Staples,true
+TDG,Industrials,true
+TDY,Information Technology,true
+TECH,Health Care,true
+TEL,Information Technology,true
+TER,Information Technology,true
+TGT,Consumer Staples,true
+TJX,Consumer Discretionary,true
+TMO,Health Care,true
+TMUS,Communication Services,true
+TRMB,Information Technology,true
+TROW,Financials,true
+TRV,Financials,true
+TSCO,Consumer Discretionary,true
+TSLA,Consumer Discretionary,true
+TSN,Consumer Staples,true
+TTWO,Communication Services,true
+TXN,Information Technology,true
+TXT,Industrials,true
+TYL,Information Technology,true
+UAL,Industrials,true
+UDR,Real Estate,true
+UHS,Health Care,true
+ULTA,Consumer Discretionary,true
+UNH,Health Care,true
+UNP,Industrials,true
+UPS,Industrials,true
+URI,Industrials,true
+USB,Financials,true
+V,Financials,true
+VLO,Energy,true
+VMC,Materials,true
+VRSK,Industrials,true
+VRSN,Information Technology,true
+VTR,Real Estate,true
+VZ,Communication Services,true
+WAB,Industrials,true
+WAT,Health Care,true
+WDC,Information Technology,true
+WEC,Utilities,true
+WFC,Financials,true
+WM,Industrials,true
+WMB,Energy,true
+WMT,Consumer Staples,true
+WRB,Financials,true
+WST,Health Care,true
+WY,Real Estate,true
+WYNN,Consumer Discretionary,true
+XEL,Utilities,true
+XOM,Energy,true
+XYL,Industrials,true
+YUM,Consumer Discretionary,true
+ZBRA,Information Technology,true
+ZTS,Health Care,true

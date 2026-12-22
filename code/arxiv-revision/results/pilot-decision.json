@@ -1,0 +1,9 @@
+{
+  "pilot_training_paths": 8,
+  "pilot_holdout_paths": 8,
+  "pilot_wall_seconds": 13.084733009338379,
+  "fitting_wall_seconds": 5.704878091812134,
+  "production_training_paths": 256,
+  "production_holdout_paths": 2048,
+  "reason": "Replications fixed after runtime/occupancy pilot. At epsilon=0.0001, the 2048 one-year market paths yield about 50 jump-active market histories in expectation. All paths enter primary summaries. Conditional tails are descriptive and report their counts. No parameters were changed in response to holdout scores."
+}

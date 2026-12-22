@@ -1,0 +1,4 @@
+fit_sha256 = "d5651efd41fdc712bd6b9db1171fd99ac1e7e290ded87c456870fd9ff08bc672"
+passed = true
+fit_checks_executed = true
+test_source_sha256 = "ba0070b0b974ee2873ae245916d6651cf218ed162b4c70551cfc88df7a6ce787"

@@ -1,0 +1,97 @@
+Precompiling packages...
+   1694.4 ms  ✓ HypothesisTests
+  10964.8 ms  ✓ PrettyTables
+  15672.2 ms  ✓ DataFrames
+   1972.3 ms  ✓ JumpHMM
+  4 dependencies successfully precompiled in 29 seconds. 77 already precompiled.
+Precompiling packages...
+   9771.6 ms  ✓ JLD2
+  1 dependency successfully precompiled in 10 seconds. 36 already precompiled.
+  14 dependencies precompiled but different versions are currently loaded (Base64, CompilerSupportLibraries_jll, Dates, JuliaSyntaxHighlighting, MacroTools, Markdown, OrderedCollections, PrecompileTools, Preferences, Printf, StyledStrings, TOML, UUIDs and Unicode). Restart julia to access the new versions. Otherwise, 6 dependents of these packages may trigger further precompilation to work with the unexpected versions.
+Precompiling packages...
+    943.7 ms  ✓ WeakRefStrings
+   5594.3 ms  ✓ CSV
+  2 dependencies successfully precompiled in 7 seconds. 28 already precompiled.
+  22 dependencies precompiled but different versions are currently loaded (Compat, Compat → CompatLinearAlgebraExt, DataAPI, DataValueInterfaces, Dates, Future, InlineStrings, IteratorInterfaceExtensions, Mmap, OrderedCollections, PooledArrays, PrecompileTools, Preferences, Printf, SentinelArrays, TOML, TableTraits, Tables, TranscodingStreams, UUIDs, Unicode and Zlib_jll). Restart julia to access the new versions. Otherwise, 7 dependents of these packages may trigger further precompilation to work with the unexpected versions.
+┌ Info: Figure data
+│   window = "training"
+│   rep = 8
+└   seconds = 19.9
+┌ Info: Figure data
+│   window = "training"
+│   rep = 16
+└   seconds = 38.7
+┌ Info: Figure data
+│   window = "training"
+│   rep = 24
+└   seconds = 58.5
+┌ Info: Figure data
+│   window = "training"
+│   rep = 32
+└   seconds = 77.7
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 8
+└   seconds = 80.3
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 16
+└   seconds = 82.5
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 24
+└   seconds = 84.4
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 32
+└   seconds = 86.4
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 40
+└   seconds = 88.4
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 48
+└   seconds = 90.5
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 56
+└   seconds = 92.5
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 64
+└   seconds = 94.6
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 72
+└   seconds = 96.6
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 80
+└   seconds = 98.6
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 88
+└   seconds = 100.7
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 96
+└   seconds = 102.8
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 104
+└   seconds = 104.9
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 112
+└   seconds = 107.0
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 120
+└   seconds = 109.1
+┌ Info: Figure data
+│   window = "holdout"
+│   rep = 128
+└   seconds = 111.1
+┌ Info: Figure data complete
+└   seconds = 111.2
