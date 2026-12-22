@@ -6,7 +6,7 @@ The [arXiv submission notes](arxiv-paper/REPLACEMENT.md) give the title, authors
 
 The [draft before the replay buffer](https://github.com/varnerlab/HMM-w-jumps-paper/tree/5ba3e74/arxiv-paper) used the original JumpHMM as the generator of every factor and stock residual. The [own-sector revision](archive/arxiv-pre-general-factor-2026-12-09/) used an own-sector model on 378 stocks, and its experiments are in [code/arxiv-revision](code/arxiv-revision/). The [September revision](archive/arxiv-2026-09-28/) and historical JFDS and JDIQ work retain their original experiment environments.
 
-This material was inspired by [CHEME 5660: Quantitative Finance for Scientists and Engineers](https://varnerlab.github.io/CHEME-5660-Markets-Mayhem-and-Money-Fall-2024/) at Cornell University.
+This material was inspired by [CHEME 5660: Quantitative Finance for Scientists and Engineers](https://github.com/varnerlab/CHEME-5660-CourseRepository-Fall-2026) at Cornell University.
 
 ## Historical experiment directories
 
