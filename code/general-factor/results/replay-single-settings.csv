@@ -1,0 +1,13 @@
+ticker,model,N_buffer,p_replay,N_recall,a,kappa,rho
+SPY,Replay,10,0.8,0,-0.1168638518978989,0.006,0.99
+SPY,Replay and reversal,10,0.8,0,-0.1168638518978989,0.006,0.99
+SPY,Imperfect recall and reversal,10,0.9,8,-0.1168638518978989,0.006,0.99
+NVDA,Replay,21,0.7,0,-0.07029493337983204,0.0,0.95
+NVDA,Replay and reversal,21,0.7,0,-0.07029493337983204,0.0,0.95
+NVDA,Imperfect recall and reversal,21,0.8,8,-0.07029493337983204,0.0,0.95
+JNJ,Replay,5,0.7,0,-0.0745313358104015,0.01,0.995
+JNJ,Replay and reversal,10,0.7,0,-0.0745313358104015,0.01,0.995
+JNJ,Imperfect recall and reversal,5,0.8,8,-0.0745313358104015,0.01,0.995
+JPM,Replay,21,0.8,0,-0.10559929997125786,0.0,0.95
+JPM,Replay and reversal,10,0.8,0,-0.10559929997125786,0.0,0.95
+JPM,Imperfect recall and reversal,10,0.9,8,-0.10559929997125786,0.0,0.95

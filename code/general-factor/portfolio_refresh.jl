@@ -9,7 +9,7 @@ function refresh_data(p)
         prices = file["close"]
         return dates[rows], prices[rows, [columns[t] for t in p.tickers]], prices[rows, columns["SPY"]]
     end
-    G = excess_growth_rates(stock_prices; rf=0.0)
+    G = excess_growth_rates(restart_after_gap(stock_prices); rf=0.0)
     market = excess_growth_rates(spy_prices; rf=0.0)
     days = size(p.G,1)
     @assert isequal(G[1:days,:], p.G) && market[1:days] == p.market

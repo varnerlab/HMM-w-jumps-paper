@@ -32,7 +32,7 @@ def save(fig, name):
     plt.close(fig)
 
 def table(name, rows):
-    headers = {'market-rows': '\\begin{tabular}{lrrrrr}\\toprule\nModel & Volatility (\\%) & 1st pct. (yr$^{-1}$) & Excess kurtosis & Persistence & Kept/drawn\\\\\\midrule', 'dependence-rows': '\\begin{tabular}{lrrrr}\\toprule\nModel & Within & Across & Pair error & Joint loss (\\%)\\\\\\midrule', 'asset-rows': '\\begin{tabular}{lrrr}\\toprule\nModel & Volatility (\\%) & Stock excess kurtosis & Stock lag-one correlation\\\\\\midrule'}
+    headers = {'market-rows': '\\begin{tabular}{lrrrrrrrr}\\toprule\n & & & & \\multicolumn{2}{c}{Signed $g_t$} & \\multicolumn{2}{c}{Magnitude $|g_t|$} & \\\\\n\\cmidrule(lr){5-6}\\cmidrule(lr){7-8}\nModel & Vol. (\\%) & 1st pct. & Ex. kurt. & Lag 1 & ACF error & Lag 1 & ACF error & Kept/drawn\\\\\\midrule', 'dependence-rows': '\\begin{tabular}{lrrrr}\\toprule\nModel & Within & Across & Pair error & Joint loss (\\%)\\\\\\midrule', 'asset-rows': '\\begin{tabular}{lrrr}\\toprule\nModel & Volatility (\\%) & Stock excess kurtosis & Stock lag-one correlation\\\\\\midrule'}
     rows = [headers[name], *rows, r"\bottomrule\end{tabular}"]
     (TAB/f"{name}.tex").write_text("\n".join(rows)+"\n")
 
@@ -75,23 +75,29 @@ def panel_rows(frame, model_names, fields):
 
 # Compare disabled paths with realized episodes at the selected setting.
 direct = pd.read_csv(DATA/"spy-pareto-paths.csv")
+signed_first = pd.read_csv(DATA/"single-spy-acf.csv.gz").query("lag == 1")[["window", "model", "seed", "signed"]]
+direct = direct.merge(signed_first, on=["window", "model", "seed"], how="left", validate="one_to_one")
+direct = direct.rename(columns={"signed":"signed1", "signed_acf":"signed_error", "acf":"magnitude_error"})
+assert direct.signed1.notna().all()
 market_rows = []
 for window, period in [("Training","2016--2024"),("2025","2025"),("2026","2026 through November 24")]:
     if market_rows:
         market_rows.append(r"\midrule")
-    market_rows.append(fmt_row([r"\multicolumn{6}{l}{\emph{" + period + "}}"]))
-    for model, label in [("Observed","Observed"),("Ordinary","Jumps disabled"),
-                         ("Episode","With an episode")]:
+    market_rows.append(fmt_row([r"\multicolumn{9}{l}{\emph{" + period + "}}"]))
+    for model, label in [("Observed","Observed"),("Ordinary","Jumps disabled"),("Episode","With an episode")]:
         group = direct[(direct.window == window) & (direct.model == model)]
+        episode = group.forced > 0
         if model == "Observed":
             assert len(group) == 1
-            count = "---"
+            errors, count = ["---", "---"], "---"
         else:
             assert len(group) == 100 and group.seed.is_unique
-            assert group.forced.gt(0).eq(model != "Ordinary").all()
+            assert episode.eq(model != "Ordinary").all()
+            errors = [f"{group.signed_error.median():.3f}", f"{group.magnitude_error.median():.3f}"]
             count = f"{len(group)}/{group.candidate.max():,}"
         market_rows.append(fmt_row([label, f"{group.volatility.median():.2f}", f"{group.q01.median():.2f}",
-                                    f"{group['kurt'].mean():.2f}", f"{group.abs1.median():.3f}", count]))
+                                    f"{group['kurt'].mean():.2f}", f"{group.signed1.median():.3f}", errors[0],
+                                    f"{group.abs1.median():.3f}", errors[1], count]))
 table("market-rows", market_rows)
 table("dependence-rows",panel_rows(scores,names,[("within",3),("across",3),("pair_error",3),("joint",2)]))
 table("asset-rows",panel_rows(scores,names,[("volatility",2),("stock_kurt",2),("stock_acf",3)]))

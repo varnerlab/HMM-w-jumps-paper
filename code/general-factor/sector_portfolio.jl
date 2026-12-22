@@ -90,18 +90,23 @@ function sector_portfolio(p, fit_window)
         for (day,g) in enumerate(basket_log_growth(observed))
             push!(observed_days,(;window,day,log_growth=g))
         end
-        for r in 1:REPLICATIONS
+        replications = fixed ? REPLICATIONS : ROLLING_REPLICATIONS
+        market_rows = [NamedTuple[] for _ in 1:replications]
+        market_sleeves = [NamedTuple[] for _ in 1:replications]
+        Threads.@threads for r in 1:replications
             seed = first_seed+r
             paths = draw_marginals(marginals,days,seed)
             for (model,fit) in copulas
                 draw = reorder_paths(paths,fit,seed)
-                record_basket!(rows,sleeves,window,model,seed,draw,ref,cutoff,labels)
+                record_basket!(market_rows[r],market_sleeves[r],window,model,seed,draw,ref,cutoff,labels)
             end
             for (model,fit) in [("Market",index),("Single index",index),("General",general)]
                 sims, _ = draw_factor_market(fit,model,days,seed,starts)
-                record_basket!(rows,sleeves,window,model,seed,view(sims,:,selected),ref,cutoff,labels)
+                record_basket!(market_rows[r],market_sleeves[r],window,model,seed,view(sims,:,selected),ref,cutoff,labels)
             end
         end
+        append!(rows, reduce(vcat, market_rows))
+        append!(sleeves, reduce(vcat, market_sleeves))
     end
     CSV.write(joinpath(OUT,"sector-portfolio-$(fit_window).csv"),DataFrame(rows))
     if fixed

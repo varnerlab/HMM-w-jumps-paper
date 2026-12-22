@@ -33,19 +33,40 @@ We estimated the transition matrix $\mathbf{T}$ by counting observed transitions
 \end{algorithm}
 
 \FloatBarrier
-We added jump episodes to extend visits to extreme growth-rate states and call the resulting generator the hidden Markov model with jumps (HMM-WJ). When no jump episode was active, a jump was triggered with probability $\epsilon$ at each step, and its duration was drawn as $K\sim\mathrm{Poisson}(\lambda)$, where $\lambda$ is the mean duration draw in trading days~\cite{glasserman2003}. A draw of $K=0$ produced no episode, and the chain made an ordinary transition. For $K>0$, the episode consisted of $K$ \emph{forced tail steps}, beginning with the step that triggered it. At each forced step, the model replaced the ordinary transition by first choosing one of two tail sets and then drawing a state uniformly from that set. The set $\mathcal{S}_{-}=\{1,\dots,N_{\rm tail}\}$ contained the most negative states, and $\mathcal{S}_{+}=\{N-N_{\rm tail}+1,\dots,N\}$ contained the most positive states. The model chose the negative set with probability $p_{\rm neg}$ and the positive set otherwise. We used $N_{\rm tail}=5$ and $p_{\rm neg}=0.52$ for the 100-state fit ($h$ and $p_-$ in Algorithm~\ref{alg:draw-one}). The choice was repeated at each forced step, so one episode can contain growth rates of both signs. Setting $\epsilon=0$ removes the mechanism and gives the hidden Markov model with no jumps (HMM-NJ).
+We added jump episodes to extend visits to extreme growth-rate states and call the resulting generator the hidden Markov model with jumps (HMM-WJ). It is the generator of our earlier work~\cite{jumphmmv2}, and we also refer to it as the original JumpHMM. When no jump episode was active, a jump was triggered with probability $\epsilon$ at each step, and its duration was drawn as $K\sim\mathrm{Poisson}(\lambda)$, where $\lambda$ is the mean duration draw in trading days~\cite{glasserman2003} (Fig.~\ref{fig:spy-schematic}C). A draw of $K=0$ produced no episode, and the chain made an ordinary transition. For $K>0$, the episode consisted of $K$ \emph{forced tail steps}, beginning with the step that triggered it. At each forced step, the model replaced the ordinary transition by first choosing one of two tail sets and then drawing a state uniformly from that set. The set $\mathcal{S}_{-}=\{1,\dots,N_{\rm tail}\}$ contained the most negative states, and $\mathcal{S}_{+}=\{N-N_{\rm tail}+1,\dots,N\}$ contained the most positive states. The model chose the negative set with probability $p_{\rm neg}$ and the positive set otherwise. We used $N_{\rm tail}=5$ and $p_{\rm neg}=0.52$ for the 100-state fit ($h$ and $p_-$ in Algorithm~\ref{alg:draw-one}). The choice was repeated at each forced step, so one episode can contain growth rates of both signs. Setting $\epsilon=0$ removes the mechanism and gives the hidden Markov model with no jumps (HMM-NJ). When an episode ends, the next ordinary step starts from the last forced tail state. Without a buffer, the process with jumps is Markov only in the pair formed by the state and the number of remaining forced steps, and Appendix~\ref{app:weights} gives its stationary state weights.
 
-An initial state was drawn from $\bar{\pi}$ with no episode in progress. Each subsequent step followed $\mathbf{T}$ or used a forced tail state and then drew a growth rate from the selected state's emission distribution (Algorithm~\ref{alg:draw-one}). On an ordinary step, the next state was drawn from the row $\mathbf{T}_{S_{t-1},\,\cdot}$ for the preceding state, including when that state was the last forced tail state. The jump-augmented process is Markov only in the pair formed by the state and the number of remaining forced steps. Appendix~\ref{app:weights} gives the stationary state weights for this process. For an initial price $P^*_{i,0}>0$ and $r_f=0$, the simulated growth rate $G^*_{i,t}$ gives the next price by inverting Eq.~\eqref{eq:growth_rate}.
+An ordinary transition depends only on the state of the preceding day. Once a path reaches a given state, its next state is drawn from the same row of $\mathbf{T}$ whether the preceding weeks were calm or volatile, so the path keeps no record of recent conditions. To give the generator such a record, we added a replay buffer, a circular list $B$ that holds the states of the most recent $n$ simulated days~\cite{lin1992replay} (Fig.~\ref{fig:spy-schematic}B). On each ordinary day, with probability $p$ the model replays a day from the buffer instead of drawing from $\mathbf{T}$. It chooses one of the $n$ buffered days with equal probability and uses that day's state $k$ or its mirror state $N+1-k$, each with probability one half. The mirror state lies the same number of states from the opposite end of the partition, so a replayed large loss can return as a large loss or a large gain. The selected state then emits a new growth rate from Eq.~\eqref{eq:emission}, so a replayed day repeats the size class of a recent day but not its growth rate. The new state replaces the oldest entry in the buffer. A calm stretch therefore fills the buffer with central states and tends to continue, a volatile stretch fills it with tail states and tends to persist, and the random choice of sign keeps consecutive signed growth rates nearly uncorrelated. The rule resembles discrete autoregressive processes, in which an observation repeats an earlier value with a fixed probability~\cite{jacobsLewis1983}. Here the repeated quantity is a state drawn from a window of recent days. Setting $p=0$ removes the buffer and restores the ordinary chain. Appendix~\ref{app:recall} describes a variant with imperfect recall, in which a replayed day takes a state within a few states of the buffered one.
+
+Replay changes the long-run share of each state. Because the Laplace partition is centered on the median rather than the mean, the location $\mu_{N+1-k}$ of a mirror state differs slightly from $-\mu_k$, and a change in the shares moves the mean of the simulated growth rates. Away from jump episodes, the state on a replayed day has the long-run distribution of a buffered state, and the state on any other ordinary day follows a transition from the preceding state. The long-run shares $\pi^{R}$ therefore satisfy
+\begin{equation}
+    \pi^{R} = \pi^{R}\left[p\,\frac{\mathbf{I}+\mathbf{M}}{2}+(1-p)\,\mathbf{T}\right], \qquad \sum_{k=1}^{N}\pi^{R}_k=1,
+    \label{eq:replay-shares}
+\end{equation}
+where $\mathbf{I}$ is the $N\times N$ identity matrix and $\mathbf{M}$ is the permutation matrix that sends state $k$ to state $N+1-k$. We subtracted the resulting change in the mean, $\delta=\sum_k(\pi^{R}_k-\bar{\pi}_k)\mu_k$, from every simulated growth rate, so the long-run mean of the ordinary days equals that of the chain without a buffer. A path should also not begin from an arbitrary buffer. Before the first kept day, the model filled the buffer with $n$ draws from $\bar{\pi}$ and took $\lceil 5n/(1-p)\rceil$ ordinary steps that were not kept, enough for the buffer contents to be replaced several times. Algorithm~\ref{alg:draw-one} gives the complete rule, in which $\delta=0$ when $p=0$. The states of a jump episode also enter the buffer, so the days after an episode tend to remain volatile.
+
+Replay chooses the sign of each replayed day at random. It therefore weakens the small negative correlation between the signed growth rates of consecutive days, and it does not reproduce the tendency of equity prices to give back part of their moves over several months~\cite{famaFrench1988permanent,poterbaSummers1988}. That tendency appears as a variance ratio below one, where the variance ratio at horizon $k$ is the variance of the sums of $k$ consecutive growth rates divided by $k$ times the daily variance~\cite{loMacKinlay1988}. We restored both effects with a reversal term placed around the generator. With $y_t=G_t-\bar{G}$ the growth rate minus its training mean $\bar{G}$, the term is
+\begin{equation}
+    y_t = a\,y_{t-1}-\gamma\,c_{t-1}+x_t, \qquad c_t=\rho\,c_{t-1}+y_t,
+    \label{eq:reversal}
+\end{equation}
+where $x_t$ is the shock on day $t$, $a$ is the lag-one coefficient, $c_t$ is a running total of past deviations that keeps the fraction $\rho$ of its value each day, and $\gamma$ sets how strongly the growth rate is pulled against that total. We set $a$ to the lag-one autocorrelation of the series. The pull $\gamma$ and the decay $\rho$ were shared by a group of series, because one series contains few independent periods of several months. For each pair on a grid of $\gamma\in[0,0.04]$ and $\rho\in[0.95,0.995]$, we computed the shocks $x_t$ of every series in the group by inverting Eq.~\eqref{eq:reversal} and kept the pair whose average variance ratios at 10, 21, 42, 63 and 126 days were closest to one. We then fitted the hidden Markov model of Algorithm~\ref{alg:identify-one} to the shocks. To simulate, we drew shocks from Algorithm~\ref{alg:draw-one} and passed them through Eq.~\eqref{eq:reversal}, discarding the first $\lceil 5/(1-\rho)\rceil$ days so that the running total started from its long-run behavior. We call the generator with the buffer and the reversal term the replay model. The replay model has no jump episodes ($\epsilon=0$). Its volatile spells persist because recent tail states are replayed, not because a run of tail days is forced, and we switched jump episodes on only in a separate version, the replay model with jumps. A generator without the buffer is one of the two earlier versions, HMM-NJ with jump episodes off or HMM-WJ with them on (Table~\ref{tab:versions}).
+
+For an initial price $P^*_{i,0}>0$ and $r_f=0$, the simulated growth rate $G^*_{i,t}$ gives the next price by inverting Eq.~\eqref{eq:growth_rate}:
 \begin{equation}
     P^*_{i,t}=P^*_{i,t-1}\exp\!\left(\Delta t\,G^*_{i,t}\right).
     \label{eq:single-asset}
 \end{equation}
 
 \begin{algorithm}[htbp]
-\caption{Draw a time series from a fitted JumpHMM.}\label{alg:draw-one}
+\caption{Draw a time series from a fitted JumpHMM with a replay buffer.}\label{alg:draw-one}
 \begin{algorithmic}[1]\small
-\REQUIRE Outputs of Algorithm~\ref{alg:identify-one}, horizon $H\geq1$, trigger probability $\epsilon$, mean duration $\lambda$, low-tail probability $p_-$, and $h$ states per tail ($1\leq h\leq N$).
-\STATE Draw $s_1$ from $\pi$. Emit $g_1^*=m_{s_1}+d_{s_1}t_\nu$. Set remaining duration $r\gets0$ and episode flag $J_1\gets0$.
+\REQUIRE Outputs of Algorithm~\ref{alg:identify-one}, horizon $H\geq1$, trigger probability $\epsilon$, mean duration $\lambda$, low-tail probability $p_-$, $h$ states per tail ($1\leq h\leq N$), buffer length $n\geq1$, replay probability $0\leq p<1$ and mean shift $\delta$.
+\IF{$p=0$}
+\STATE Draw $s_1$ from $\pi$.
+\ELSE
+\STATE Fill the buffer $B$ with $n$ draws from $\pi$. Draw a state from $\pi$ and take $\lceil 5n/(1-p)\rceil+1$ ordinary steps (line 14), storing each new state in $B$ in place of the oldest entry. Let $s_1$ be the last state.
+\ENDIF
+\STATE Emit $g_1^*=m_{s_1}+d_{s_1}t_\nu-\delta$. Set remaining duration $r\gets0$ and episode flag $J_1\gets0$.
 \FOR{$t=2,\dots,H$}
 \IF{$r=0$}
 \STATE With probability $\epsilon$, set $r\gets\operatorname{Poisson}(\lambda)$.
@@ -53,12 +74,11 @@ An initial state was drawn from $\bar{\pi}$ with no episode in progress. Each su
 \IF{$r>0$}
 \STATE Set $J_t\gets1$. Choose the lowest $h$ states with probability $p_-$ and the highest $h$ otherwise. Draw $s_t$ uniformly from the chosen set. Set $r\gets r-1$.
 \ELSE
-\STATE Set $J_t\gets0$. Draw $s_t$ from $P_{s_{t-1},\cdot}$.
+\STATE Set $J_t\gets0$. With probability $p$, draw $k$ uniformly from the $n$ entries of $B$ and set $s_t$ to $k$ or $N+1-k$ with equal probability. Otherwise draw $s_t$ from $P_{s_{t-1},\cdot}$.
 \ENDIF
-\STATE Emit $g_t^*=m_{s_t}+d_{s_t}t_\nu$ with a fresh Student-$t$ draw.
+\STATE Store $s_t$ in $B$ in place of the oldest entry. Emit $g_t^*=m_{s_t}+d_{s_t}t_\nu-\delta$ with a fresh Student-$t$ draw.
 \ENDFOR
 \ENSURE A simulated series $g^*_{1:H}$, its states and the days on which a tail state was forced.
 \end{algorithmic}
 \end{algorithm}
-
 \FloatBarrier

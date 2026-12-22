@@ -11,7 +11,6 @@ REVISION = "ea14cc9fe851263dab33c744fbd57ff822cae046"
 PAPER = Path(__file__).resolve().parents[2]
 LECTURE = Path("lectures/week-13/L13a")
 NOTEBOOK = "CHEME-5660-L13a-Example-JumpHMM-SPY-Fall-2026.ipynb"
-SCHEMATIC = "Fig-L13a-JumpHMM-Schematic.pdf"
 PANELS = {
     "8d13b5e6": "L13a-no-jumps-density",
     "e3a95f07": "L13a-no-jumps-raw-acf",
@@ -41,7 +40,7 @@ def export(course):
                 source = source.replace("real SPY, 2014 to 2024", "real SPY, $(year(first(dates))) to $(year(last(dates)))")
             commands.append("plot_result = " + source)
             if stem == "L13a-no-jumps-density":
-                # Match the two autocorrelation canvases in Figure 3.
+                # Match the canvases of the two autocorrelation panels.
                 commands.append("plot!(plot_result; size=(850, 390), left_margin=3Plots.mm, bottom_margin=4Plots.mm)")
             commands.append(f'savefig(plot_result, {json.dumps(str(scratch / (stem + ".svg")))})')
         plot_script.write_text("\n".join(commands))
@@ -51,7 +50,6 @@ def export(course):
         for stem in PANELS.values():
             subprocess.run(["rsvg-convert","--format=pdf","--output",str(destination / (stem+".pdf")),
                             str(scratch / (stem+".svg"))],check=True)
-    (destination / SCHEMATIC).write_bytes(course_file(LECTURE / "figs" / SCHEMATIC))
 
 
 if __name__ == "__main__":

@@ -1,10 +1,10 @@
-# Variance-Corrected Multi-Asset Equity Simulation with Hybrid Hidden Markov Marginals
+# A Hidden Markov Model with a Replay Buffer for Multi-Asset Equity Simulation
 
-The [arXiv manuscript](arxiv-paper/Paper_v1.pdf) uses the CHEME 5660 general factor model to simulate SPY, four economic series, 11 sector factors and growth rates for all 491 stock tickers in the Fall 2026 practicum panel. The [reproduction instructions](code/general-factor/README.md) identify the training data, fitted package sources, original SPY artwork and scripts for the figures and tables. The 2025 and 2026 evaluations cover SPY, all 491 stocks and a 44-stock portfolio rebalanced daily. Portfolio losses are measured over 21 consecutive trading days. The 2026 data extend through November 24. The arXiv manuscript and its supplement carry the complete scientific content for the journal submission, including the Student-t GARCH benchmark, five rolling 44-stock evaluations, 20 alternative sector-balanced portfolios, 100 full-panel block refits and a historical block benchmark with three block lengths. Four annual comparisons test how the training window affects daily growth rates, simultaneous stock losses and the 21-day portfolio distribution. A separate sensitivity analysis examines the choice of training years for partial 2026. The journal manuscript will use these same analyses.
+The [arXiv manuscript](arxiv-paper/Paper_v1.pdf) adds a replay buffer and a reversal term to JumpHMM, a 100-state hidden Markov model of daily growth rates. On an ordinary day the replay model can repeat the state of a random recent day, as a gain or a loss of similar size, so calm and volatile stretches last. The reversal term pulls each series against its recent moves, so part of a large move is given back over the following months. The manuscript uses the replay model as the daily generator of the CHEME 5660 general factor model, which simulates SPY, four economic series, 11 sector factors and growth rates for all 491 stock tickers in the Fall 2026 practicum panel. It compares the 21-day losses of a 44-stock portfolio, rebalanced daily, under the original JumpHMM, the replay model, Gaussian and Student-t GARCH and a three-state hidden Markov model, in each year from 2021 through 2025 and in 2026 through November 24. With the same reversal term in every generator, the replay model missed the observed fifth percentile of those losses by as much as Gaussian GARCH on average, by slightly more than Student-t GARCH and by about two-fifths less than the original JumpHMM. The supplement holds the variant with imperfect recall, the earlier choice of jump settings and the analyses with the original generator, including copula and historical-block benchmarks and refits on resampled histories. The [reproduction instructions](code/general-factor/README.md) identify the training data, package sources and the scripts for the figures and tables, and [JumpHMM.jl](https://github.com/varnerlab/JumpHMM.jl) 0.8.0 provides the replay buffer and the reversal term.
 
-The [local replacement package](arxiv-paper/REPLACEMENT.md) includes the LaTeX source, figures and a plain-text abstract. The public record is [arXiv:2603.10202](https://arxiv.org/abs/2603.10202).
+The [arXiv submission notes](arxiv-paper/REPLACEMENT.md) give the title, authors, abstract and comments for a new arXiv submission. Running `make source` in `arxiv-paper` builds the PDF and packages the LaTeX source and figures. The manuscript builds on the jump-episode generator of [arXiv:2603.10202](https://arxiv.org/abs/2603.10202).
 
-The [preceding local revision](archive/arxiv-pre-general-factor-2026-12-09/) used an own-sector model on 378 stocks. Its experiments are in [code/arxiv-revision](code/arxiv-revision/). The [September revision](archive/arxiv-2026-09-28/) and historical JFDS and JDIQ work retain their original experiment environments.
+The [draft before the replay buffer](https://github.com/varnerlab/HMM-w-jumps-paper/tree/5ba3e74/arxiv-paper) used the original JumpHMM as the generator of every factor and stock residual. The [own-sector revision](archive/arxiv-pre-general-factor-2026-12-09/) used an own-sector model on 378 stocks, and its experiments are in [code/arxiv-revision](code/arxiv-revision/). The [September revision](archive/arxiv-2026-09-28/) and historical JFDS and JDIQ work retain their original experiment environments.
 
 This material was inspired by [CHEME 5660: Quantitative Finance for Scientists and Engineers](https://varnerlab.github.io/CHEME-5660-Markets-Mayhem-and-Money-Fall-2024/) at Cornell University.
 
@@ -159,8 +159,8 @@ Precomputed results are stored as JLD2 files in each experiment's `data/` direct
 If you use this code or framework in your research, please cite:
 
 ```bibtex
-@article{alswaidan2026hybrid,
-  title={Variance-Corrected Multi-Asset Equity Simulation with Hybrid Hidden Markov Marginals},
+@article{alswaidan2026replay,
+  title={A Hidden Markov Model with a Replay Buffer for Multi-Asset Equity Simulation},
   author={Alswaidan, Abdulrahman and Varner, Jeffrey},
   year={2026}
 }

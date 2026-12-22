@@ -179,7 +179,9 @@ def spy_description():
 def spy_comparison(single, direct):
     models = [("Resample","Resamp."),("Gaussian iid","Gaussian"),("Laplace iid","Laplace"),
               ("GARCH",r"\shortstack{GARCH\\Normal}"),("t-GARCH",r"\shortstack{GARCH\\Student-$t$}"),("GRU","GRU"),("Semi-Markov",r"\shortstack{Semi-\\Markov}"),
-              ("Ordinary","HMM-NJ"),("Unconditional","HMM-WJ")]
+              ("Ordinary","HMM-NJ"),("Unconditional","HMM-WJ"),("Replay and reversal",r"\shortstack{HMM\\replay}")]
+    # The replay model's paths come from replay_single.jl, scored with the same functions as the other generators.
+    replay = pd.read_csv(DATA/"replay-single-paths.csv", dtype={"window": str})
     periods = ["2016--2024 training (2,263 days)", "2025 (249 days)", "2026 through November 24 (225 days)"]
     rows = []
     for w, period in zip(SPY_WINDOWS,periods):
@@ -195,6 +197,8 @@ def spy_comparison(single, direct):
                 assert data.candidate.max()==SINGLE_ASSET_PATHS
                 if name=="Ordinary":
                     assert data.forced.eq(0).all()
+            elif name=="Replay and reversal":
+                data = replay[(replay.ticker=="SPY")&(replay.window==w)&(replay.model==name)]
             else:
                 data = single[(single.ticker=="SPY")&(single.window==w)&(single.model==name)]
             assert len(data)==SINGLE_ASSET_PATHS and data.seed.is_unique
@@ -288,15 +292,25 @@ def write_four_asset_table(portfolio):
     (TABLE / "four-rows.tex").write_text("\n".join(entries) + "\n")
 
 
-def write_stock_panel_table(stocks, correlations):
+# Table 4 reads the joint markets from replay_specs.jl, which used the corrected DOW and SMCI histories.
+# Each column names its generator, the file that holds its markets and its model label in that file.
+PANEL_COLUMNS = [("original", "Market", "Single index", r"\shortstack[r]{Single index\\(resampled)}"),
+                 ("original", "Market", "Market", r"\shortstack[r]{Single index\\(modeled)}"),
+                 ("original", "General", "General", r"\shortstack[r]{General\\factor model}"),
+                 ("replay", "General", "General", r"\shortstack[r]{General model\\with replay}")]
+
+
+def write_stock_panel_table():
     entries = []
     for window, heading in zip(SPY_WINDOWS, ["2016--2024 training", "2025 out of sample", "2026 through November 24"]):
         if entries:
             entries.append(r"\midrule")
-        entries.append(group(heading, 4))
+        entries.append(group(heading, len(PANEL_COLUMNS)))
         columns = []
-        for name, _ in FACTOR_MODELS:
-            market = correlations[(correlations.window == window) & (correlations.model == name)]
+        for generator, file, name, _ in PANEL_COLUMNS:
+            markets = pd.read_csv(DATA/f"specs-{generator}-{file}-markets.csv", dtype={"window": str})
+            stocks = pd.read_csv(DATA/f"specs-{generator}-{file}-stocks.csv", dtype={"window": str})
+            market = markets[(markets.window == window) & (markets.model == name)]
             stock = stocks[(stocks.window == window) & (stocks.model == name)]
             assert len(market) == market.seed.nunique() == 40 and len(stock) == stock.ticker.nunique() == 491
             ratios = stock.variance_ratio
@@ -306,7 +320,7 @@ def write_stock_panel_table(stocks, correlations):
         measures = ["Correlation error", "Stock KS distance, median", "Stock KS distance, 90th percentile",
                     "Variance ratio, median", "Variance ratio, 10th--90th percentiles"]
         entries.extend(row(label, *values) for label, values in zip(measures, zip(*columns)))
-    write("fidelity", ["Measure", *[label for _, label in FACTOR_MODELS]], entries)
+    write("fidelity", ["Measure", *[label for *_, label in PANEL_COLUMNS]], entries)
 
 
 def main():
@@ -372,7 +386,7 @@ def main():
                             distribution.median(),distribution.quantile(.95)]]))
     write("single-index-fits",["Stock-level estimate","Mean","5th pct.","Median","95th pct."],index_rows)
 
-    write_stock_panel_table(cross, pairs)
+    write_stock_panel_table()
 
     def states(w):
         rows=[]

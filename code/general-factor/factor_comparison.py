@@ -1,84 +1,79 @@
-"""Plot historical stock fits and simulated pair-correlation errors from the saved experiments."""
+"""Plot the stock variance explained by each factor block and the simulated pair-correlation errors."""
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
 import numpy as np
 import pandas as pd
 
+NAVY, ORANGE, BLUE, PANEL = "#0b1f5c", "#e08a3c", "#82abc4", "#f2f2f2"
+OLD, TEAL = "#6b7280", "#12736c"  # teal marks the replay model in every figure
+
+
+def style(ax):
+    ax.set_facecolor(PANEL)
+    ax.grid(axis="x", color="white", linewidth=.9)
+    ax.set_axisbelow(True)
+    ax.tick_params(axis="y", length=0, labelsize=8)
+    ax.tick_params(axis="x", length=2.5, labelsize=8)
+    for spine in ax.spines.values():
+        spine.set_visible(False)
+
 
 def plot_factor_comparison(data, output):
-    fits = pd.read_csv(data / "explained-variance.csv").sort_values("ticker")
-    fits["gain"] = 100 * (fits["economic_r2"] - fits["market_r2"])
-    gains = fits.groupby("sector")["gain"]
-    sectors = gains.median().sort_values(ascending=False).index
+    fits = pd.read_csv(data / "explained-variance.csv").merge(
+        pd.read_csv(data / "factor-fits.csv")[["ticker", "full_r2"]], on="ticker", validate="one_to_one")
+    assert len(fits) == 491
+    steps = ["market_r2", "economic_r2", "full_r2"]
+    medians = 100 * fits.groupby("sector")[steps].median().sort_values("full_r2")
+    assert (medians.diff(axis=1).iloc[:, 1:] >= 0).all().all()
 
-    markets = pd.read_csv(data / "markets.csv")
-    index = pd.read_csv(data / "index-comparison.csv")
-    baseline = index[index["model"] == "Single index"]
-    markets = pd.concat([markets, baseline], ignore_index=True)
-    models = [
-        ("Single index", "Single index, resampled"),
-        ("Market", "Single index, modeled"),
-        ("Economic", "Economic, mixed"),
-        ("Sector raw", "Sectors, direct"),
-        ("Sectors", "Sectors, mixed"),
-        ("Unmixed", "Economic + sectors, direct"),
-        ("General", "General, mixed"),
-    ]
-    navy, blue, rust = "#172f61", "#82abc4", "#aa4928"
-    fig, (fit_ax, error_ax) = plt.subplots(2, 1, figsize=(6.65, 7.5))
-    fit_ax.set_position([.30, .565, .685, .36])
-    error_ax.set_position([.30, .103, .685, .276])
+    # Each row changes one part of the factor model in the row above it.
+    models = [("Market", "Single index", "SPY,\nresampled residuals"), ("Market", "Market", "SPY,\nmodeled residuals"),
+              ("Sector-raw", "Sector raw", "+ sectors,\ndirect draws"), ("Sectors", "Sectors", "+ sectors,\nmixed draws"),
+              ("General", "General", "+ economic series\n(general model)")]
 
-    for ax in (fit_ax, error_ax):
-        ax.spines[["left", "right", "top"]].set_visible(False)
-        ax.spines["bottom"].set_color("#84909b")
-        ax.set_axisbelow(True)
-        ax.grid(axis="x", color="#dae0e5", linewidth=.65)
-        ax.tick_params(axis="y", length=0, pad=7, labelsize=9.1)
-        ax.tick_params(axis="x", length=3, color="#84909b", labelsize=9)
+    fig = plt.figure(figsize=(7.1, 3.55))
+    fit_ax = fig.add_axes([.140, .135, .245, .70])
 
-    # Spread nearby stock marks vertically so concentrations remain visible on the linear scale.
-    rng = np.random.default_rng(42)
-    for row, sector in enumerate(sectors):
-        values = gains.get_group(sector)
-        low, median, high = values.quantile([.10, .50, .90])
-        cloud_y = row - .11 + rng.uniform(-.15, .15, size=len(values))
-        fit_ax.scatter(values, cloud_y, s=9, color=blue, alpha=.68, linewidths=0)
-        fit_ax.hlines(row + .20, low, high, color=navy, linewidth=1.15)
-        fit_ax.plot(median, row + .20, "|", color=navy, markersize=5.4, markeredgewidth=1.5)
+    style(fit_ax)
+    rows = np.arange(len(medians))
+    left = np.zeros(len(medians))
+    for column, label, color in zip(steps, ["SPY", "+ economic", "+ sectors"], [NAVY, ORANGE, BLUE]):
+        fit_ax.barh(rows, medians[column] - left, left=left, height=.68, color=color, label=label)
+        left = medians[column].to_numpy()
+    names = {"Communication Services": "Comm. services", "Consumer Discretionary": "Cons. discr.",
+             "Consumer Staples": "Cons. staples", "Information Technology": "Info. tech.",
+             "Health Care": "Health care", "Real Estate": "Real estate"}
+    fit_ax.set(yticks=rows, yticklabels=[names.get(s, s) for s in medians.index], xlim=(0, 80),
+               ylim=(-.6, len(medians) - .4), xticks=[0, 20, 40, 60, 80])
+    fig.text(.2625, .012, "Median variance explained (%)", ha="center", va="bottom", fontsize=8.5)
+    fit_ax.legend(ncol=3, loc="lower left", bbox_to_anchor=(-.20, 1.0), frameon=False, fontsize=7.6,
+                  handlelength=1, handletextpad=.4, columnspacing=1, borderaxespad=.2)
 
-    fit_ax.set(yticks=np.arange(len(sectors)), yticklabels=sectors, ylim=(len(sectors)-.4, -.55),
-               xlim=(-.24, 17.55), xticks=[0, 4, 8, 12, 16],
-               xlabel="Gain in explained stock variance (percentage points)")
-    fig.text(.006, .983, "A   Stock variation explained by economic factors beyond SPY",
-             va="top", fontsize=11.5, fontweight="bold")
-    stock_key = Line2D([], [], ls="none", marker="o", ms=4, color=blue)
-    range_key = Line2D([], [], color=navy, linewidth=1.15, marker="|", ms=6, markeredgewidth=1.5)
-    fig.legend([stock_key, range_key], ["Individual stock", "Sector median and 10th–90th percentiles"],
-               ncol=2, loc="upper left", bbox_to_anchor=(.006, .956), frameon=False,
-               fontsize=8.6, borderaxespad=0, handlelength=2, columnspacing=1.6)
+    rows = np.arange(len(models))
+    for column, (window, title) in enumerate([("Training", "2016–2024"), ("2025", "2025"), ("2026", "2026")]):
+        ax = fig.add_axes([.560 + .148 * column, .135, .134, .70])
+        style(ax)
+        # The original JumpHMM has jump episodes and no replay buffer. The replay model has a buffer and no jump episodes.
+        for generator, label, color, shift in [("original", "Original JumpHMM (jumps on)", OLD, -.16), ("replay", "Replay model (no jumps)", TEAL, .16)]:
+            summary = []
+            for file, model, _ in models:
+                markets = pd.read_csv(data / f"specs-{generator}-{file}-markets.csv", dtype={"window": str})
+                sample = markets[(markets["window"] == window) & (markets["model"] == model)]
+                assert len(sample) == sample["seed"].nunique() == 40
+                summary.append(sample["pair_error"].quantile([.10, .50, .90]).to_numpy())
+            low, median, high = np.array(summary).T
+            ax.hlines(rows + shift, low, high, color=color, linewidth=3, alpha=.30)
+            ax.plot(median, rows + shift, color=color, marker="o", ms=4.2, linestyle="none", label=label)
+        ax.set(yticks=rows, yticklabels=[label for *_, label in models] if column == 0 else [], ylim=(len(models) - .5, -.5),
+               xlim=(0, .56), xticks=[0, .2, .4])
+        ax.set_xticklabels(["0", ".2", ".4"])
+        ax.set_title(title, loc="left", fontsize=8, fontweight="normal", pad=3)
+        if column == 0:
+            handles, labels = ax.get_legend_handles_labels()
+    fig.legend(handles, labels, ncol=2, loc="lower left", bbox_to_anchor=(.500, .880), frameon=False, fontsize=7.6,
+               handlelength=.8, handletextpad=.3, columnspacing=1, borderaxespad=0)
+    fig.text(.774, .012, "Mean absolute correlation error", ha="center", va="bottom", fontsize=8.5)
 
-    periods = [("Training", "2016–2024", navy, "o", -.20), ("2025", "2025", rust, "D", 0),
-               ("2026", "2026 to Nov. 24", "#357662", "^", .20)]
-    period_keys = []
-    for window, label, color, marker, offset in periods:
-        face = color if window == "Training" else "white"
-        period_keys.append(Line2D([], [], color=color, lw=1.5, marker=marker, ms=5,
-                                  markerfacecolor=face, label=label))
-        for row, (model, _) in enumerate(models):
-            sample = markets[(markets["window"] == window) & (markets["model"] == model)]
-            assert len(sample) == sample["seed"].nunique() == 40
-            low, median, high = sample["pair_error"].quantile([.10, .50, .90])
-            error_ax.hlines(row+offset, low, high, color=color, linewidth=1.5)
-            error_ax.plot(median, row+offset, marker=marker, ms=5, markerfacecolor=face,
-                          markeredgecolor=color, markeredgewidth=1.1, zorder=3)
-
-    error_ax.set(yticks=np.arange(len(models)), yticklabels=[label for _, label in models],
-                 ylim=(len(models)-.45, -.55), xlim=(0, .29), xticks=[0, .04, .08, .12, .16, .20, .24, .28],
-                 xlabel="Mean absolute error in stock-pair correlations")
-    fig.text(.006, .444, "B   Correlation error across simulated markets",
-             va="top", fontsize=11.5, fontweight="bold")
-    fig.legend(handles=period_keys, ncol=3, loc="upper left", bbox_to_anchor=(.006, .416),
-               frameon=False, fontsize=8.6, borderaxespad=0, handlelength=2.8, columnspacing=1.6)
-    fig.savefig(output, bbox_inches="tight", pad_inches=.025)
+    fig.text(.004, .985, "A   Variance explained by sector", va="top", fontsize=10, fontweight="bold")
+    fig.text(.440, .985, "B   Error in simulated stock correlations", va="top", fontsize=10, fontweight="bold")
+    fig.savefig(output)
     plt.close(fig)

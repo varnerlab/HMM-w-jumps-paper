@@ -30,14 +30,15 @@ We identified the model in three least-squares steps that distinguish the constr
 \STATE Form $Y=[g_m,x,F]$ and compute its column means $\mu$.
 \STATE Compute the lower Cholesky factor $A$ of the positive definite matrix $\operatorname{Cov}(Y)=AA^\top$.
 \STATE Solve $ZA^\top=Y-\mathbf{1}\mu^\top$ for the factor coordinates $Z$.
+\STATE For the replay model, estimate the reversal term of Eq.~\eqref{eq:reversal} with the columns of $Z$ as one group and the nonzero residual series of $U$ as another, and replace each series by its shocks.
 \FOR{each column $j$ of $Z$}
-    \STATE Fit a factor generator to $Z_{\cdot j}$ using Algorithm~\ref{alg:identify-one}.
+    \STATE Fit a factor generator to $Z_{\cdot j}$, or to its shocks, using Algorithm~\ref{alg:identify-one}. For the replay model, choose its buffer length and replay probability on the same series.
 \ENDFOR
 \FOR{each stock $i$}
     \IF{$\|U_{I_i,i}\|_2\leq32\,\epsilon_{\rm mach}\|G_{I_i,i}\|_2$}
         \STATE Use a generator that emits zero for stock $i$'s residual.
     \ELSE
-        \STATE Fit a residual generator to $U_{I_i,i}$ using Algorithm~\ref{alg:identify-one}.
+        \STATE Fit a residual generator to $U_{I_i,i}$, or to its shocks, as for a factor coordinate.
     \ENDIF
 \ENDFOR
 \ENSURE $\Theta,D,\mu,A$, the ordered factors, and a generator for each factor coordinate and each stock's residual.
@@ -48,15 +49,15 @@ The fitted factors can themselves move together. Drawing each independently in i
 
 \FloatBarrier
 \subsubsection{Simulating a joint market}
-To simulate a joint market we drew one set of factor paths for the entire panel and a separate residual path for each stock (Algorithm~\ref{alg:draw-market}). Applying the stock-specific loadings to the same daily factor draws determines which movements the stocks share. Adding each intercept and residual gives the stock growth rates in Eq.~\eqref{eq:general}, which we compounded into prices by Eq.~\eqref{eq:single-asset}. Restricting the factor model to SPY sets both sums in Eq.~\eqref{eq:general} to zero and leaves a generator fitted to each stock's market-regression residual. Adding the sector or economic block alone identifies what that block contributes beyond SPY. We also compared the full construction with direct draws from generators fitted to the original factor series, so the loadings were held fixed while the source of contemporaneous factor dependence changed. For this comparison the simulation rule uses $Z=Y$, $\mu=0$ and $A=I$.
+To simulate a joint market we drew one set of factor paths for the entire panel and a separate residual path for each stock (Algorithm~\ref{alg:draw-market}). In the replay model every factor coordinate and every stock residual has its own buffer, with a length and replay probability chosen on that series, and its own reversal term. The factor coordinates share one pull $\gamma$ and decay $\rho$, and the stock residuals share another. Applying the stock-specific loadings to the same daily factor draws determines which movements the stocks share. Adding each intercept and residual gives the stock growth rates in Eq.~\eqref{eq:general}, which we compounded into prices by Eq.~\eqref{eq:single-asset}. Restricting the factor model to SPY sets both sums in Eq.~\eqref{eq:general} to zero and leaves a generator fitted to each stock's market-regression residual. Adding the sector or economic block alone identifies what that block contributes beyond SPY. We also compared the full construction with direct draws from generators fitted to the original factor series, so the loadings were held fixed while the source of contemporaneous factor dependence changed. For this comparison the simulation rule uses $Z=Y$, $\mu=0$ and $A=I$.
 
 \begin{algorithm}[htbp]
 \caption{Simulate growth rates and price paths for a joint market.}\label{alg:draw-market}
 \begin{algorithmic}[1]\small
 \REQUIRE Outputs of Algorithm~\ref{alg:identify-market}, $H$ trading days, positive initial stock prices $S_i(0)$, and time step $\Delta t$ in years.
-\STATE Run Algorithm~\ref{alg:draw-one} independently for each factor coordinate over $H$ days. Stack the paths as columns of $Z^*$ and form $Y^*=\mathbf{1}\mu^\top+Z^*A^\top$.
+\STATE Run Algorithm~\ref{alg:draw-one} independently for each factor coordinate over $H$ days, and for the replay model pass the path through its reversal term. Stack the paths as columns of $Z^*$ and form $Y^*=\mathbf{1}\mu^\top+Z^*A^\top$.
 \STATE Read the market, economic and sector columns from $Y^*$ in training order. Form $X^*=[\mathbf{1},g_m^*,x^*]$ and let $F^*$ hold the sector draws.
-\STATE For each stock $i$, simulate its stock-specific generator over $H$ days. Put the path in column $i$ of $U^*$, using zeros for a deterministic residual.
+\STATE For each stock $i$, simulate its stock-specific generator over $H$ days in the same way. Put the path in column $i$ of $U^*$, using zeros for a deterministic residual.
 \STATE Compute $G^*=X^*\Theta+F^*D+U^*$.
 \FOR{$t=1,\dots,H$}
 \STATE For every stock $i$, set $S_i(t)=S_i(t-1)\exp(G^*_{ti}\Delta t)$.

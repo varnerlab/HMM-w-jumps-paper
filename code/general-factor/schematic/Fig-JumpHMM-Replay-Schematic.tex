@@ -1,0 +1,87 @@
+% Figure 2 of the manuscript. Panel A shows the N states, from the most negative to the most positive
+% daily growth rate, each with its Student-t emission. Panel B shows one day of the replay model, which
+% has a replay buffer, a reversal term and no jump episodes. Panel C shows one day of the original
+% JumpHMM (HMM-WJ), which has jump episodes, no replay buffer and no reversal term.
+%
+% The state chain and the styles in jumphmm-diagram.tex are adapted from CHEME 5660 lecture L13a
+% (lectures/week-13/L13a/figs/Fig-L13a-JumpHMM-Schematic.tex, course commit ea14cc9f).
+%
+% Build from this directory:
+%   xelatex Fig-JumpHMM-Replay-Schematic.tex
+%   cp Fig-JumpHMM-Replay-Schematic.pdf ../../../arxiv-paper/figs/single-asset/
+\documentclass[tikz,border=6pt]{standalone}
+\input{jumphmm-diagram.tex}
+\begin{document}
+\begin{tikzpicture}[
+  markov/.style={draw=gdgray, line width=0.8pt, {Latex[length=2.0mm, width=1.5mm]}-{Latex[length=2.0mm, width=1.5mm]}, shorten <=2pt, shorten >=2pt},
+  cell/.style={draw=saorange, fill=orangefill, line width=0.8pt, minimum width=1.15cm, minimum height=0.72cm, inner sep=0pt, font=\sffamily\small},
+  tail/.style={circle, line width=0.8pt, minimum size=0.70cm, inner sep=0pt, font=\sffamily\tiny},
+  source/.style={flow, rounded corners=6pt},
+  head/.style={anchor=west, font=\sffamily\normalsize},
+]
+  % A. the states shared by both models
+  \node[head] at (-0.3, 2.35) {\textbf{A}\quad\textbf{The $N$ states}, from the most negative to the most positive growth rates};
+  \node[state, draw=gdred, fill=redfill]   (s1) at ( 0.8, 0) {$1$};
+  \node[state, draw=gdred, fill=redfill]   (s2) at ( 2.8, 0) {$2$};
+  \node[text=gdgray, font=\sffamily\large] (d1) at ( 4.6, 0) {$\cdots$};
+  \node[state]                             (sk) at ( 6.4, 0) {$k$};
+  \node[text=gdgray, font=\sffamily\large] (d2) at ( 8.2, 0) {$\cdots$};
+  \node[state, font=\sffamily\scriptsize]  (sm) at (10.0, 0) {$N\!+\!1\!-\!k$};
+  \node[text=gdgray, font=\sffamily\large] (d3) at (11.8, 0) {$\cdots$};
+  \node[state, draw=gdblue, fill=bluefill, font=\sffamily\small] (sn) at (13.6, 0) {$N\!-\!1$};
+  \node[state, draw=gdblue, fill=bluefill] (sN) at (15.6, 0) {$N$};
+  \foreach \a/\b in {s1/s2, s2/d1, d1/sk, sk/d2, d2/sm, sm/d3, d3/sn, sn/sN} \draw[markov] (\a) -- (\b);
+  \foreach \x/\c in {0.8/gdred, 2.8/gdred, 6.4/vnink, 10.0/vnink, 13.6/gdblue, 15.6/gdblue} {
+    \draw[draw=gridgray, line width=0.6pt] ({\x - 0.42}, 0.82) -- ({\x + 0.42}, 0.82);
+    \draw[draw=\c, line width=1.0pt] plot[domain=-0.42:0.42, samples=40, smooth, variable=\t] ({\x + \t}, {0.82 + 0.55*exp(-\t*\t/0.022)});
+  }
+  \draw[decorate, decoration={brace, amplitude=5pt, mirror}, draw=gdred, line width=0.7pt] (0.2,-0.75) -- (3.4,-0.75) node[midway, below=6pt, text=gdred, font=\sffamily\footnotesize] {lower tail $\mathcal{S}_{-}$};
+  \draw[decorate, decoration={brace, amplitude=5pt, mirror}, draw=gdblue, line width=0.7pt] (13.0,-0.75) -- (16.2,-0.75) node[midway, below=6pt, text=gdblue, font=\sffamily\footnotesize] {upper tail $\mathcal{S}_{+}$};
+  \draw[draw=saorange, line width=1.0pt, {Latex[length=2.2mm, width=1.6mm]}-{Latex[length=2.2mm, width=1.6mm]}] (sk.south) to[bend right=28] node[midway, below=1pt, text=saorange, font=\sffamily\footnotesize] {mirror states} (sm.south);
+
+  % The two panels share one layout: two sources for today's state, then the growth rate.
+  \newcommand{\daypanel}[1]{%
+    \node[sumbox, minimum width=4.6cm] (ord#1) at (2.3, 1.05) {\textbf{ordinary step}\\[1pt]{\footnotesize\color{gdgray}row of $\mathbf{T}$ for yesterday's state}};
+    \node[state] (st#1) at (9.2, 0) {$s_{t}$};
+    \node[note, anchor=south west] at (9.45, 0.5) {today's state};
+    \draw[source] (ord#1.east) -- (8.0, 1.05) -- (st#1.north west);
+    \draw[flow] (st#1.east) -- (10.75, 0);
+    \draw[draw=gridgray, line width=0.6pt] (10.95, -0.28) -- (11.95, -0.28);
+    \draw[draw=vnink, line width=1.0pt] plot[domain=-0.5:0.5, samples=40, smooth, variable=\t] ({11.45 + \t}, {-0.28 + 0.68*exp(-\t*\t/0.03)});
+    \node[note, anchor=north] at (11.45, -0.42) {emission};
+  }
+
+  % B. the replay model
+  \begin{scope}[shift={(0,-4.9)}]
+    \node[head] at (-0.3, 2.35) {\textbf{B}\quad\textbf{Replay model}: a replay buffer and no jump episodes};
+    \daypanel{b}
+    \node[anchor=south west, font=\sffamily\footnotesize] at (4.7, 1.07) {with probability $1-p$};
+    \foreach \i/\t in {0/{$s_{t-1}$}, 1/{$s_{t-2}$}, 2/{$\cdots$}, 3/{$s_{t-n}$}} \node[cell] (b\i) at ({0.575 + 1.15*\i}, -1.15) {\t};
+    \node[anchor=south west, text=saorange, font=\sffamily\footnotesize] at (-0.1, -0.76) {\textbf{replay buffer $B$}: the last $n$ states};
+    \draw[feedback] (b3.east) -- (8.0, -1.15) -- (stb.south west);
+    \node[anchor=north west, align=left, text=saorange, font=\sffamily\footnotesize] at (4.7, -1.2) {with probability $p$: a stored\\[-1pt]state or its mirror state};
+    \draw[flow, draw=gdgray, rounded corners=6pt] (stb.south) -- (9.2, -2.45) -- (0.575, -2.45) -- (b0.south);
+    \node[note, anchor=north] at (4.9, -2.48) {today's state replaces the oldest one};
+    \draw[flow] (12.1, 0) -- (12.75, 0);
+    \node[sumbox, draw=saorange, fill=orangefill] (rev) at (13.75, 0) {reversal\\[-1pt]term};
+    \draw[flow] (rev.east) -- (15.35, 0);
+    \node[anchor=west, align=center, font=\sffamily\small] at (15.3, 0) {growth\\[-1pt]rate};
+  \end{scope}
+
+  % C. the original JumpHMM
+  \begin{scope}[shift={(0,-10.9)}]
+    \node[head] at (-0.3, 2.35) {\textbf{C}\quad\textbf{Original JumpHMM}: jump episodes and no replay buffer};
+    \daypanel{c}
+    \node[anchor=south west, font=\sffamily\footnotesize] at (4.7, 1.07) {no episode under way};
+    \node[sumbox, minimum width=4.6cm, minimum height=1.45cm] (jump) at (2.3, -1.15) {};
+    \node[font=\sffamily\small] at (2.3, -0.78) {\textbf{jump episode}};
+    \foreach \x/\c/\f/\t in {0.62/gdred/redfill/1, 1.42/gdred/redfill/2, 3.18/gdblue/bluefill/{N\!-\!1}, 3.98/gdblue/bluefill/N} \node[tail, draw=\c, fill=\f] at (\x, -1.42) {$\t$};
+    \node[text=gdgray] at (2.3, -1.42) {or};
+    \draw[source] (jump.east) -- (8.0, -1.15) -- (stc.south west);
+    \node[anchor=north west, align=left, font=\sffamily\footnotesize] at (4.7, -1.2) {during an episode: a tail state,\\[-1pt]drawn afresh every day};
+    \node[note, anchor=north west] at (-0.1, -1.95) {starts with probability $\epsilon$, lasts $\mathrm{Poisson}(\lambda)$ days};
+    \draw[flow] (12.1, 0) -- (15.35, 0);
+    \node[anchor=west, align=center, font=\sffamily\small] at (15.3, 0) {growth\\[-1pt]rate};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

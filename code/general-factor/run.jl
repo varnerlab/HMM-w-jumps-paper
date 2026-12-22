@@ -18,6 +18,29 @@ function episode_comparator()
     return (epsilon=choice.epsilon, duration=choice.duration)
 end
 
+# Two tickers in the price file carry one close forward for more than a year: DOW between the 2017 merger of
+# Dow Chemical and the 2019 listing of the present company, and SMCI while it was off the exchange in 2018-2020.
+# Drop the closes through the last repeated one, so that each history restarts at its first new close.
+const LONGEST_FILL = 5
+
+function restart_after_gap(closes)
+    restarted = copy(closes)
+    for column in eachcol(restarted)
+        repeats = 0
+        for day in 2:length(column)
+            if column[day] == column[day-1]
+                repeats += 1
+            else
+                if repeats > LONGEST_FILL
+                    column[1:day-1] .= NaN
+                end
+                repeats = 0
+            end
+        end
+    end
+    return restarted
+end
+
 function panel(; save_roster=true)
     dates, tickers, closes = jldopen(PRICES, "r") do f
         f["dates"], f["tickers"], f["close"]
@@ -32,13 +55,15 @@ function panel(; save_roster=true)
     training = findall(d -> Date(2016,1,1) <= d <= Date(2024,12,31), dates)
     holdout = findall(d -> year(d) == 2025, dates)
     rates(P) = JumpHMM.excess_growth_rates(P; rf=0.0)
-    G = rates(closes[training, columns])
+    stock_closes = restart_after_gap(closes[training, columns])
+    G = rates(stock_closes)
     H = rates(closes[holdout, columns])
     @assert all(isfinite, H)
     for (i,j) in enumerate(columns)
-        first_price = findfirst(isfinite, closes[training,j])
-        @assert dates[training[first_price]] == stocks.first_date[i]
-        @assert all(isfinite, closes[training[first_price:end],j])
+        @assert dates[training[findfirst(isfinite, closes[training,j])]] == stocks.first_date[i]
+        first_price = findfirst(isfinite, stock_closes[:,i])
+        stocks.first_date[i] = dates[training[first_price]]
+        @assert all(isfinite, stock_closes[first_price:end,i])
     end
     stocks.training_returns = [count(isfinite, col) for col in eachcol(G)]
     if save_roster

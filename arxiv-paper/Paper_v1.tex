@@ -7,7 +7,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[colorlinks=true,linkcolor=blue!70!black,citecolor=blue!70!black,urlcolor=blue!70!black]{hyperref}
 \hypersetup{
-  pdftitle={Variance-Corrected Multi-Asset Equity Simulation with Hybrid Hidden Markov Marginals},
+  pdftitle={A Hidden Markov Model with a Replay Buffer for Multi-Asset Equity Simulation},
   pdfauthor={Abdulrahman Alswaidan and Jeffrey D. Varner}
 }
 \usepackage{url}
@@ -65,7 +65,7 @@
 \newcommand{\real}{\mathrm{real}}
 \newcommand{\eff}{\mathrm{eff}}
 
-\title{Variance-Corrected Multi-Asset Equity Simulation with Hybrid Hidden Markov Marginals}
+\title{A Hidden Markov Model with a Replay Buffer for Multi-Asset Equity Simulation}
 
 \author{%
   Abdulrahman Alswaidan \\
@@ -92,7 +92,7 @@
 \end{abstract}
 
 
-\noindent\textbf{Keywords:} synthetic equity growth rates, hidden Markov models, market factors, sector factors, joint losses.
+\noindent\textbf{Keywords:} synthetic equity growth rates, hidden Markov models, replay buffer, volatility clustering, market factors, sector factors, portfolio stress tests.
 
 \section{Introduction}\label{sec:introduction}
 \input{sections/introduction}
@@ -125,7 +125,7 @@ A.A.\ designed the hidden Markov generator with jumps and conducted the original
 The authors declare no competing interests.
 
 \paragraph{Code and data availability.}
-The single-asset generator and its general factor extension are implemented in JumpHMM.jl (\url{https://github.com/varnerlab/JumpHMM.jl}). The paper repository provides the simulation scripts, path-level results and code used to produce the tables and figures in \path{code/general-factor}. Its reproduction instructions identify the price and economic series, and the run record identifies the package source by checksum (\url{https://github.com/varnerlab/HMM-w-jumps-paper}). The historical SPY figure is reproduced from \href{https://arxiv.org/abs/2603.10202v3}{the September version of this paper}. The jump schematic is from CHEME 5660 lecture L13a, and the SPY comparisons with jumps disabled or a realized episode use the plotting code from the accompanying notebook~\cite{cheme5660factor,cheme5660spyexample}.
+The single-asset generator and its general factor extension are implemented in JumpHMM.jl (\url{https://github.com/varnerlab/JumpHMM.jl}). The paper repository provides the simulation scripts, path-level results and code used to produce the tables and figures in \path{code/general-factor}. Its reproduction instructions identify the price and economic series, and the run record identifies the package source by checksum (\url{https://github.com/varnerlab/HMM-w-jumps-paper}). The historical SPY figure is reproduced from an earlier version of this work~\cite{jumphmmv3}. The jump schematic is from CHEME 5660 lecture L13a, and the SPY comparison with jumps disabled uses the plotting code from the accompanying notebook~\cite{cheme5660factor,cheme5660spyexample}.
 
 \paragraph{Generative artificial intelligence use.}
 The authors used OpenAI Codex to assist with implementation, verification, language editing and preparation of the manuscript and figures.
@@ -142,6 +142,9 @@ The authors used OpenAI Codex to assist with implementation, verification, langu
 \clearpage
 \appendix
 \input{sections/general-factor/stationary}
+\input{sections/general-factor/recall-si}
+\input{sections/general-factor/jumps-si}
+\input{sections/general-factor/original-si}
 \input{sections/general-factor/validation-si}
 
 \end{document}

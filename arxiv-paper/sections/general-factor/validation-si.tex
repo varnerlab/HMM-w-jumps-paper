@@ -21,6 +21,51 @@ The dependence comparison held each asset's sample of growth rates fixed across 
 \renewcommand{\theHtable}{supp.\arabic{table}}
 
 \begin{table}[H]\centering
+\caption{\textbf{SPY paths with and without a replay buffer.} Every generator used the 100-state model fitted to the 2,263 SPY growth rates of 2016--2024 and supplied 100 paths per period. Jump episodes were off except in the replay model with jumps, which used a trigger probability of $10^{-4}$ and a mean duration of 100 days. The model HMM-NJ has no buffer. The replay buffer replays one of the last ten days with probability 0.8, and the replay model adds the reversal term. Imperfect recall moves a replayed state by up to eight of the 100 states, with a buffer of ten days and a replay probability of 0.9 (Appendix~\ref{app:recall}). Lag-one and lag-five entries are medians over paths of the Pearson correlation between each growth rate, or its magnitude, and its lagged value. The ACF error is the median over paths of the mean absolute difference from the observed autocorrelation of absolute growth rates over lags 1--25. Excess kurtosis is the mean over paths. The fifth percentile is the median over paths of the fifth percentile of overlapping 21-day log changes, in percent. Equal gives the share of consecutive 21-day blocks in which the standard deviation of the absolute growth rates was less than 0.45 times their mean, averaged over paths.}\label{tab:replay-spy}
+\footnotesize\setlength{\tabcolsep}{2.6pt}
+\input{sections/general-factor/replay-spy-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Volatility clustering, excess kurtosis and 21-day losses for three stocks without and with a replay buffer.} Each generator was fitted to the stock's 2016--2024 growth rates and supplied 100 paths per period with no jump episodes. The model HMM-NJ has no buffer and draws every state from the transition matrix. The replay model adds a buffer and the reversal term, with a buffer length of 21 days and replay probability 0.7 for NVDA, ten days and 0.7 for JNJ, and ten days and 0.8 for JPM. The GARCH(1,1) fits used conditional likelihood, as for SPY in Table~\ref{tab:benchmarks}. The ACF error is the median over paths of the mean absolute difference from the observed autocorrelation of absolute growth rates over lags 1--25. Excess kurtosis is the mean over paths, and the fifth percentile is the median over paths of the fifth percentile of overlapping 21-day log changes, in percent.}\label{tab:replay-stocks}
+\scriptsize\setlength{\tabcolsep}{1.6pt}
+\resizebox{\linewidth}{!}{\input{sections/general-factor/replay-single-rows}}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Stock-pair correlations, joint losses and half-year mean correlations for seven generators in the general factor model.} Every row uses the same factors and loadings fitted on 2016--2024 and changes only the model that draws each factor coordinate and stock residual. The original JumpHMM has jump episodes, and HMM-NJ is the same fit with the episodes off. Neither has a replay buffer or the reversal term. The other generators include the reversal term, and among them only the replay model with jumps has jump episodes. Imperfect recall is the replay model with the recall error of Appendix~\ref{app:recall}. The pair error is the median over 40 markets of the mean absolute difference between simulated and observed correlations over 120,295 stock pairs. Joint losses give the median share of pair-days on which both stocks fell below their own fifth percentiles. The last five columns divide the training period into 17 blocks of 126 trading days and use the mean correlation over all pairs of the 453 stocks with complete histories in each block. Spread is the standard deviation of the 17 block means, with its 10th and 90th percentiles over 40 markets. Lowest and highest give the extreme block means, and the last column gives the correlation between the block means and the volatility of SPY, or of the simulated SPY coordinate, in the same blocks. Simulated entries are medians over 40 markets.}\label{tab:generator-panel}
+\footnotesize\setlength{\tabcolsep}{2.5pt}
+\resizebox{\linewidth}{!}{\input{sections/general-factor/generator-panel-rows}}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Stock-pair correlation errors for seven factor specifications with the original JumpHMM and with the replay model.} The original JumpHMM has jump episodes and no buffer, and the replay model has a buffer and no jump episodes. Each specification generated 40 markets per period. The first three columns of each block give the median over markets of the pair error defined in Supplementary Table~\ref{tab:generator-panel}. The average column first averages each pair's simulated correlation over the 40 training markets and then gives the mean absolute difference from the observed correlations. The resampled single index draws stock residuals from their training values and does not change with the generator, except through the simulated SPY path.}\label{tab:specs-generators}
+\footnotesize\setlength{\tabcolsep}{2.4pt}
+\input{sections/general-factor/specs-generators-rows}
+\end{table}
+
+\clearpage
+
+\begin{table}[H]\centering
+\caption{\textbf{Stress tests for a portfolio of four stocks from each of 11 sectors with the original JumpHMM.} The factor models use the original JumpHMM, with jump episodes on and no replay buffer. The same 44 stocks were held in every period, with equal weights restored daily. Correlation errors are mean absolute differences across 66 within-sector or 880 across-sector stock pairs. Joint losses count pair-days when both stocks had daily growth below their respective fifth percentiles. Lag one gives the next-day correlations. The two autocorrelation (ACF) errors compare the basket's signed daily growth $g_t$ and its magnitude $|g_t|$ with the corresponding observed curves across lags 1--25. Excess kurtosis is the mean of the 40 pathwise estimates. Unless labeled otherwise, the remaining simulated entries are medians across 40 markets of the same length as the observed period.}\label{tab:sector-portfolio}
+\footnotesize\setlength{\tabcolsep}{1.65pt}\renewcommand{\arraystretch}{0.98}
+\input{sections/general-factor/sector-portfolio-rows}
+\par\medskip
+\begin{minipage}{\linewidth}\small
+Both single-index models use the same simulated SPY path. One resamples historical residuals, and the other fits a jump model to each residual. The general model adds economic and sector factors. Each copula orders the same stock growth rates. Historical blocks draw 21 consecutive training days for all holdings together. Each simulated market supplies one fifth percentile of 21-day basket log changes. For these 40 values we report the median, the 10th and 90th percentiles, and the count below the observed fifth percentile. The last row gives the percentage of holdings below the observed training cutoff of $-5.86\%$. Supplementary Table~\ref{tab:sector-sleeves} lists the holdings and evaluates the four-stock portfolio within each sector.
+\end{minipage}
+\end{table}
+
+
+\clearpage
+
+\begin{table}[H]\centering
 \caption{\textbf{SPY controls for state count, episodes and emission distribution.} The upper panel varies the number of ordinary states and assigns five percent of the states at each end to the tails. O denotes jumps disabled and E denotes the episode model. The lower panel holds the state count at 100. The two episode rows use identical simulated state sequences and use the same state-specific location and scale $\sigma$. The Gaussian draw has conditional variance $\sigma^2$, and the Student-$t_5$ draw has conditional variance $5\sigma^2/3$. The episode rows use the SPY settings fitted jointly to clustering and excess kurtosis ($\epsilon=0.000402$, $\lambda=94.3$ days). Each row summarizes 100 paths per group and horizon. KS is the Kolmogorov--Smirnov distance, $W_1$ is the Wasserstein distance in yr$^{-1}$, and clustering error averages the absolute gaps in the autocorrelation function (ACF) of absolute growth rates at lags 1--25. The kurtosis columns give the arithmetic mean of pathwise excess kurtosis. Other entries give medians or the stated range.}\label{tab:resolution}
 \small\setlength{\tabcolsep}{3.5pt}
 \textbf{Number of states}\par\smallskip
@@ -43,18 +88,18 @@ The dependence comparison held each asset's sample of growth rates fixed across 
 \clearpage
 
 \begin{table}[H]\centering
-\caption{\textbf{SPY paths without jumps and paths with a realized episode under the 2016--2024 fit.} Each simulated row summarizes 100 paths. Ordinary paths have jumps disabled. Each path in an episode row contains at least one forced day. Kept/drawn gives the number retained and the total number of candidates. The upper panel summarizes the 2,263-day paths plotted in Figs.~\ref{fig:spy-ordinary} and~\ref{fig:spy-episodes}. It gives mean pathwise correlations of absolute growth rates at three lags, mean excess kurtosis and the mean ratio of simulated to observed standard deviation. The fitted trigger probability is 0.000402 and the sensitivity run uses ten times that value, both at $\lambda=94.3$ days. The lower panel uses the fitted trigger probability at three horizons. It reports mean pathwise excess kurtosis and medians for the other simulated statistics. Volatility is annualized, the first percentile is in yr$^{-1}$, and persistence is the lag-one Pearson correlation of the lagged absolute growth rates.}\label{tab:market}
+\caption{\textbf{SPY paths without jumps and paths with a realized episode under the 2016--2024 fit.} Each simulated row summarizes 100 paths. Ordinary paths have jumps disabled. Each path in the other simulated rows contains at least one episode day. Kept/drawn gives the number retained and the total number of candidates. The upper panel summarizes 2,263-day training paths. It gives mean pathwise correlations of absolute growth rates at three lags, mean excess kurtosis and the mean ratio of simulated to observed standard deviation. The fitted trigger probability is 0.000402 and the sensitivity run uses ten times that value, both at $\lambda=94.3$ days. The lower panel uses the fitted trigger probability at three horizons. The lower panel reports mean pathwise excess kurtosis and medians for the other simulated statistics. Volatility is annualized, the first percentile is in yr$^{-1}$, and the lag-one values are Pearson correlations. Each autocorrelation (ACF) error is the mean absolute difference from the observed SPY curve across lags 1--25, computed separately for signed growth $g_t$ and its magnitude $|g_t|$.}\label{tab:market}
 \small\setlength{\tabcolsep}{4pt}
-\textbf{2016--2024 training paths at two trigger probabilities}\par\smallskip
+\textbf{2016--2024 training paths}\par\smallskip
 \input{sections/general-factor/lecture-rows}\par\bigskip
-\textbf{Fitted episode settings at each observed horizon}\par\smallskip
+\textbf{Three stylized facts at each observed horizon}\par\smallskip
 \input{sections/general-factor/market-rows}
 \end{table}
 
 \clearpage
 
 \begin{table}[H]\centering
-\caption{\textbf{Sector contributions and single-index regressions for 491 stocks.} Panel A summarizes fitted variation across the full panel. Panel B gives sector medians of the fraction of 2016--2024 stock growth-rate variance explained ($R^2$). Gain is the median within-stock increase in percentage points (pp) from adding the next factor block. Panel B reports the gain from adding the four economic series. The full fit includes 11 sector factors. Excluding each stock from its own sector average reduced median full-model explained variance from 52.90\% to 51.02\% across the same stocks. Panel C summarizes the regressions on SPY alone. The intercept is in yr$^{-1}$ and the market loading is dimensionless. The 2025 row applies the 2016--2024 intercept and market loading to observed 2025 SPY growth rates. A negative $R^2$ means that those estimates produced more squared error than using the stock's own 2025 mean.}\label{tab:sectors}
+\caption{\textbf{Sector contributions and single-index regressions for 491 stocks.} Panel A summarizes fitted variation across the full panel. Panel B gives sector medians of the fraction of 2016--2024 stock growth-rate variance explained ($R^2$). Gain is the median within-stock increase in percentage points (pp) from adding the next factor block. Panel B reports the gain from adding the four economic series. The full fit includes 11 sector factors. Excluding each stock from its own sector average reduced median full-model explained variance from 52.90\% to 51.04\% across the same stocks. Panel C summarizes the regressions on SPY alone. The intercept is in yr$^{-1}$ and the market loading is dimensionless. The 2025 row applies the 2016--2024 intercept and market loading to observed 2025 SPY growth rates. A negative $R^2$ means that those estimates produced more squared error than using the stock's own 2025 mean.}\label{tab:sectors}
 \small\setlength{\tabcolsep}{4pt}
 \textbf{A. Explained variance across 491 stocks}\par\smallskip
 \input{sections/general-factor/fits-rows}\par\bigskip
@@ -92,14 +137,14 @@ The dependence comparison held each asset's sample of growth rates fixed across 
 \clearpage
 
 \begin{table}[H]\centering
-\caption{\textbf{Which shared factors recover dependence and joint losses?} Within and Across are mean correlations of distinct stocks in the same and different sectors, respectively. Pair error averages absolute correlation errors over all pairs. Joint loss is the percentage of available pair-days when both stocks fall below their own fifth percentiles in the series being scored. Simulated entries are medians over 40 joint markets. All models include SPY and modeled stock residuals. Direct draws use independent generators for the original factors. Mixed draws use the fitted Cholesky transformation. General includes both economic and sector factors with mixing.}\label{tab:dependence}
+\caption{\textbf{Which shared factors recover dependence and joint losses?} Every model uses the original JumpHMM as the generator, with jump episodes on and no replay buffer. Within and Across are mean correlations of distinct stocks in the same and different sectors, respectively. Pair error averages absolute correlation errors over all pairs. Joint loss is the percentage of available pair-days when both stocks fall below their own fifth percentiles in the series being scored. Simulated entries are medians over 40 joint markets. All models include SPY and modeled stock residuals. Direct draws use independent generators for the original factors. Mixed draws use the fitted Cholesky transformation. General includes both economic and sector factors with mixing.}\label{tab:dependence}
 \small\input{sections/general-factor/dependence-rows}
 \end{table}
 
 \clearpage
 
 \begin{table}[H]\centering
-\caption{\textbf{Volatility of the mean stock growth rate and behavior of individual stocks.} Volatility is $100\,\mathrm{sd}(\bar g_t)/\sqrt{252}$ percent, where $\bar g_t$ is the mean growth rate across available stocks on day $t$. Stock excess kurtosis and the lag-one correlation of absolute growth rates are medians across 491 stocks within each market. Simulated entries are medians across 40 markets at the observed horizon. All specifications include SPY and modeled stock residuals. General includes all four economic series and all 11 sector factors with mixing.}\label{tab:assets}
+\caption{\textbf{Volatility of the mean stock growth rate and behavior of individual stocks.} Every model uses the original JumpHMM as the generator, with jump episodes on and no replay buffer. Volatility is $100\,\mathrm{sd}(\bar g_t)/\sqrt{252}$ percent, where $\bar g_t$ is the mean growth rate across available stocks on day $t$. Stock excess kurtosis and the lag-one correlation of absolute growth rates are medians across 491 stocks within each market. Simulated entries are medians across 40 markets at the observed horizon. All specifications include SPY and modeled stock residuals. General includes all four economic series and all 11 sector factors with mixing.}\label{tab:assets}
 \small\input{sections/general-factor/asset-rows}
 \end{table}
 
@@ -131,7 +176,7 @@ The dependence comparison held each asset's sample of growth rates fixed across 
 
 \clearpage
 \begin{table}[H]\centering
-\caption{\textbf{Four-asset stress tests after refitting on five preceding calendar years.} Each column compares 40 simulations per model with the subsequent year's SPY, NVDA, JNJ and JPM growth rates. The first fit used 2016--2020 and the last used 2020--2024. Sector construction used the same 455 stocks with complete histories. For each simulated market we averaged the absolute errors of six same-day correlations. The upper panel reports the median of this error over the 40 markets. The lower panel reports the median simulated fifth percentile of overlapping 21-day log changes for the daily rebalanced equal-weight basket. The observed row gives that year's realized fifth percentile.}\label{tab:rolling}
+\caption{\textbf{Four-asset stress tests after refitting on five preceding calendar years.} Each column compares 1,000 simulations per model with the subsequent year's SPY, NVDA, JNJ and JPM growth rates. The first fit used 2016--2020 and the last used 2020--2024. Sector construction used the same 453 stocks with complete histories. For each simulated market we averaged the absolute errors of six same-day correlations. The upper panel reports the median of this error over the 1,000 markets. The lower panel reports the median simulated fifth percentile of overlapping 21-day log changes for the daily rebalanced equal-weight basket. The observed row gives that year's realized fifth percentile.}\label{tab:rolling}
 \small\setlength{\tabcolsep}{5pt}
 \input{sections/general-factor/rolling-rows}
 \end{table}
@@ -164,7 +209,7 @@ The two single-index models share the same simulated SPY path and differ in thei
 
 \clearpage
 \begin{table}[H]\centering
-\caption{\textbf{Annual stress tests after refitting on the previous five calendar years.} Each column evaluates the same 44-stock, sector-balanced portfolio in the named year. Each generator supplied 40 joint markets per year. Historical blocks resampled the 44 stocks together in runs of 21 training days. For each market the two correlation errors average the absolute differences from observed correlations over 66 within-sector or 880 across-sector pairs. For each observed or simulated market we computed the fifth percentile of overlapping 21-day portfolio log changes with equal weights restored daily. The first three panels report medians for simulated markets. The final two give the 10th and 90th percentiles across the 40 market-specific fifth percentiles and the number of markets with a value below the observed fifth percentile.}\label{tab:sector-rolling}
+\caption{\textbf{Annual stress tests after refitting on the previous five calendar years.} Each column evaluates the same 44-stock, sector-balanced portfolio in the named year. Each generator supplied 1,000 joint markets per year. Historical blocks resampled the 44 stocks together in runs of 21 training days. For each market the two correlation errors average the absolute differences from observed correlations over 66 within-sector or 880 across-sector pairs. For each observed or simulated market we computed the fifth percentile of overlapping 21-day portfolio log changes with equal weights restored daily. The first three panels report medians for simulated markets. The final two give the 10th and 90th percentiles across the 1,000 market-specific fifth percentiles and the number of markets with a value below the observed fifth percentile.}\label{tab:sector-rolling}
 \footnotesize\setlength{\tabcolsep}{2.2pt}
 \input{sections/general-factor/sector-rolling-rows}
 \end{table}

@@ -1,6 +1,10 @@
 # Refit on the previous five calendar years and score the next year.
 include("validation.jl")
 
+# Each rolling fit generates more markets than the fixed-period studies, because the median loss of
+# a single year varies by about one percentage point between sets of 40 markets.
+const ROLLING_REPLICATIONS = 1000
+
 function training_closes()
     return jldopen(PRICES, "r") do f
         filter(d -> 2016 <= year(d) <= 2024, f["dates"])
@@ -44,19 +48,24 @@ function rolling_study()
         ref = (C=cor(observed), sorted=sort.(collect.(eachcol(observed))))
         fold = (; year_test, training_days=length(train), test_days=length(spy), stocks=length(complete), cutoff)
         push!(scores, (; fold..., model="Observed", seed=0, small_score(observed,ref,cutoff)...))
-        for r in 1:REPLICATIONS
+        # Every market seeds its own random draws, so the threads do not change the results.
+        markets = Vector{Vector{NamedTuple}}(undef, ROLLING_REPLICATIONS)
+        Threads.@threads for r in 1:ROLLING_REPLICATIONS
+            rows = NamedTuple[]
             seed = 30000 + 1000*(year_test-2021) + r
             paths = draw_marginals(marginal, length(spy), seed)
             for (model, copula) in copulas
                 draw = reorder_paths(paths, copula, seed)
-                push!(scores, (; fold..., model, seed, small_score(draw,ref,cutoff)...))
+                push!(rows, (; fold..., model, seed, small_score(draw,ref,cutoff)...))
             end
             for (model,fit) in [("Market",market), ("Single index",market), ("General",general)]
                 simulated, factor = draw_factor_market(fit, model, length(spy), seed, starts)
                 draw = hcat(factor, simulated[:,selected])
-                push!(scores, (; fold..., model, seed, small_score(draw,ref,cutoff)...))
+                push!(rows, (; fold..., model, seed, small_score(draw,ref,cutoff)...))
             end
+            markets[r] = rows
         end
+        append!(scores, reduce(vcat, markets))
     end
     CSV.write(joinpath(OUT,"rolling-four-asset.csv"), DataFrame(scores))
 end

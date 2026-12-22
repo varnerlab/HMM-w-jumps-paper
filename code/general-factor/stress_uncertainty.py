@@ -4,6 +4,7 @@ import pandas as pd
 from validation_tables import DATA, SPY_WINDOWS, group, row, write
 
 DRAWS = 2000
+ROLLING_MARKETS = 1000  # ROLLING_REPLICATIONS in rolling.jl
 MODELS = [("Observed", "Observed"), ("Single index", "Index, resampled"),
           ("Market", "Index, modeled"), ("General", "General factors"),
           ("Gaussian copula", "Gaussian copula"), ("Student-t copula", "Student-$t$ copula"),
@@ -108,7 +109,7 @@ def rolling_table():
             if key=="pair_error" and model=="Observed":
                 continue
             draws = frame[frame.model==model].groupby("year_test")
-            assert (draws.size() == (1 if model=="Observed" else 40)).all()
+            assert (draws.size() == (1 if model=="Observed" else ROLLING_MARKETS)).all()
             rows.append(row(label, *[f"{x:.{3 if key=='pair_error' else 2}f}" for x in draws[key].median()]))
     write("rolling", ["Four-asset series","2021","2022","2023","2024","2025"], rows)
 

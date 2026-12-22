@@ -1,24 +1,24 @@
-\begin{tabular}{lrrr}\toprule
-Measure & \shortstack[r]{Single index\\(resampled)} & \shortstack[r]{Single index\\(modeled)} & \shortstack[r]{General\\factor model} \\
+\begin{tabular}{lrrrr}\toprule
+Measure & \shortstack[r]{Single index\\(resampled)} & \shortstack[r]{Single index\\(modeled)} & \shortstack[r]{General\\factor model} & \shortstack[r]{General model\\with replay} \\
 \midrule
 \multicolumn{4}{l}{\emph{2016--2024 training}} \\
-Correlation error & 0.069 & 0.074 & 0.035 \\
-Stock KS distance, median & 0.034 & 0.035 & 0.047 \\
-Stock KS distance, 90th percentile & 0.047 & 0.050 & 0.070 \\
-Variance ratio, median & 1.01 & 1.06 & 1.07 \\
-Variance ratio, 10th--90th percentiles & 0.99--1.03 & 1.03--1.11 & 1.04--1.11 \\
+Correlation error & 0.069 & 0.075 & 0.035 & 0.071 \\
+Stock KS distance, median & 0.034 & 0.035 & 0.047 & 0.044 \\
+Stock KS distance, 90th percentile & 0.047 & 0.049 & 0.070 & 0.065 \\
+Variance ratio, median & 1.01 & 1.06 & 1.07 & 0.99 \\
+Variance ratio, 10th--90th percentiles & 0.99--1.03 & 1.03--1.11 & 1.04--1.10 & 0.95--1.04 \\
 \midrule
 \multicolumn{4}{l}{\emph{2025 out of sample}} \\
-Correlation error & 0.141 & 0.142 & 0.131 \\
-Stock KS distance, median & 0.084 & 0.084 & 0.088 \\
-Stock KS distance, 90th percentile & 0.116 & 0.116 & 0.127 \\
-Variance ratio, median & 1.06 & 1.10 & 1.10 \\
-Variance ratio, 10th--90th percentiles & 0.56--1.61 & 0.59--1.67 & 0.58--1.70 \\
+Correlation error & 0.141 & 0.142 & 0.133 & 0.148 \\
+Stock KS distance, median & 0.084 & 0.084 & 0.088 & 0.092 \\
+Stock KS distance, 90th percentile & 0.116 & 0.116 & 0.127 & 0.129 \\
+Variance ratio, median & 1.06 & 1.10 & 1.11 & 1.03 \\
+Variance ratio, 10th--90th percentiles & 0.56--1.61 & 0.59--1.67 & 0.57--1.68 & 0.53--1.59 \\
 \midrule
 \multicolumn{4}{l}{\emph{2026 through November 24}} \\
-Correlation error & 0.222 & 0.214 & 0.224 \\
-Stock KS distance, median & 0.100 & 0.102 & 0.098 \\
-Stock KS distance, 90th percentile & 0.156 & 0.160 & 0.156 \\
-Variance ratio, median & 0.80 & 0.83 & 0.84 \\
-Variance ratio, 10th--90th percentiles & 0.40--1.63 & 0.41--1.70 & 0.40--1.78 \\
+Correlation error & 0.222 & 0.214 & 0.224 & 0.194 \\
+Stock KS distance, median & 0.100 & 0.102 & 0.098 & 0.102 \\
+Stock KS distance, 90th percentile & 0.156 & 0.158 & 0.151 & 0.153 \\
+Variance ratio, median & 0.80 & 0.83 & 0.84 & 0.76 \\
+Variance ratio, 10th--90th percentiles & 0.41--1.63 & 0.41--1.70 & 0.41--1.76 & 0.37--1.61 \\
 \bottomrule\end{tabular}

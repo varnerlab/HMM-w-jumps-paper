@@ -1,8 +1,11 @@
 # Downstream-evaluation pipeline
 
-Reproducibility code for the multi-composer downstream-evaluation results in
-*Variance-Corrected Multi-Asset Equity Simulation with Hybrid Hidden Markov Marginals* (Alswaidan & Varner). This
-directory produces the six-composer comparisons (naive, Gaussian SIM, hybrid,
+Reproducibility code for the multi-composer downstream-evaluation results in the
+September 2026 version of this work, *Variance-Corrected Multi-Asset Equity Simulation
+with Hybrid Hidden Markov Marginals* (Alswaidan & Varner,
+[arXiv:2603.10202v3](https://arxiv.org/abs/2603.10202v3)). The current manuscript,
+*A Hidden Markov Model with a Replay Buffer for Multi-Asset Equity Simulation*, does not
+use these results. This directory produces the six-composer comparisons (naive, Gaussian SIM, hybrid,
 JumpHMM-on-residuals, block bootstrap, GARCH(1,1)-t), the per-ticker VaR
 coverage check, the seed-uncertainty table, the stress and sensitivity sweeps, the
 synthetic-tracker check, and the cross-term covariance diagnostic.

@@ -1,0 +1,199 @@
+window,model,first,second,correlation
+Training,Sector raw,Communication Services,Communication Services,0.3599218911145001
+Training,Sector raw,Communication Services,Consumer Discretionary,0.2800671171680739
+Training,Sector raw,Consumer Discretionary,Consumer Discretionary,0.3852585370392948
+Training,Sector raw,Communication Services,Consumer Staples,0.21881680693541206
+Training,Sector raw,Consumer Discretionary,Consumer Staples,0.21703695595925385
+Training,Sector raw,Consumer Staples,Consumer Staples,0.34515329809694856
+Training,Sector raw,Communication Services,Energy,0.25754021844530983
+Training,Sector raw,Consumer Discretionary,Energy,0.257146533190471
+Training,Sector raw,Consumer Staples,Energy,0.19337077347544382
+Training,Sector raw,Energy,Energy,0.6024611675134002
+Training,Sector raw,Communication Services,Financials,0.33694268635520774
+Training,Sector raw,Consumer Discretionary,Financials,0.3383431909838064
+Training,Sector raw,Consumer Staples,Financials,0.2569319653735135
+Training,Sector raw,Energy,Financials,0.30860777851063587
+Training,Sector raw,Financials,Financials,0.5051617437182089
+Training,Sector raw,Communication Services,Health Care,0.26230767173648
+Training,Sector raw,Consumer Discretionary,Health Care,0.2685394122583869
+Training,Sector raw,Consumer Staples,Health Care,0.20254329378495228
+Training,Sector raw,Energy,Health Care,0.24182564590825928
+Training,Sector raw,Financials,Health Care,0.31934675826770514
+Training,Sector raw,Health Care,Health Care,0.3397479959249513
+Training,Sector raw,Communication Services,Industrials,0.31583465690337664
+Training,Sector raw,Consumer Discretionary,Industrials,0.31616578652817967
+Training,Sector raw,Consumer Staples,Industrials,0.24406643777307022
+Training,Sector raw,Energy,Industrials,0.28660749282789605
+Training,Sector raw,Financials,Industrials,0.3787520490695699
+Training,Sector raw,Health Care,Industrials,0.298543037777836
+Training,Sector raw,Industrials,Industrials,0.44449595790043783
+Training,Sector raw,Communication Services,Information Technology,0.3127982032689144
+Training,Sector raw,Consumer Discretionary,Information Technology,0.3206998889636547
+Training,Sector raw,Consumer Staples,Information Technology,0.2419288731285177
+Training,Sector raw,Energy,Information Technology,0.290085989233711
+Training,Sector raw,Financials,Information Technology,0.3797458889029291
+Training,Sector raw,Health Care,Information Technology,0.2980677451386881
+Training,Sector raw,Industrials,Information Technology,0.35770319076077245
+Training,Sector raw,Information Technology,Information Technology,0.42754887946071224
+Training,Sector raw,Communication Services,Materials,0.29330020601943424
+Training,Sector raw,Consumer Discretionary,Materials,0.2991400800556199
+Training,Sector raw,Consumer Staples,Materials,0.2228067304461939
+Training,Sector raw,Energy,Materials,0.26396002732345863
+Training,Sector raw,Financials,Materials,0.35355386529953026
+Training,Sector raw,Health Care,Materials,0.2803919624352551
+Training,Sector raw,Industrials,Materials,0.33307592504381006
+Training,Sector raw,Information Technology,Materials,0.33146246890298303
+Training,Sector raw,Materials,Materials,0.4369802662988589
+Training,Sector raw,Communication Services,Real Estate,0.28545625092460203
+Training,Sector raw,Consumer Discretionary,Real Estate,0.2878601920676576
+Training,Sector raw,Consumer Staples,Real Estate,0.22008296292123647
+Training,Sector raw,Energy,Real Estate,0.2590557339787804
+Training,Sector raw,Financials,Real Estate,0.3411633354297841
+Training,Sector raw,Health Care,Real Estate,0.27212501770890596
+Training,Sector raw,Industrials,Real Estate,0.32027223696195106
+Training,Sector raw,Information Technology,Real Estate,0.32497134897715063
+Training,Sector raw,Materials,Real Estate,0.3009774025855862
+Training,Sector raw,Real Estate,Real Estate,0.5570076247954003
+Training,Sector raw,Communication Services,Utilities,0.23984429861915144
+Training,Sector raw,Consumer Discretionary,Utilities,0.2378196990644239
+Training,Sector raw,Consumer Staples,Utilities,0.19070553096155274
+Training,Sector raw,Energy,Utilities,0.21126625408642355
+Training,Sector raw,Financials,Utilities,0.28585627582626605
+Training,Sector raw,Health Care,Utilities,0.22561141163126136
+Training,Sector raw,Industrials,Utilities,0.2688206358651541
+Training,Sector raw,Information Technology,Utilities,0.265530812052395
+Training,Sector raw,Materials,Utilities,0.2481872370324929
+Training,Sector raw,Real Estate,Utilities,0.24779470735455858
+Training,Sector raw,Utilities,Utilities,0.6166647220819388
+2025,Sector raw,Communication Services,Communication Services,0.38927703626653387
+2025,Sector raw,Communication Services,Consumer Discretionary,0.31143403731231506
+2025,Sector raw,Consumer Discretionary,Consumer Discretionary,0.4145603619004619
+2025,Sector raw,Communication Services,Consumer Staples,0.2508826756821335
+2025,Sector raw,Consumer Discretionary,Consumer Staples,0.24755954506599875
+2025,Sector raw,Consumer Staples,Consumer Staples,0.3708066104208776
+2025,Sector raw,Communication Services,Energy,0.28502003042428165
+2025,Sector raw,Consumer Discretionary,Energy,0.2845843881337865
+2025,Sector raw,Consumer Staples,Energy,0.21784857778338143
+2025,Sector raw,Energy,Energy,0.6334781455903873
+2025,Sector raw,Communication Services,Financials,0.35473774391924645
+2025,Sector raw,Consumer Discretionary,Financials,0.3557876490763547
+2025,Sector raw,Consumer Staples,Financials,0.2746768154788921
+2025,Sector raw,Energy,Financials,0.3280520087277656
+2025,Sector raw,Financials,Financials,0.5315207238373273
+2025,Sector raw,Communication Services,Health Care,0.2858618956778589
+2025,Sector raw,Consumer Discretionary,Health Care,0.2899618915661684
+2025,Sector raw,Consumer Staples,Health Care,0.2291063753860851
+2025,Sector raw,Energy,Health Care,0.2637516342790654
+2025,Sector raw,Financials,Health Care,0.33122515013858067
+2025,Sector raw,Health Care,Health Care,0.36437247529100814
+2025,Sector raw,Communication Services,Industrials,0.33881602340900074
+2025,Sector raw,Consumer Discretionary,Industrials,0.340213289713181
+2025,Sector raw,Consumer Staples,Industrials,0.2721968904363771
+2025,Sector raw,Energy,Industrials,0.30775588947545734
+2025,Sector raw,Financials,Industrials,0.38985478559981307
+2025,Sector raw,Health Care,Industrials,0.3184771485105814
+2025,Sector raw,Industrials,Industrials,0.48071092861485254
+2025,Sector raw,Communication Services,Information Technology,0.33500988713773194
+2025,Sector raw,Consumer Discretionary,Information Technology,0.3439551115928577
+2025,Sector raw,Consumer Staples,Information Technology,0.2670083506196797
+2025,Sector raw,Energy,Information Technology,0.3140530461238964
+2025,Sector raw,Financials,Information Technology,0.38773238540344324
+2025,Sector raw,Health Care,Information Technology,0.3144605178991792
+2025,Sector raw,Industrials,Information Technology,0.376237289890205
+2025,Sector raw,Information Technology,Information Technology,0.4470838490520084
+2025,Sector raw,Communication Services,Materials,0.3190094355416727
+2025,Sector raw,Consumer Discretionary,Materials,0.32248288845055245
+2025,Sector raw,Consumer Staples,Materials,0.25142607093303043
+2025,Sector raw,Energy,Materials,0.2817352304298376
+2025,Sector raw,Financials,Materials,0.3665220219017112
+2025,Sector raw,Health Care,Materials,0.2985183542213645
+2025,Sector raw,Industrials,Materials,0.3505542991050659
+2025,Sector raw,Information Technology,Materials,0.3488036907063804
+2025,Sector raw,Materials,Materials,0.45682333471414505
+2025,Sector raw,Communication Services,Real Estate,0.310905195095403
+2025,Sector raw,Consumer Discretionary,Real Estate,0.3138545581884668
+2025,Sector raw,Consumer Staples,Real Estate,0.24605453610277433
+2025,Sector raw,Energy,Real Estate,0.28120749379470283
+2025,Sector raw,Financials,Real Estate,0.3510959525672573
+2025,Sector raw,Health Care,Real Estate,0.2900021444957424
+2025,Sector raw,Industrials,Real Estate,0.3414211580377742
+2025,Sector raw,Information Technology,Real Estate,0.3419007955266273
+2025,Sector raw,Materials,Real Estate,0.3252362657630863
+2025,Sector raw,Real Estate,Real Estate,0.5690360533483315
+2025,Sector raw,Communication Services,Utilities,0.2617285961414996
+2025,Sector raw,Consumer Discretionary,Utilities,0.26228417871854137
+2025,Sector raw,Consumer Staples,Utilities,0.21867927253141944
+2025,Sector raw,Energy,Utilities,0.23384459167383082
+2025,Sector raw,Financials,Utilities,0.30149310201139806
+2025,Sector raw,Health Care,Utilities,0.2443934656870941
+2025,Sector raw,Industrials,Utilities,0.291320354837436
+2025,Sector raw,Information Technology,Utilities,0.2878606539331033
+2025,Sector raw,Materials,Utilities,0.2726557508586727
+2025,Sector raw,Real Estate,Utilities,0.26733655919660076
+2025,Sector raw,Utilities,Utilities,0.6271583102765073
+2026,Sector raw,Communication Services,Communication Services,0.3722117343075242
+2026,Sector raw,Communication Services,Consumer Discretionary,0.2978611022060686
+2026,Sector raw,Consumer Discretionary,Consumer Discretionary,0.4027557761438896
+2026,Sector raw,Communication Services,Consumer Staples,0.2390697372455099
+2026,Sector raw,Consumer Discretionary,Consumer Staples,0.23613031638811133
+2026,Sector raw,Consumer Staples,Consumer Staples,0.37011794116322116
+2026,Sector raw,Communication Services,Energy,0.2757986689355395
+2026,Sector raw,Consumer Discretionary,Energy,0.272668860230366
+2026,Sector raw,Consumer Staples,Energy,0.21288350727479013
+2026,Sector raw,Energy,Energy,0.6001374444911742
+2026,Sector raw,Communication Services,Financials,0.34689234373241323
+2026,Sector raw,Consumer Discretionary,Financials,0.3480826683136674
+2026,Sector raw,Consumer Staples,Financials,0.2648296547843338
+2026,Sector raw,Energy,Financials,0.31676173185341366
+2026,Sector raw,Financials,Financials,0.5236588311449403
+2026,Sector raw,Communication Services,Health Care,0.2831284464875112
+2026,Sector raw,Consumer Discretionary,Health Care,0.2866689360210707
+2026,Sector raw,Consumer Staples,Health Care,0.21986950076948866
+2026,Sector raw,Energy,Health Care,0.26162667620688923
+2026,Sector raw,Financials,Health Care,0.328401501306329
+2026,Sector raw,Health Care,Health Care,0.364261170199654
+2026,Sector raw,Communication Services,Industrials,0.32753153455834816
+2026,Sector raw,Consumer Discretionary,Industrials,0.32888193383313985
+2026,Sector raw,Consumer Staples,Industrials,0.25666677219092277
+2026,Sector raw,Energy,Industrials,0.2995085969341046
+2026,Sector raw,Financials,Industrials,0.3787030185122244
+2026,Sector raw,Health Care,Industrials,0.31293543432529136
+2026,Sector raw,Industrials,Industrials,0.45985801412337285
+2026,Sector raw,Communication Services,Information Technology,0.3256534276007986
+2026,Sector raw,Consumer Discretionary,Information Technology,0.3328701286953491
+2026,Sector raw,Consumer Staples,Information Technology,0.2535440850052086
+2026,Sector raw,Energy,Information Technology,0.3055226384619827
+2026,Sector raw,Financials,Information Technology,0.37968579713549633
+2026,Sector raw,Health Care,Information Technology,0.31156077794708453
+2026,Sector raw,Industrials,Information Technology,0.3630634326073043
+2026,Sector raw,Information Technology,Information Technology,0.43714710508078536
+2026,Sector raw,Communication Services,Materials,0.3020665738814856
+2026,Sector raw,Consumer Discretionary,Materials,0.3103510800412668
+2026,Sector raw,Consumer Staples,Materials,0.2366831511545305
+2026,Sector raw,Energy,Materials,0.27037464196804595
+2026,Sector raw,Financials,Materials,0.35213884408479207
+2026,Sector raw,Health Care,Materials,0.28817284225905127
+2026,Sector raw,Industrials,Materials,0.3348022793364609
+2026,Sector raw,Information Technology,Materials,0.33539143866654453
+2026,Sector raw,Materials,Materials,0.4511704773809314
+2026,Sector raw,Communication Services,Real Estate,0.3033300951661244
+2026,Sector raw,Consumer Discretionary,Real Estate,0.30654811017964845
+2026,Sector raw,Consumer Staples,Real Estate,0.23809443305459443
+2026,Sector raw,Energy,Real Estate,0.275668096649521
+2026,Sector raw,Financials,Real Estate,0.3454638477835497
+2026,Sector raw,Health Care,Real Estate,0.2917809786943902
+2026,Sector raw,Industrials,Real Estate,0.3287276905076517
+2026,Sector raw,Information Technology,Real Estate,0.3348383335342184
+2026,Sector raw,Materials,Real Estate,0.31007328906048603
+2026,Sector raw,Real Estate,Real Estate,0.5835688793882128
+2026,Sector raw,Communication Services,Utilities,0.263599260488996
+2026,Sector raw,Consumer Discretionary,Utilities,0.2609804309867123
+2026,Sector raw,Consumer Staples,Utilities,0.20822581391439257
+2026,Sector raw,Energy,Utilities,0.23352355525376414
+2026,Sector raw,Financials,Utilities,0.2991999129746006
+2026,Sector raw,Health Care,Utilities,0.24609835556237183
+2026,Sector raw,Industrials,Utilities,0.2827402979430933
+2026,Sector raw,Information Technology,Utilities,0.28023385982560023
+2026,Sector raw,Materials,Utilities,0.26719114742431016
+2026,Sector raw,Real Estate,Utilities,0.2641586352295385
+2026,Sector raw,Utilities,Utilities,0.6314493269321977

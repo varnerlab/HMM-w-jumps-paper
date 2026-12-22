@@ -2,7 +2,7 @@
 import numpy as np
 import pandas as pd
 
-from stress_uncertainty import DRAWS, MODELS
+from stress_uncertainty import DRAWS, MODELS, ROLLING_MARKETS
 from validation_tables import DATA, SPY_WINDOWS, TABLE, group, row, write
 
 PORTFOLIO_MODELS = [*MODELS, ("History blocks", "Historical blocks")]
@@ -17,12 +17,12 @@ def portfolio_scores(fit_window, blocks):
     return pd.concat([fitted, history.assign(model="History blocks")], ignore_index=True)
 
 
-def loss_distribution(period):
+def loss_distribution(period, count):
     observed = period.loc[period.model == "Observed", "q05"].item()
     summary = {}
     for model in NAMES[1:]:
         markets = period[period.model == model]
-        assert len(markets) == markets.seed.nunique() == 40
+        assert len(markets) == markets.seed.nunique() == count
         losses = markets.q05
         assert np.isfinite(losses).all() and np.isfinite(observed)
         low, high = losses.quantile([0.1, 0.9])
@@ -55,7 +55,7 @@ def main_table(fixed):
                      else f"{values[name]:.{digits}f}" for name in NAMES]
             rows.append(row(label,*cells))
             if key == "q05":
-                distribution = loss_distribution(fixed[fixed.window == w])
+                distribution = loss_distribution(fixed[fixed.window == w], 40)
                 for i, title in enumerate(["Across markets, 10th pct.", "Across markets, 90th pct.",
                                            "Markets below observed (of 40)"]):
                     cells = [f"{distribution[m][i]:.2f}" if i < 2 else str(distribution[m][i])
@@ -151,9 +151,9 @@ def rolling_table(blocks):
                 continue
             sample = scores[scores.model==name].groupby("window")
             assert set(sample.groups)==set(years)
-            assert (sample.seed.nunique()==(1 if name=="Observed" else 40)).all()
+            assert (sample.seed.nunique()==(1 if name=="Observed" else ROLLING_MARKETS)).all()
             rows.append(row(display,*[f"{v:.{digits}f}" for v in sample[key].median()]))
-    distributions = {year: loss_distribution(period) for year, period in scores.groupby("window")}
+    distributions = {year: loss_distribution(period, ROLLING_MARKETS) for year, period in scores.groupby("window")}
     rows.extend([r"\midrule", group(r"Middle 80\% of simulated fifth percentiles (\%)", 6)])
     for model, display in PORTFOLIO_MODELS[1:]:
         cells = []
@@ -161,7 +161,7 @@ def rolling_table(blocks):
             low, high, _ = distributions[year][model]
             cells.append(f"$[{low:.2f},{high:.2f}]$")
         rows.append(row(display, *cells))
-    rows.extend([r"\midrule", group("Markets with fifth percentile below observed (of 40)", 6)])
+    rows.extend([r"\midrule", group(f"Markets with fifth percentile below observed (of {ROLLING_MARKETS:,})", 6)])
     for model, display in PORTFOLIO_MODELS[1:]:
         rows.append(row(display, *[str(distributions[y][model][2]) for y in years]))
     write("sector-rolling",["44-stock series",*years],rows)

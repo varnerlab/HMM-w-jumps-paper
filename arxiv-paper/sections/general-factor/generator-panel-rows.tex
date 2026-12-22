@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrrrrr}\toprule
+ & \multicolumn{3}{c}{Pair error} & \multicolumn{2}{c}{Joint losses (\%)} & \multicolumn{5}{c}{Half-year mean correlation, training} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-11}
+Generator & Training & 2025 & 2026 & Training & 2026 & Spread & 10th--90th & Lowest & Highest & With vol. \\
+\midrule
+Observed & --- & --- & --- & 1.35 & 0.55 & 0.120 & --- & 0.116 & 0.605 & 0.95 \\
+Original JumpHMM & 0.035 & 0.133 & 0.224 & 1.39 & 1.41 & 0.078 & 0.063--0.109 & 0.224 & 0.501 & 0.98 \\
+HMM-NJ & 0.030 & 0.128 & 0.237 & 1.46 & 1.43 & 0.076 & 0.060--0.091 & 0.241 & 0.500 & 0.99 \\
+Replay model & 0.071 & 0.148 & 0.194 & 1.19 & 0.90 & 0.144 & 0.098--0.183 & 0.131 & 0.604 & 0.99 \\
+Replay model with jumps & 0.053 & 0.148 & 0.213 & 1.30 & 1.06 & 0.149 & 0.104--0.187 & 0.131 & 0.648 & 0.99 \\
+Imperfect recall & 0.044 & 0.138 & 0.220 & 1.13 & 1.14 & 0.127 & 0.107--0.150 & 0.109 & 0.540 & 0.99 \\
+Gaussian GARCH & 0.046 & 0.126 & 0.196 & 0.97 & 0.83 & 0.104 & 0.071--0.149 & 0.187 & 0.572 & 0.99 \\
+Student-$t$ GARCH & 0.087 & 0.140 & 0.164 & 1.02 & 0.79 & 0.117 & 0.084--0.206 & 0.143 & 0.565 & 0.99 \\
+\bottomrule\end{tabular}

@@ -32,9 +32,10 @@ function history_benchmark(p)
             windows = [(fit_window, observed, 30000 + 1000*(year-2021))]
         end
         cutoff = quantile(basket_holding_period_changes(training), 0.05)
+        replications = fit_window == "fixed" ? REPLICATIONS : ROLLING_REPLICATIONS
         for (window, observed, first_seed) in windows
             ref = basket_reference(observed, labels)
-            for block in (10, 21, 42), rep in 1:REPLICATIONS
+            for block in (10, 21, 42), rep in 1:replications
                 seed = first_seed + rep
                 indices = block_dates(Xoshiro(seed), size(training,1), size(observed,1), block)
                 score = basket_scores(training[indices,:], ref, cutoff)
