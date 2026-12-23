@@ -19,6 +19,17 @@ The experiment fixes the replay probability at 0.8 and disables jumps and revers
 
 To regenerate the SPY paths (Figure 3) from the same fits, run `julia --project=. --startup-file=no replay_single.jl simulate "$work"` and `python replay_figure.py`. The figure uses 100 paths per model. With reversal, 99 of the 100 searches chose the illustrated ten-day buffer and replay probability of 0.8. The calm-month label counts blocks strictly below 10% annualized volatility.
 
+## Daily and multiweek reversal
+
+Supplementary Table S28 measures how much of the reversal in the 2016–2024 growth rates came from 2020. Run these commands in `code/general-factor` with the data and dependencies under Study setup.
+
+~~~sh
+julia --project=. --startup-file=no signed_autocorrelation.jl
+python reversal_table.py
+~~~
+
+The script `signed_autocorrelation.jl` scores SPY, the 44-stock portfolio, the 491 stocks and the factor coordinates and stock residuals of the general factor model. It computes the correlation between the signed growth rates of consecutive days, a 95% band around zero that allows for changing volatility, and the variance ratio at 21 days. Each series is scored on all days, without 2020 and without February through April 2020. The estimates for every series are in [signed-autocorrelation.csv](results/signed-autocorrelation.csv).
+
 ## Replay searches for single assets and the 491-stock panel
 
 To refresh the summary, tables and figures from the saved results, run the four Python commands below in `code/general-factor` with the dependencies under Study setup. They read the compact replay files alongside the original generator results. The validation script also refits the two volatility benchmarks, and the plotting script refreshes other exhibits along with the two multi-asset figures.
