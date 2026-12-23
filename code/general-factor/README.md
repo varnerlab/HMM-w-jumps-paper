@@ -74,7 +74,7 @@ The [settings](results/replay-seed-settings.csv) give the portfolio position, fu
 
 ## Study setup
 
-Place the manuscript, JumpHMM.jl, ParetoEnsembles.jl and Fall 2026 CHEME 5660 course checkouts in sibling directories. Figure export uses the course Julia environment and the `rsvg-convert` executable. The manifest uses the sibling package at version 0.8.0, which adds the replay buffer and the reversal model, and Julia 1.13.5, which ran the replay studies. The factor-model results of the original JumpHMM were also computed with version 0.8.0 and Julia 1.13.5, and `results/run.toml` records the SHA-256 digest of each package source file. The search for the SPY episode settings ran earlier with version 0.7.1 and Julia 1.12.7. From this directory, use Julia 1.13.5 and Python with NumPy, pandas, Matplotlib, SciPy and PyTorch installed. The reported benchmark run used Python 3.12.13, NumPy 1.26.4, pandas 2.2.2, SciPy 1.13.1 and PyTorch 2.10.0 on CPU.
+Place the manuscript, JumpHMM.jl, ParetoEnsembles.jl and Fall 2026 CHEME 5660 course checkouts in sibling directories. Figure export uses the course Julia environment and the `rsvg-convert` executable. The manifest uses the sibling package at version 0.9.0 and Julia 1.13.5. The JumpHMM results in the manuscript were computed with Julia 1.13.5 at commit `b79cd61`, which has the same source files as version 0.9.0. The file `results/run.toml` records the SHA-256 digest of each package source file. From this directory, use Julia 1.13.5 and Python with NumPy, pandas, Matplotlib, SciPy and PyTorch installed. The reported benchmark run used Python 3.12.13, NumPy 1.26.4, pandas 2.2.2, SciPy 1.13.1 and PyTorch 2.10.0 on CPU.
 
 ~~~sh
 julia --project=. -e 'using Pkg; Pkg.instantiate()'

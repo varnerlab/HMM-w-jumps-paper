@@ -1,4 +1,4 @@
-# Helpers shared by the replay studies. These scripts need JumpHMM.jl 0.8.0 or later.
+# Helpers shared by the replay studies. They need JumpHMM.jl 0.9.0 or later, because version 0.8.0 can give different replay settings and paths.
 include("factor_generators.jl")
 
 const REPLAY_KEYS = (replay=true, reversal=true)
