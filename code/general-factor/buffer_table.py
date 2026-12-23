@@ -4,7 +4,11 @@ import pandas as pd
 
 root = Path(__file__).resolve().parent
 data = pd.read_csv(root / "results/buffer-length-paths.csv")
-cells = [("Observed", 0)] + [("Replay", n) for n in (5, 10, 21, 42, 63, 126)] + [("GARCH", 0), ("t-GARCH", 0)]
+# The one-day buffer was added later with the same fit, paths and seed, and buffer_one_day.jl checks that it reproduces the ten-day rows.
+one_day = pd.read_csv(root / "experiments/replay-review-2026-12-23/results/buffer-length-one-day.csv")
+first_replay = data.index[data.model == "Replay"][0]
+data = pd.concat([data.loc[:first_replay - 1], one_day, data.loc[first_replay:]], ignore_index=True)
+cells = [("Observed", 0)] + [("Replay", n) for n in (1, 5, 10, 21, 42, 63, 126)] + [("GARCH", 0), ("t-GARCH", 0)]
 assert list(data.groupby(["model", "buffer"], sort=False).size().index) == cells
 labels = {"Observed": "SPY", "GARCH": "Gaussian GARCH", "t-GARCH": "Student-$t$ GARCH"}
 rows = []
@@ -26,7 +30,7 @@ for (model, n), group in data.groupby(["model", "buffer"], sort=False):
     rows.append(dict(model=model, buffer=n, paths=len(group), **total.to_dict(), large_pct=large,
                      repeat_pct=repeat, calm_pct=calm, mean_excess_kurtosis=excess,
                      median_signed_error=signed, median_absolute_error=absolute))
-    label = labels.get(model, f"Replay, {n} days")
+    label = labels.get(model, f"Replay, {n} day{'' if n == 1 else 's'}")
     errors = "--- & ---" if observed else f"{signed:.3f} & {absolute:.3f}"
     tex.append(f"{label} & {large:.2f} & {repeat:.1f} & {calm:.1f} & {excess:.2f} & {errors}" + r" \\")
     if observed or n == 126:

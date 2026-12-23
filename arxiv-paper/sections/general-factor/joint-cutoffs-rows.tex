@@ -1,0 +1,19 @@
+\begin{tabular}{lrrrrrrrrrr}\toprule
+ & \multicolumn{6}{c}{Joint losses, training cutoffs (\%)} & Own cutoffs & One stock & \multicolumn{2}{c}{Drawdown (\%)} \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-8}\cmidrule(lr){9-9}\cmidrule(lr){10-11}
+Generator & 2021 & 2022 & 2023 & 2024 & 2025 & 2026 & 2026 & 2026 & 2022 & 2026 \\
+\midrule
+Observed & 0.60 & 2.54 & 0.20 & 0.28 & 0.88 & 0.92 & 0.55 & 7.52 & -21.3 & -6.9 \\
+\midrule
+\multicolumn{11}{l}{\emph{Without the reversal term}} \\
+HMM-NJ & 1.95 & 1.83 & 1.87 & 1.74 & 1.77 & 1.55 & 1.48 & 5.55 & -15.4 & -14.2 \\
+Replay buffer & 1.05 & 0.96 & 0.93 & 1.02 & 0.95 & 0.82 & 0.96 & 4.81 & -14.3 & -13.0 \\
+Gaussian GARCH & 1.17 & 1.16 & 1.15 & 1.21 & 1.29 & 1.12 & 0.87 & 6.29 & -14.4 & -13.3 \\
+Student-$t$ GARCH & 0.56 & 0.67 & 0.72 & 0.90 & 1.05 & 0.59 & 0.80 & 4.44 & -11.5 & -11.0 \\
+\midrule
+\multicolumn{11}{l}{\emph{With the reversal term}} \\
+HMM-NJ & 1.98 & 1.88 & 1.83 & 1.76 & 1.71 & 1.58 & 1.49 & 5.51 & -15.0 & -13.5 \\
+Replay model & 1.12 & 1.01 & 1.26 & 1.19 & 1.03 & 0.84 & 0.97 & 4.75 & -12.0 & -11.1 \\
+Gaussian GARCH & 1.21 & 1.19 & 1.24 & 1.21 & 1.41 & 1.12 & 0.88 & 6.24 & -11.5 & -10.8 \\
+Student-$t$ GARCH & 0.62 & 0.75 & 0.76 & 0.92 & 1.03 & 0.58 & 0.81 & 4.40 & -9.7 & -9.4 \\
+\bottomrule\end{tabular}

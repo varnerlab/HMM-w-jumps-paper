@@ -7,6 +7,7 @@ from generator_study_summary import portfolio, portfolio_rows, panel_rows, half_
 from replay_results import means, SINGLE, WINDOWS
 
 TABLE = Path(__file__).resolve().parents[2] / "arxiv-paper" / "sections" / "general-factor"
+DATA = Path(__file__).resolve().parent / "results"
 # Each entry is the model name in the results files, whether it has the reversal term, and its label in the table.
 GENERATORS = [("Original", False, "Original JumpHMM"), ("No jumps", False, "HMM-NJ"), ("Replay", False, "Replay buffer"),
               ("GARCH", False, "Gaussian GARCH"), ("t-GARCH", False, "Student-$t$ GARCH"), ("Three-state HMM", False, "Three-state HMM"),
@@ -30,29 +31,66 @@ def generator_cells(rows, model, reversal, equal_months=False):
             *([f"{d.equal:.1f}"] if equal_months else [])]
 
 
-def write(name, generators, frame, rows, equal_months=False):
+def later_scores(frame):
+    """Mean interval score and mean clustering error over the six later periods, computed within each search first.
+
+    The score of a central 80% range is its width plus ten times the distance of the observed value outside the range
+    (Gneiting and Raftery 2007, equation 43).
+    """
+    seeds = pd.read_csv(DATA / "replay-seed-statistics.csv", dtype={"fit": str, "window": str})
+    observed = frame[frame.model == "Observed"].set_index("period").q05
+    results = {}
+    for key, d in frame[frame.model != "Observed"].groupby(["model", "reversal"], sort=False):
+        if key in REPLAY:
+            s = seeds[(seeds.model == key[0]) & (seeds.reversal == key[1]) & seeds.period.isin(YEARS)]
+            assert len(s) == 600
+        else:
+            markets = d[d.period.isin(YEARS)].groupby("period")
+            s = pd.DataFrame(dict(lower=markets.q05.quantile(.1), upper=markets.q05.quantile(.9), magnitude=markets.magnitude.median()))
+            s = s.reset_index()
+        o = s.period.map(observed)
+        score = s.upper - s.lower + 10 * (s.lower - o).clip(lower=0) + 10 * (o - s.upper).clip(lower=0)
+        results[key] = dict(score=score.mean(), later_magnitude=s.magnitude.mean())
+    return pd.DataFrame(results).T
+
+
+def write_portfolio(frame, rows):
+    """Write the losses of the later periods and the clustering, kurtosis and training loss as two panels."""
     observed = frame[frame.model == "Observed"].groupby("period").q05.first()
     training = frame[(frame.model == "Observed") & (frame.period == "Training")].iloc[0]
-    main = name == "generator-portfolio"
-    first = 3 if main else 2  # the column of the first later period
-    headers = ["Generator", *(["Jumps"] if main else []), *YEARS, "Miss", "95\\% range", "Inside", "5th pct.", r"ACF error, $|g_t|$", "Ex. kurt."]
-    extra = [f"{100 * training.equal_months:.1f}"] if equal_months else []
-    if equal_months:
-        headers.append(r"Equal (\%)")
-    training_columns = len(headers) - first - 8
-    lines = [r"\begin{tabular}{l" + "r" * (len(headers) - 1) + r"}\toprule",
-             " &" * (first - 1) + rf" \multicolumn{{9}}{{c}}{{Later periods}} & \multicolumn{{{training_columns}}}{{c}}{{Training, 2016--2024}} \\",
-             rf"\cmidrule(lr){{{first}-{first + 8}}}\cmidrule(lr){{{first + 9}-{len(headers)}}}", row(*headers), r"\midrule",
-             row("Observed", *(["---"] if main else []), *(f"{observed[y]:.2f}" for y in YEARS), "---", "---", "---", f"{training.q05:.2f}", "---",
-                 f"{training.excess_kurtosis:.1f}", *extra)]
+    scores = later_scores(frame)
+    losses = [row("Observed", "---", *(f"{observed[y]:.2f}" for y in YEARS), *["---"] * 4)]
+    other = [row("Observed", f"{training.q05:.2f}", "---", "---", f"{training.excess_kurtosis:.1f}")]
     previous = None
-    for model, reversal, label in generators:
-        if reversal != previous and main:
-            lines += [r"\midrule", rf"\multicolumn{{{len(headers)}}}{{l}}{{\emph{{{'With' if reversal else 'Without'} the reversal term}}}} \\"]
+    for model, reversal, label in GENERATORS:
+        # Each panel lists the generators without the reversal term first.
+        if reversal != previous:
+            title = f"{'With' if reversal else 'Without'} the reversal term"
+            losses += [r"\midrule", rf"\multicolumn{{12}}{{l}}{{\emph{{{title}}}}} \\"]
+            other += [r"\midrule", rf"\multicolumn{{5}}{{l}}{{\emph{{{title}}}}} \\"]
             previous = reversal
-        lines.append(row(label, *([JUMPS.get(model, "---")] if main else []), *generator_cells(rows, model, reversal, equal_months)))
-    lines.append(r"\bottomrule\end{tabular}")
-    (TABLE / f"{name}-rows.tex").write_text("\n".join(lines) + "\n")
+        d, extra = rows.loc[(model, reversal)], scores.loc[(model, reversal)]
+        inside = f"{d.inside:.1f}" if (model, reversal) in REPLAY else f"{d.inside:.0f}"
+        losses.append(row(label, JUMPS.get(model, "---"), *(f"{d[y]:.2f}" for y in YEARS), f"{d.miss:.2f}", f"{d.low:.2f}--{d.high:.2f}",
+                          inside, f"{extra.score:.2f}"))
+        other.append(row(label, f"{d.training:.2f}", f"{d.magnitude:.3f}", f"{extra.later_magnitude:.3f}", f"{d['kurtosis']:.1f}"))
+    tabular("generator-portfolio", ["Generator", "Jumps", *YEARS, "Miss", r"95\% range", "Inside", "Score"], losses)
+    tabular("generator-training", ["Generator", "5th pct., training", r"ACF error, training", r"ACF error, later", "Ex. kurt., training"], other)
+
+
+def write_recall(frame, rows):
+    """Write the portfolio losses with perfect and imperfect recall."""
+    observed = frame[frame.model == "Observed"].groupby("period").q05.first()
+    training = frame[(frame.model == "Observed") & (frame.period == "Training")].iloc[0]
+    headers = ["Generator", *YEARS, "Miss", "95\\% range", "Inside", "5th pct.", r"ACF error, $|g_t|$", "Ex. kurt.", r"Equal (\%)"]
+    lines = [row("Observed", *(f"{observed[y]:.2f}" for y in YEARS), "---", "---", "---", f"{training.q05:.2f}", "---",
+                 f"{training.excess_kurtosis:.1f}", f"{100 * training.equal_months:.1f}")]
+    for model, reversal, label in SUPPLEMENT:
+        lines.append(row(label, *generator_cells(rows, model, reversal, equal_months=True)))
+    tabular("recall-portfolio", headers, lines)
+    top = r" & \multicolumn{9}{c}{Later periods} & \multicolumn{4}{c}{Training, 2016--2024} \\" + "\n" + r"\cmidrule(lr){2-10}\cmidrule(lr){11-14}"
+    text = (TABLE / "recall-portfolio-rows.tex").read_text().replace(r"\toprule" + "\n", r"\toprule" + "\n" + top + "\n", 1)
+    (TABLE / "recall-portfolio-rows.tex").write_text(text)
 
 
 SINGLE_MODELS = [("Ordinary", "HMM-NJ"), ("Replay and reversal", "Replay model"), ("GARCH", "Gaussian GARCH"), ("t-GARCH", "Student-$t$ GARCH")]
@@ -63,7 +101,6 @@ SPECIFICATIONS = [("Single index", "Single index, resampled"), ("Market", "Marke
 # episodes switched off. The other generators include the reversal term.
 PANEL_GENERATORS = [("Original", False, "Original JumpHMM"), ("No jumps", False, "HMM-NJ"), ("Replay", True, "Replay model"), ("Replay and jumps", True, "Replay model with jumps"),
                     ("Imperfect recall", True, "Imperfect recall"), ("GARCH", True, "Gaussian GARCH"), ("t-GARCH", True, "Student-$t$ GARCH")]
-DATA = Path(__file__).resolve().parent / "results"
 
 
 def tabular(name, headers, lines, spec=None):
@@ -184,8 +221,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     results = portfolio()
     rows, _ = portfolio_rows(results)
-    write("generator-portfolio", GENERATORS, results, rows)
-    write("recall-portfolio", SUPPLEMENT, results, rows, equal_months=True)
+    write_portfolio(results, rows)
+    write_recall(results, rows)
     if not args.portfolio_only:
         write_single()
         write_spy_replay()

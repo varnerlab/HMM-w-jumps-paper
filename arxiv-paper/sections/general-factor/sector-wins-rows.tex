@@ -1,0 +1,23 @@
+\begin{tabular}{lrrrrrrrrrrrr}\toprule
+ & \multicolumn{6}{c}{Training, 2016--2024} & \multicolumn{6}{c}{Later periods} \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-13}
+Replay closer than & Kurt. & $g_t$ & $|g_t|$ & 5th pct. & KS & Equal & Kurt. & $g_t$ & $|g_t|$ & 5th pct. & KS & Equal \\
+\midrule
+\multicolumn{13}{l}{\emph{44 stocks, four per sector}} \\
+HMM-NJ & 22 & 0 & 44 & 34 & 0 & 0 & 33 & 0 & 3 & 24 & 0 & 0 \\
+Gaussian GARCH, constant mean & 44 & 14 & 40 & 27 & 43 & 0 & 29 & 6 & 5 & 19 & 5 & 0 \\
+Gaussian GARCH, first-order autoregression & 44 & 2 & 41 & 28 & 43 & 0 & 29 & 4 & 6 & 21 & 5 & 0 \\
+Gaussian GARCH, reversal term & 44 & 2 & 41 & 29 & 43 & 0 & 29 & 4 & 6 & 26 & 4 & 0 \\
+Student-$t$ GARCH, constant mean & 43 & 26 & 34 & 28 & 1 & 0 & 18 & 16 & 7 & 25 & 2 & 0 \\
+Student-$t$ GARCH, first-order autoregression & 43 & 18 & 34 & 31 & 2 & 0 & 15 & 17 & 6 & 31 & 2 & 0 \\
+Student-$t$ GARCH, reversal term & 43 & 17 & 34 & 37 & 2 & 0 & 17 & 17 & 6 & 33 & 0 & 0 \\
+\midrule
+\multicolumn{13}{l}{\emph{11 stocks, the first of each sector}} \\
+HMM-NJ & 7 & 0 & 11 & 8 & 0 & 0 & 7 & 0 & 1 & 7 & 0 & 0 \\
+Gaussian GARCH, constant mean & 11 & 2 & 10 & 7 & 11 & 0 & 7 & 2 & 3 & 4 & 1 & 0 \\
+Gaussian GARCH, first-order autoregression & 11 & 1 & 10 & 7 & 11 & 0 & 7 & 1 & 3 & 6 & 1 & 0 \\
+Gaussian GARCH, reversal term & 11 & 1 & 10 & 9 & 11 & 0 & 7 & 1 & 3 & 6 & 1 & 0 \\
+Student-$t$ GARCH, constant mean & 11 & 5 & 11 & 7 & 1 & 0 & 6 & 4 & 2 & 5 & 0 & 0 \\
+Student-$t$ GARCH, first-order autoregression & 11 & 5 & 11 & 8 & 1 & 0 & 4 & 5 & 2 & 9 & 1 & 0 \\
+Student-$t$ GARCH, reversal term & 11 & 4 & 11 & 9 & 1 & 0 & 5 & 5 & 2 & 8 & 0 & 0 \\
+\bottomrule\end{tabular}

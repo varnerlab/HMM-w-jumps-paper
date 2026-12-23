@@ -29,22 +29,22 @@ We identified the model in three least-squares steps that distinguish the constr
 \STATE Form $Y=[g_m,x,F]$ and compute its column means $\mu$.
 \STATE Compute the lower Cholesky factor $A$ of the positive definite matrix $\operatorname{Cov}(Y)=AA^\top$.
 \STATE Solve $ZA^\top=Y-\mathbf{1}\mu^\top$ for the factor coordinates $Z$.
-\STATE For the replay model, estimate the reversal term of Eq.~\eqref{eq:reversal} with the columns of $Z$ as one group and the nonzero residual series of $U$ as another, and replace each series by its shocks.
+\STATE Mark stock $i$'s residual as deterministic if $\|U_{I_i,i}\|_2\leq32\,\epsilon_{\rm mach}\|\mathbf{G}_{I_i,i}\|_2$.
+\IF{the generators use the reversal term}
+    \STATE Estimate Eq.~\eqref{eq:reversal} by minimizing Eq.~\eqref{eq:reversal-tuning}, once with the columns of $Z$ as the group and once with the residuals in $U$ that are not deterministic.
+    \STATE Replace each of these series, of $T$ days, by its $T-1$ shocks.
+\ENDIF
 \FOR{each column $j$ of $Z$}
-    \STATE Fit a factor generator to $Z_{\cdot j}$, or to its shocks, using Algorithm~\ref{alg:identify-one}. For the replay model, choose its buffer length and replay probability on the same series.
+    \STATE Fit a factor generator to $Z_{\cdot j}$, or to its shocks, using Algorithm~\ref{alg:identify-one}. For a generator with a buffer, choose $n$ and $p$ on the same series by Eq.~\eqref{eq:replay-tuning}.
 \ENDFOR
 \FOR{each stock $i$}
-    \IF{$\|U_{I_i,i}\|_2\leq32\,\epsilon_{\rm mach}\|\mathbf{G}_{I_i,i}\|_2$}
-        \STATE Use a generator that emits zero for stock $i$'s residual.
-    \ELSE
-        \STATE Fit a residual generator to $U_{I_i,i}$, or to its shocks, as for a factor coordinate.
-    \ENDIF
+    \STATE If the residual is deterministic, use a generator that emits zero. Otherwise fit a residual generator to $U_{I_i,i}$, or to its shocks, as for a factor coordinate.
 \ENDFOR
-\ENSURE $\Theta,D,\mu,A$, the ordered factors, and a generator for each factor coordinate and each stock's residual.
+\ENSURE $\Theta,D,\mu,A$, the ordered factors, the deterministic residuals, the mean, $a$, $\gamma$ and $\rho$ of each series with a reversal term, and a generator for each factor coordinate and each stock's residual.
 \end{algorithmic}
 \end{algorithm}
 
-The fitted factors can themselves move together. Drawing each independently in its original units would remove that source of dependence before any stock's loadings were applied. We therefore used a Cholesky factor $A$ of the historical covariance to express the centered factor series in coordinates $Z$ with mean zero and identity sample covariance. We fitted a single-series generator to each coordinate and used $A$ to mix the simulated paths back into factor units. Independent simulations of the coordinates impose a stronger assumption than the absence of linear correlation in training. In particular, if their simulated covariance is $V$, mixing gives $AVA^\top$, so reproducing the target $AA^\top$ requires identity coordinate covariance in the population and is subject to sampling variation on a finite path. Since the ordering determines which linear combinations receive their own heavy-tailed generators, we kept the market first, followed by the economic series and then the sectors in alphabetical order.
+The fitted factors can themselves move together. Drawing each independently in its original units would remove that source of dependence before any stock's loadings were applied. We therefore used a Cholesky factor $A$ of the historical covariance to express the centered factor series in coordinates $Z$ with mean zero and identity sample covariance. We fitted a single-series generator to each coordinate and used $A$ to mix the simulated paths back into factor units. Independent simulations of the coordinates impose a stronger assumption than the absence of linear correlation in training. In particular, if their simulated covariance is $V$, mixing gives $AVA^\top$, so reproducing the target $AA^\top$ requires identity coordinate covariance in the population and is subject to sampling variation on a finite path. Independent coordinates also cannot reproduce a tendency of several factors to be volatile on the same days. Since the ordering determines which linear combinations receive their own heavy-tailed generators, we kept the market first, followed by the economic series and then the sectors in alphabetical order, and we tested three other choices of $A$ (Appendix~\ref{app:additional}).
 
 \FloatBarrier
 To simulate a joint market we drew one set of factor paths for the entire panel and a separate residual path for each stock (Algorithm~\ref{alg:draw-market}). In the replay model every factor coordinate and every stock residual has its own buffer, with a length and replay probability chosen on that series, and its own reversal term. The factor coordinates share one pull $\gamma$ and decay $\rho$, and the stock residuals share another. Applying the stock-specific loadings to the same daily factor draws determines which movements the stocks share. Adding each intercept and residual gives the stock growth rates in Eq.~\eqref{eq:general}, which we compounded into prices by Eq.~\eqref{eq:single-asset}. Restricting the factor model to SPY sets both sums in Eq.~\eqref{eq:general} to zero and leaves a generator fitted to each stock's market-regression residual. Adding the sector or economic block alone identifies what that block contributes beyond SPY. We also compared the full construction with direct draws from generators fitted to the original factor series, so the loadings were held fixed while the source of contemporaneous factor dependence changed. For this comparison the simulation rule uses $Z=Y$, $\mu=0$ and $A=I$.
@@ -53,9 +53,10 @@ To simulate a joint market we drew one set of factor paths for the entire panel 
 \caption{Simulate growth rates and price paths for a joint market.}\label{alg:draw-market}
 \begin{algorithmic}[1]\small
 \REQUIRE Outputs of Algorithm~\ref{alg:identify-market}, $H$ trading days, positive initial stock prices $P^*_{i,0}$, and time step $\Delta t$ in years.
-\STATE Run Algorithm~\ref{alg:draw-one} independently for each factor coordinate over $H$ days, and for the replay model pass the path through its reversal term. Stack the paths as columns of $Z^*$ and form $Y^*=\mathbf{1}\mu^\top+Z^*A^\top$.
+\STATE\label{line:draw-series} Run Algorithm~\ref{alg:draw-one} independently for each factor coordinate. Without the reversal term, draw $H$ days. With the reversal term, draw $H+d$ shocks, apply Eq.~\eqref{eq:reversal} from $y_0=c_0=0$, add the training mean of the series and discard the first $d$ days.
+\STATE Stack the paths as columns of $Z^*$ and form $Y^*=\mathbf{1}\mu^\top+Z^*A^\top$.
 \STATE Read the market, economic and sector columns from $Y^*$ in training order. Form $X^*=[\mathbf{1},g_m^*,x^*]$ and let $F^*$ hold the sector draws.
-\STATE For each stock $i$, simulate its stock-specific generator over $H$ days in the same way. Put the path in column $i$ of $U^*$, using zeros for a deterministic residual.
+\STATE For each stock $i$, draw $H$ days from its residual generator as in line~\ref{line:draw-series}. Put the path in column $i$ of $U^*$, using zeros for a deterministic residual.
 \STATE Compute $\mathbf{G}^*=X^*\Theta+F^*D+U^*$.
 \FOR{$t=1,\dots,H$}
 \STATE For every stock $i$, set $P^*_{i,t}=P^*_{i,t-1}\exp(\mathbf{G}^*_{ti}\Delta t)$.

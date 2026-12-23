@@ -1,0 +1,25 @@
+\begin{tabular}{lrrrrrrrr}\toprule
+Version & $n$ & $p$ & KS & ACF error, $|g_t|$ & Mean ex. kurt. & Median ex. kurt. & Equal (\%) & 5th pct. \\
+\midrule
+Observed & --- & --- & --- & --- & 11.82 & --- & 0.9 & -6.27 \\
+\midrule
+Replay model of the main comparison & 10 & 0.80 & 0.047 & 0.055 & 9.21 & 8.09 & 13.6 & -5.78 \\
+One-day buffer, same $p$ & 1 & 0.80 & 0.041 & 0.134 & 10.60 & 9.05 & 19.0 & -5.57 \\
+\midrule
+Emission variance matched & 10 & 0.80 & 0.048 & 0.055 & 6.90 & 6.22 & 13.7 & -5.71 \\
+20 states & 10 & 0.80 & 0.043 & 0.058 & 8.04 & 7.15 & 11.0 & -6.50 \\
+50 states & 10 & 0.80 & 0.048 & 0.053 & 9.41 & 8.03 & 13.3 & -6.19 \\
+One pseudocount per row & 10 & 0.80 & 0.046 & 0.059 & 9.53 & 8.28 & 13.8 & -5.56 \\
+Five pseudocounts per row & 10 & 0.80 & 0.045 & 0.052 & 9.59 & 8.35 & 13.5 & -5.78 \\
+Twenty pseudocounts per row & 10 & 0.80 & 0.047 & 0.062 & 9.15 & 8.30 & 12.9 & -5.46 \\
+\midrule
+Recall steps up to 3, same $n$ and $p$ & 10 & 0.80 & 0.047 & 0.063 & 10.04 & 8.50 & 10.2 & -6.10 \\
+Recall steps up to 5, same $n$ and $p$ & 10 & 0.80 & 0.044 & 0.073 & 9.22 & 8.69 & 7.3 & -6.33 \\
+Recall steps up to 8, same $n$ and $p$ & 10 & 0.80 & 0.040 & 0.111 & 8.97 & 8.33 & 3.3 & -6.19 \\
+Recall steps up to 12, same $n$ and $p$ & 10 & 0.80 & 0.041 & 0.156 & 8.78 & 8.06 & 1.2 & -6.06 \\
+\midrule
+Recall steps up to 3, new $n$ and $p$ & 10 & 0.85 & 0.049 & 0.049 & 10.46 & 8.19 & 14.9 & -5.49 \\
+Recall steps up to 5, new $n$ and $p$ & 10 & 0.85 & 0.048 & 0.053 & 10.64 & 8.52 & 10.6 & -5.99 \\
+Recall steps up to 8, new $n$ and $p$ & 10 & 0.90 & 0.050 & 0.053 & 8.87 & 7.83 & 7.4 & -6.10 \\
+Recall steps up to 12, new $n$ and $p$ & 10 & 0.95 & 0.047 & 0.073 & 9.61 & 7.98 & 3.3 & -6.21 \\
+\bottomrule\end{tabular}

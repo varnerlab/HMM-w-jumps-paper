@@ -1,0 +1,17 @@
+\begin{tabular}{lrrrrrrr}\toprule
+ & \multicolumn{5}{c}{Miss} & \multicolumn{2}{c}{Score} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+Generator & Main 44 & Other 20, median & Range & Replay smaller & All 453 & Other 20, median & All 453 \\
+\midrule
+\multicolumn{8}{l}{\emph{Without the reversal term}} \\
+HMM-NJ & 3.61 & 3.73 & 3.17--4.16 & 20 & 3.36 & 14.42 & 13.41 \\
+Replay buffer & 2.53 & 2.68 & 2.30--3.07 & 19 & 2.25 & 13.77 & 13.24 \\
+Gaussian GARCH & 2.80 & 2.93 & 2.43--3.28 & 20 & 2.51 & 12.52 & 11.29 \\
+Student-$t$ GARCH & 2.30 & 2.52 & 2.34--2.85 & 20 & 2.12 & 10.87 & 9.69 \\
+\midrule
+\multicolumn{8}{l}{\emph{With the reversal term}} \\
+HMM-NJ & 3.08 & 3.22 & 2.72--3.60 & 20 & 2.87 & 13.32 & 12.21 \\
+Replay model & 2.22 & 2.39 & 2.18--2.64 & --- & 2.12 & 10.91 & 10.49 \\
+Gaussian GARCH & 2.03 & 2.22 & 2.05--2.55 & 2 & 1.89 & 11.02 & 9.14 \\
+Student-$t$ GARCH & 1.91 & 2.08 & 1.92--2.57 & 2 & 1.79 & 10.38 & 9.35 \\
+\bottomrule\end{tabular}

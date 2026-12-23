@@ -12,21 +12,26 @@ from episode_rules_figure import NAVY, RED, TEAL, MUTED, style, add_key
 MODELS = [("Ordinary", "HMM-NJ", RED), ("Replay and reversal", "Replay model", TEAL)]
 
 
+# Share of 21-day blocks by the ratio of the standard deviation of the absolute growth rates to their mean.
+DISPERSION = "experiments/replay-review-2026-12-23/results/spy-dispersion.csv"
+
+
 def plot_replay(data, output):
     paths = pd.read_csv(data/"replay-single-paths.csv", dtype={"window": str})
     paths = paths[(paths.ticker == "SPY") & (paths.window == "Training")]
     observed = paths[paths.model == "Observed"].iloc[0]
     tables = {name: pd.read_csv(data/f"replay-single-{name}.csv") for name in ("density", "signed-acf", "acf", "months", "example")}
+    tables["dispersion"] = pd.read_csv(data.parent/DISPERSION)
     days = (tables["example"].model == "Observed").sum()
 
     fig = plt.figure(figsize=(7.1, 6.9))
-    top = fig.add_gridspec(2, 4, left=.092, right=.988, top=.930, bottom=.475, hspace=.13, wspace=.25)
-    strips = fig.add_gridspec(3, 1, left=.092, right=.988, top=.372, bottom=.060, hspace=.14)
+    top = fig.add_gridspec(2, 5, left=.085, right=.992, top=.930, bottom=.475, hspace=.13, wspace=.30)
+    strips = fig.add_gridspec(3, 1, left=.085, right=.992, top=.372, bottom=.060, hspace=.14)
     for row, (model, title, color) in enumerate(MODELS):
         sample = paths[paths.model == model]
         assert len(sample) == sample.seed.nunique() == 100
         part = {name: t[t.model == model] for name, t in tables.items()}
-        axes = [fig.add_subplot(top[row, col]) for col in range(4)]
+        axes = [fig.add_subplot(top[row, col]) for col in range(5)]
         for ax in axes:
             style(ax)
 
@@ -35,7 +40,7 @@ def plot_replay(data, output):
         axes[0].stairs(d.high, edges, baseline=d.low.clip(lower=floor), fill=True, color=color, alpha=.25, linewidth=0)
         axes[0].stairs(d.center.clip(lower=floor), edges, baseline=None, color=color, linewidth=1.5)
         axes[0].stairs(d.observed.where(d.observed > 0, floor), edges, baseline=None, color=NAVY, linewidth=1.1)
-        axes[0].set(yscale="log", ylim=(2e-4, 9), yticks=[1e-3, 1e-2, 1e-1], xlim=(-25, 25), xticks=[-20, 0, 20])
+        axes[0].set(yscale="log", ylim=(2e-4, 9), yticks=[1e-3, 1e-2, 1e-1], xlim=(-32, 32), xticks=[-25, 0, 25])
         axes[0].minorticks_off()
         add_key(axes[0], "Excess kurtosis", f"{observed['kurt']:.1f}", f"{sample['kurt'].mean():.1f}", color)
 
@@ -65,11 +70,28 @@ def plot_replay(data, output):
             raise ValueError("Rerun replay_single.jl simulate to count blocks at exactly 10%")
         add_key(axes[3], "Below 10%", f"{ten.observed.item():.1%}", f"{ten.center.item():.1%}", color)
 
+        # A block with a small ratio holds moves of nearly equal size.
+        q = part["dispersion"]
+        axes[4].fill_between(q.x, q.low, q.high, color=color, alpha=.22, linewidth=0)
+        axes[4].plot(q.x, q.center, color=color, linewidth=1.8)
+        axes[4].plot(q.x, q.observed, color=NAVY, linewidth=1.3)
+        axes[4].axvline(.45, color="black", linewidth=.7, linestyle=(0, (4, 2.5)), ymax=1/1.55)
+        axes[4].set(xlim=(.2, 1.6), xticks=[.45, 1, 1.5], ylim=(0, 1.55), yticks=[0, .5, 1])
+        axes[4].set_xticks([.45, 1, 1.5], ["0.45", "1", "1.5"])
+        add_key(axes[4], "Below 0.45", f"{observed['equal_months']:.1%}", f"{sample['equal_months'].mean():.1%}", color)
+
+        # Five panels share the width of the page, so the keys use smaller type.
+        for ax in axes:
+            key = ax.get_legend()
+            for text in [key.get_title(), *key.get_texts()]:
+                text.set_fontsize(6)
+
         # The row name sits in the left margin, so it never meets the legend.
         box = axes[0].get_position()
         fig.text(.012, (box.y0 + box.y1) / 2, f"{title} (no jumps)", rotation=90, va="center", ha="left", fontsize=8.5, color="#333333")
-        columns = [("A", "Density", "Growth rate (yr$^{-1}$)"), ("B", "Autocorrelation of g", "Lag (trading days)"),
-                   ("C", "Autocorrelation of |g|", "Lag (trading days)"), ("D", "Share of months", "Volatility (%)")]
+        columns = [("A", "Density", "Growth rate (yr$^{-1}$)"), ("B", "Autocorr. of g", "Lag (trading days)"),
+                   ("C", "Autocorr. of |g|", "Lag (trading days)"), ("D", "Share of months", "Volatility (%)"),
+                   ("E", "Share of months", "SD / mean of |g|")]
         for ax, (tag, name, unit) in zip(axes, columns):
             if row == 0:
                 ax.tick_params(labelbottom=False)
@@ -91,7 +113,7 @@ def plot_replay(data, output):
         else:
             ax.set_xlabel("Trading day", fontsize=7.8)
     fig.text(.020, .215, "Growth rate (yr$^{-1}$)", rotation=90, va="center", ha="center", fontsize=7.8)
-    fig.text(.092, .383, "E", fontsize=9.5, fontweight="bold", va="baseline")
+    fig.text(.085, .383, "F", fontsize=9.5, fontweight="bold", va="baseline")
     fig.savefig(output)
     plt.close(fig)
 

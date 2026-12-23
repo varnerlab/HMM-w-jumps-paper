@@ -6,6 +6,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from factor_comparison import plot_factor_comparison
 from stock_correlations import plot_stock_correlations
+from replay_results import means
 import numpy as np
 import pandas as pd
 
@@ -100,7 +101,16 @@ for window, period in [("Training","2016--2024"),("2025","2025"),("2026","2026 t
                                     f"{group.abs1.median():.3f}", errors[1], count]))
 table("market-rows", market_rows)
 table("dependence-rows",panel_rows(scores,names,[("within",3),("across",3),("pair_error",3),("joint",2)]))
-table("asset-rows",panel_rows(scores,names,[("volatility",2),("stock_kurt",2),("stock_acf",3)]))
+# The general model appears twice in this table, with the original JumpHMM and with the replay model as the generator.
+replay_specs = means(DATA, "spec")
+asset_rows = []
+for line in panel_rows(scores, names, [("volatility",2),("stock_kurt",2),("stock_acf",3)]):
+    asset_rows.append(line)
+    if line.startswith("General &"):
+        window = ["Training", "2025", "2026"][sum(r.startswith("General &") for r in asset_rows) - 1]
+        v = replay_specs.loc[(window, "General")]
+        asset_rows.append(fmt_row(["General, replay model", f"{v.volatility:.2f}", f"{v.stock_kurt:.2f}", f"{v.stock_acf:.3f}"]))
+table("asset-rows", asset_rows)
 
 lecture = pd.read_csv(DATA / "lecture-spy.csv")
 lecture_paths = pd.read_csv(DATA / "lecture-spy-paths.csv")
@@ -210,8 +220,8 @@ for ax,title in zip(axes,["A   All settings","B   Near the tail tolerance"]):
                edgecolor="#848991",linewidth=.65,label="Evaluated setting")
     ax.scatter(front.clustering,front["tail"],s=15,c="#12296b",label="Pareto front")
     ax.axhline(tolerance,color="#333333",ls="--",lw=1,label="10% tolerance")
-    ax.scatter(chosen.clustering,chosen.tail,marker="*",s=120,c="#b12b31",edgecolor="white",
-               linewidth=.65,zorder=5,label="Selected setting")
+    ax.scatter(chosen.clustering,chosen.tail,marker="o",s=62,c="#b12b31",edgecolor="black",
+               linewidth=.9,zorder=5,label="Selected setting")
     ax.set_title(title,loc="left")
     ax.set_xlabel("Clustering error")
 axes[0].set(xlim=(0,.275),ylim=(-.22,12),ylabel="Absolute excess-kurtosis gap")

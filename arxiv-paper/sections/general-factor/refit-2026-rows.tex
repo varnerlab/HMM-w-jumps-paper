@@ -1,0 +1,21 @@
+\begin{tabular}{lrrrrr}\toprule
+ & \multicolumn{4}{c}{2016--2024 fit} & 2021--2025 fit \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-6}
+ & \multicolumn{2}{c}{491 stocks} & \multicolumn{2}{c}{453 stocks} & 453 stocks \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-6}
+Generator & 2025 & 2026 & 2025 & 2026 & 2026 \\
+\midrule
+Observed & -5.20 & -5.00 & -5.20 & -5.00 & -5.00 \\
+\midrule
+\multicolumn{6}{l}{\emph{Without the reversal term}} \\
+HMM-NJ & -6.91 & -6.82 & -6.96 & -6.79 & -5.87 \\
+Replay buffer & -5.93 & -5.76 & -6.00 & -5.76 & -5.25 \\
+Gaussian GARCH & -5.99 & -6.03 & -6.01 & -6.07 & -5.46 \\
+Student-$t$ GARCH & -5.02 & -5.01 & -5.05 & -4.98 & -5.04 \\
+\midrule
+\multicolumn{6}{l}{\emph{With the reversal term}} \\
+HMM-NJ & -6.66 & -6.58 & -6.47 & -6.44 & -5.51 \\
+Replay model & -4.98 & -4.88 & -5.00 & -4.85 & -4.77 \\
+Gaussian GARCH & -4.99 & -4.98 & -5.08 & -5.01 & -4.83 \\
+Student-$t$ GARCH & -4.12 & -4.34 & -4.34 & -4.30 & -4.37 \\
+\bottomrule\end{tabular}

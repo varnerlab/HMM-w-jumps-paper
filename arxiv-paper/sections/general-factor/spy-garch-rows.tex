@@ -1,0 +1,20 @@
+\begin{tabular}{lcrrrrrr}\toprule
+Generator & Reversal & $\alpha+\beta$ & ACF error, $g_t$ & ACF error, $|g_t|$ & Mean ex. kurt. & Median ex. kurt. & 5th pct. \\
+\midrule
+Observed & --- & --- & --- & --- & 11.82 & 11.82 & -6.27 \\
+\midrule
+Replay buffer & no & --- & 0.063 & 0.059 & 9.79 & 8.87 & -6.74 \\
+Replay model & yes & --- & 0.059 & 0.055 & 9.21 & 8.09 & -5.78 \\
+\midrule
+\multicolumn{8}{l}{\emph{GARCH fitted by likelihood}} \\
+Gaussian GARCH & no & 0.9729 & 0.062 & 0.082 & 5.30 & 3.23 & -5.81 \\
+Gaussian GARCH & yes & 0.9728 & 0.058 & 0.082 & 5.47 & 3.34 & -4.88 \\
+Student-$t$ GARCH & no & 0.9999 & 0.066 & 0.072 & 22.83 & 14.28 & -5.71 \\
+Student-$t$ GARCH & yes & 1.0000 & 0.063 & 0.069 & 22.31 & 13.94 & -4.91 \\
+\midrule
+\multicolumn{8}{l}{\emph{GARCH with the long-run variance fixed at the sample variance}} \\
+Gaussian GARCH & no & 0.9705 & 0.062 & 0.090 & 4.49 & 2.77 & -6.38 \\
+Gaussian GARCH & yes & 0.9698 & 0.057 & 0.094 & 4.38 & 2.76 & -5.29 \\
+Student-$t$ GARCH & no & 0.9850 & 0.063 & 0.086 & 13.34 & 7.89 & -5.27 \\
+Student-$t$ GARCH & yes & 0.9849 & 0.060 & 0.087 & 13.61 & 7.50 & -4.41 \\
+\bottomrule\end{tabular}

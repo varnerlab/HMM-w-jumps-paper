@@ -1,0 +1,202 @@
+model,path,lag
+Observed,0,56
+Ordinary,1,3
+Ordinary,2,3
+Ordinary,3,3
+Ordinary,4,3
+Ordinary,5,4
+Ordinary,6,3
+Ordinary,7,4
+Ordinary,8,3
+Ordinary,9,4
+Ordinary,10,3
+Ordinary,11,5
+Ordinary,12,5
+Ordinary,13,4
+Ordinary,14,2
+Ordinary,15,3
+Ordinary,16,4
+Ordinary,17,4
+Ordinary,18,3
+Ordinary,19,6
+Ordinary,20,3
+Ordinary,21,3
+Ordinary,22,3
+Ordinary,23,3
+Ordinary,24,4
+Ordinary,25,4
+Ordinary,26,4
+Ordinary,27,3
+Ordinary,28,4
+Ordinary,29,5
+Ordinary,30,4
+Ordinary,31,3
+Ordinary,32,4
+Ordinary,33,3
+Ordinary,34,3
+Ordinary,35,3
+Ordinary,36,3
+Ordinary,37,3
+Ordinary,38,3
+Ordinary,39,4
+Ordinary,40,3
+Ordinary,41,3
+Ordinary,42,3
+Ordinary,43,4
+Ordinary,44,3
+Ordinary,45,3
+Ordinary,46,3
+Ordinary,47,5
+Ordinary,48,3
+Ordinary,49,3
+Ordinary,50,3
+Ordinary,51,3
+Ordinary,52,3
+Ordinary,53,3
+Ordinary,54,4
+Ordinary,55,5
+Ordinary,56,3
+Ordinary,57,4
+Ordinary,58,3
+Ordinary,59,4
+Ordinary,60,3
+Ordinary,61,3
+Ordinary,62,3
+Ordinary,63,5
+Ordinary,64,3
+Ordinary,65,3
+Ordinary,66,3
+Ordinary,67,2
+Ordinary,68,3
+Ordinary,69,3
+Ordinary,70,3
+Ordinary,71,3
+Ordinary,72,3
+Ordinary,73,5
+Ordinary,74,3
+Ordinary,75,3
+Ordinary,76,4
+Ordinary,77,3
+Ordinary,78,3
+Ordinary,79,3
+Ordinary,80,4
+Ordinary,81,5
+Ordinary,82,5
+Ordinary,83,3
+Ordinary,84,6
+Ordinary,85,3
+Ordinary,86,3
+Ordinary,87,4
+Ordinary,88,4
+Ordinary,89,3
+Ordinary,90,4
+Ordinary,91,3
+Ordinary,92,3
+Ordinary,93,3
+Ordinary,94,3
+Ordinary,95,2
+Ordinary,96,4
+Ordinary,97,5
+Ordinary,98,5
+Ordinary,99,3
+Ordinary,100,4
+Replay and reversal,1,47
+Replay and reversal,2,75
+Replay and reversal,3,64
+Replay and reversal,4,64
+Replay and reversal,5,60
+Replay and reversal,6,36
+Replay and reversal,7,66
+Replay and reversal,8,54
+Replay and reversal,9,89
+Replay and reversal,10,77
+Replay and reversal,11,89
+Replay and reversal,12,122
+Replay and reversal,13,46
+Replay and reversal,14,128
+Replay and reversal,15,49
+Replay and reversal,16,154
+Replay and reversal,17,50
+Replay and reversal,18,42
+Replay and reversal,19,47
+Replay and reversal,20,53
+Replay and reversal,21,104
+Replay and reversal,22,77
+Replay and reversal,23,89
+Replay and reversal,24,57
+Replay and reversal,25,242
+Replay and reversal,26,71
+Replay and reversal,27,54
+Replay and reversal,28,50
+Replay and reversal,29,48
+Replay and reversal,30,174
+Replay and reversal,31,79
+Replay and reversal,32,32
+Replay and reversal,33,71
+Replay and reversal,34,56
+Replay and reversal,35,153
+Replay and reversal,36,86
+Replay and reversal,37,93
+Replay and reversal,38,62
+Replay and reversal,39,36
+Replay and reversal,40,41
+Replay and reversal,41,59
+Replay and reversal,42,38
+Replay and reversal,43,37
+Replay and reversal,44,42
+Replay and reversal,45,42
+Replay and reversal,46,57
+Replay and reversal,47,79
+Replay and reversal,48,70
+Replay and reversal,49,61
+Replay and reversal,50,62
+Replay and reversal,51,88
+Replay and reversal,52,97
+Replay and reversal,53,51
+Replay and reversal,54,59
+Replay and reversal,55,98
+Replay and reversal,56,36
+Replay and reversal,57,56
+Replay and reversal,58,62
+Replay and reversal,59,50
+Replay and reversal,60,27
+Replay and reversal,61,131
+Replay and reversal,62,97
+Replay and reversal,63,126
+Replay and reversal,64,56
+Replay and reversal,65,63
+Replay and reversal,66,37
+Replay and reversal,67,45
+Replay and reversal,68,73
+Replay and reversal,69,78
+Replay and reversal,70,37
+Replay and reversal,71,74
+Replay and reversal,72,109
+Replay and reversal,73,42
+Replay and reversal,74,56
+Replay and reversal,75,41
+Replay and reversal,76,50
+Replay and reversal,77,101
+Replay and reversal,78,28
+Replay and reversal,79,95
+Replay and reversal,80,30
+Replay and reversal,81,43
+Replay and reversal,82,55
+Replay and reversal,83,41
+Replay and reversal,84,55
+Replay and reversal,85,79
+Replay and reversal,86,47
+Replay and reversal,87,40
+Replay and reversal,88,49
+Replay and reversal,89,45
+Replay and reversal,90,57
+Replay and reversal,91,58
+Replay and reversal,92,66
+Replay and reversal,93,44
+Replay and reversal,94,101
+Replay and reversal,95,68
+Replay and reversal,96,92
+Replay and reversal,97,59
+Replay and reversal,98,63
+Replay and reversal,99,54
+Replay and reversal,100,40

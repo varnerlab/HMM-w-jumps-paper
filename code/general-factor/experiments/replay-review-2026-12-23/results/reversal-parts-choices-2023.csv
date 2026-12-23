@@ -1,0 +1,4801 @@
+fit,part,base,position,n,p
+2023,daily only,5660,1,10,0.7
+2023,daily only,5660,2,42,0.9
+2023,daily only,5660,3,21,0.8
+2023,daily only,5660,4,5,0.8
+2023,daily only,5660,5,21,0.7
+2023,daily only,5660,6,42,0.6
+2023,daily only,5660,7,10,0.7
+2023,daily only,5660,8,21,0.6
+2023,daily only,5660,9,21,0.85
+2023,daily only,5660,10,21,0.7
+2023,daily only,5660,11,42,0.7
+2023,daily only,5660,12,10,0.4
+2023,daily only,5660,13,10,0.5
+2023,daily only,5660,14,42,0.6
+2023,daily only,5660,15,21,0.7
+2023,daily only,5660,16,21,0.6
+2023,daily only,5660,17,21,0.5
+2023,daily only,5660,18,42,0.6
+2023,daily only,5660,19,5,0.2
+2023,daily only,5660,20,21,0.4
+2023,daily only,5660,21,21,0.5
+2023,daily only,5660,22,63,0.8
+2023,daily only,5660,23,42,0.8
+2023,daily only,5660,24,21,0.4
+2023,daily only,5660,25,10,0.4
+2023,daily only,5660,26,63,0.5
+2023,daily only,5660,27,5,0.4
+2023,daily only,5660,28,21,0.5
+2023,daily only,5660,29,21,0.7
+2023,daily only,5660,30,5,0.6
+2023,daily only,5660,31,21,0.7
+2023,daily only,5660,32,10,0.6
+2023,daily only,5660,33,21,0.7
+2023,daily only,5660,34,10,0.6
+2023,daily only,5660,35,21,0.6
+2023,daily only,5660,36,21,0.7
+2023,daily only,5660,37,21,0.7
+2023,daily only,5660,38,21,0.5
+2023,daily only,5660,39,21,0.5
+2023,daily only,5660,40,21,0.5
+2023,daily only,5660,41,126,0.8
+2023,daily only,5660,42,10,0.6
+2023,daily only,5660,43,21,0.8
+2023,daily only,5660,44,10,0.4
+2023,daily only,5660,45,21,0.4
+2023,daily only,5660,46,42,0.7
+2023,daily only,5660,47,10,0.2
+2023,daily only,5660,48,21,0.5
+2023,daily only,5660,49,42,0.7
+2023,daily only,5660,50,21,0.6
+2023,daily only,5660,51,10,0.6
+2023,daily only,5660,52,21,0.6
+2023,daily only,5660,53,21,0.8
+2023,daily only,5660,54,10,0.7
+2023,daily only,5660,55,21,0.8
+2023,daily only,5660,56,21,0.8
+2023,daily only,5660,57,21,0.6
+2023,daily only,5660,58,21,0.5
+2023,daily only,5660,59,21,0.7
+2023,daily only,5660,60,10,0.5
+2023,daily only,5661,1,10,0.7
+2023,daily only,5661,2,42,0.9
+2023,daily only,5661,3,21,0.8
+2023,daily only,5661,4,5,0.8
+2023,daily only,5661,5,21,0.7
+2023,daily only,5661,6,42,0.6
+2023,daily only,5661,7,10,0.7
+2023,daily only,5661,8,21,0.6
+2023,daily only,5661,9,21,0.8
+2023,daily only,5661,10,21,0.7
+2023,daily only,5661,11,126,0.95
+2023,daily only,5661,12,10,0.5
+2023,daily only,5661,13,10,0.5
+2023,daily only,5661,14,42,0.6
+2023,daily only,5661,15,21,0.7
+2023,daily only,5661,16,21,0.6
+2023,daily only,5661,17,21,0.4
+2023,daily only,5661,18,63,0.5
+2023,daily only,5661,19,5,0.2
+2023,daily only,5661,20,21,0.4
+2023,daily only,5661,21,42,0.5
+2023,daily only,5661,22,63,0.8
+2023,daily only,5661,23,63,0.85
+2023,daily only,5661,24,21,0.4
+2023,daily only,5661,25,10,0.4
+2023,daily only,5661,26,42,0.5
+2023,daily only,5661,27,5,0.2
+2023,daily only,5661,28,21,0.5
+2023,daily only,5661,29,21,0.7
+2023,daily only,5661,30,5,0.6
+2023,daily only,5661,31,21,0.7
+2023,daily only,5661,32,10,0.6
+2023,daily only,5661,33,21,0.7
+2023,daily only,5661,34,10,0.6
+2023,daily only,5661,35,21,0.6
+2023,daily only,5661,36,21,0.7
+2023,daily only,5661,37,21,0.7
+2023,daily only,5661,38,21,0.6
+2023,daily only,5661,39,21,0.5
+2023,daily only,5661,40,21,0.4
+2023,daily only,5661,41,42,0.6
+2023,daily only,5661,42,10,0.6
+2023,daily only,5661,43,21,0.7
+2023,daily only,5661,44,10,0.4
+2023,daily only,5661,45,21,0.4
+2023,daily only,5661,46,126,0.95
+2023,daily only,5661,47,10,0.2
+2023,daily only,5661,48,21,0.4
+2023,daily only,5661,49,42,0.6
+2023,daily only,5661,50,21,0.6
+2023,daily only,5661,51,10,0.6
+2023,daily only,5661,52,21,0.6
+2023,daily only,5661,53,21,0.8
+2023,daily only,5661,54,10,0.7
+2023,daily only,5661,55,21,0.8
+2023,daily only,5661,56,21,0.8
+2023,daily only,5661,57,10,0.6
+2023,daily only,5661,58,42,0.6
+2023,daily only,5661,59,10,0.7
+2023,daily only,5661,60,10,0.5
+2023,daily only,5662,1,10,0.7
+2023,daily only,5662,2,42,0.9
+2023,daily only,5662,3,21,0.8
+2023,daily only,5662,4,5,0.8
+2023,daily only,5662,5,21,0.7
+2023,daily only,5662,6,42,0.6
+2023,daily only,5662,7,10,0.7
+2023,daily only,5662,8,21,0.6
+2023,daily only,5662,9,21,0.85
+2023,daily only,5662,10,21,0.7
+2023,daily only,5662,11,42,0.7
+2023,daily only,5662,12,10,0.4
+2023,daily only,5662,13,10,0.5
+2023,daily only,5662,14,42,0.6
+2023,daily only,5662,15,21,0.7
+2023,daily only,5662,16,21,0.6
+2023,daily only,5662,17,21,0.5
+2023,daily only,5662,18,10,0.2
+2023,daily only,5662,19,10,0.2
+2023,daily only,5662,20,21,0.5
+2023,daily only,5662,21,42,0.6
+2023,daily only,5662,22,42,0.7
+2023,daily only,5662,23,42,0.7
+2023,daily only,5662,24,42,0.4
+2023,daily only,5662,25,5,0.2
+2023,daily only,5662,26,42,0.4
+2023,daily only,5662,27,5,0.4
+2023,daily only,5662,28,21,0.5
+2023,daily only,5662,29,21,0.7
+2023,daily only,5662,30,5,0.6
+2023,daily only,5662,31,10,0.7
+2023,daily only,5662,32,10,0.6
+2023,daily only,5662,33,10,0.7
+2023,daily only,5662,34,10,0.5
+2023,daily only,5662,35,21,0.6
+2023,daily only,5662,36,21,0.7
+2023,daily only,5662,37,21,0.7
+2023,daily only,5662,38,21,0.5
+2023,daily only,5662,39,21,0.6
+2023,daily only,5662,40,21,0.5
+2023,daily only,5662,41,42,0.6
+2023,daily only,5662,42,21,0.6
+2023,daily only,5662,43,21,0.7
+2023,daily only,5662,44,10,0.4
+2023,daily only,5662,45,10,0.4
+2023,daily only,5662,46,42,0.7
+2023,daily only,5662,47,10,0.2
+2023,daily only,5662,48,21,0.5
+2023,daily only,5662,49,63,0.6
+2023,daily only,5662,50,21,0.6
+2023,daily only,5662,51,10,0.6
+2023,daily only,5662,52,21,0.6
+2023,daily only,5662,53,21,0.8
+2023,daily only,5662,54,10,0.7
+2023,daily only,5662,55,21,0.8
+2023,daily only,5662,56,21,0.8
+2023,daily only,5662,57,21,0.6
+2023,daily only,5662,58,42,0.6
+2023,daily only,5662,59,21,0.7
+2023,daily only,5662,60,10,0.5
+2023,daily only,5663,1,10,0.7
+2023,daily only,5663,2,42,0.95
+2023,daily only,5663,3,42,0.9
+2023,daily only,5663,4,5,0.8
+2023,daily only,5663,5,21,0.7
+2023,daily only,5663,6,42,0.6
+2023,daily only,5663,7,10,0.7
+2023,daily only,5663,8,21,0.6
+2023,daily only,5663,9,21,0.85
+2023,daily only,5663,10,21,0.8
+2023,daily only,5663,11,42,0.7
+2023,daily only,5663,12,10,0.4
+2023,daily only,5663,13,10,0.5
+2023,daily only,5663,14,63,0.7
+2023,daily only,5663,15,21,0.7
+2023,daily only,5663,16,21,0.6
+2023,daily only,5663,17,21,0.5
+2023,daily only,5663,18,63,0.5
+2023,daily only,5663,19,21,0.2
+2023,daily only,5663,20,21,0.4
+2023,daily only,5663,21,42,0.6
+2023,daily only,5663,22,63,0.8
+2023,daily only,5663,23,42,0.8
+2023,daily only,5663,24,21,0.4
+2023,daily only,5663,25,21,0.4
+2023,daily only,5663,26,42,0.4
+2023,daily only,5663,27,10,0.4
+2023,daily only,5663,28,21,0.5
+2023,daily only,5663,29,21,0.7
+2023,daily only,5663,30,5,0.7
+2023,daily only,5663,31,21,0.7
+2023,daily only,5663,32,10,0.6
+2023,daily only,5663,33,21,0.7
+2023,daily only,5663,34,10,0.6
+2023,daily only,5663,35,21,0.7
+2023,daily only,5663,36,21,0.7
+2023,daily only,5663,37,21,0.7
+2023,daily only,5663,38,21,0.5
+2023,daily only,5663,39,21,0.6
+2023,daily only,5663,40,21,0.4
+2023,daily only,5663,41,42,0.6
+2023,daily only,5663,42,10,0.6
+2023,daily only,5663,43,21,0.7
+2023,daily only,5663,44,10,0.4
+2023,daily only,5663,45,21,0.5
+2023,daily only,5663,46,42,0.7
+2023,daily only,5663,47,10,0.2
+2023,daily only,5663,48,21,0.4
+2023,daily only,5663,49,42,0.7
+2023,daily only,5663,50,21,0.6
+2023,daily only,5663,51,10,0.6
+2023,daily only,5663,52,42,0.6
+2023,daily only,5663,53,21,0.8
+2023,daily only,5663,54,10,0.7
+2023,daily only,5663,55,21,0.8
+2023,daily only,5663,56,21,0.8
+2023,daily only,5663,57,21,0.6
+2023,daily only,5663,58,42,0.6
+2023,daily only,5663,59,21,0.7
+2023,daily only,5663,60,126,0.9
+2023,daily only,5664,1,5,0.8
+2023,daily only,5664,2,42,0.95
+2023,daily only,5664,3,42,0.85
+2023,daily only,5664,4,5,0.8
+2023,daily only,5664,5,21,0.7
+2023,daily only,5664,6,42,0.6
+2023,daily only,5664,7,10,0.7
+2023,daily only,5664,8,21,0.6
+2023,daily only,5664,9,21,0.85
+2023,daily only,5664,10,21,0.7
+2023,daily only,5664,11,63,0.8
+2023,daily only,5664,12,10,0.4
+2023,daily only,5664,13,10,0.5
+2023,daily only,5664,14,42,0.6
+2023,daily only,5664,15,21,0.7
+2023,daily only,5664,16,21,0.6
+2023,daily only,5664,17,21,0.4
+2023,daily only,5664,18,63,0.5
+2023,daily only,5664,19,5,0.2
+2023,daily only,5664,20,21,0.4
+2023,daily only,5664,21,42,0.6
+2023,daily only,5664,22,63,0.8
+2023,daily only,5664,23,42,0.8
+2023,daily only,5664,24,21,0.2
+2023,daily only,5664,25,21,0.4
+2023,daily only,5664,26,42,0.4
+2023,daily only,5664,27,10,0.4
+2023,daily only,5664,28,21,0.4
+2023,daily only,5664,29,21,0.7
+2023,daily only,5664,30,5,0.6
+2023,daily only,5664,31,10,0.7
+2023,daily only,5664,32,10,0.5
+2023,daily only,5664,33,10,0.7
+2023,daily only,5664,34,21,0.6
+2023,daily only,5664,35,21,0.7
+2023,daily only,5664,36,21,0.7
+2023,daily only,5664,37,21,0.7
+2023,daily only,5664,38,21,0.5
+2023,daily only,5664,39,21,0.5
+2023,daily only,5664,40,21,0.4
+2023,daily only,5664,41,42,0.6
+2023,daily only,5664,42,10,0.6
+2023,daily only,5664,43,21,0.7
+2023,daily only,5664,44,10,0.4
+2023,daily only,5664,45,21,0.4
+2023,daily only,5664,46,63,0.8
+2023,daily only,5664,47,10,0.2
+2023,daily only,5664,48,21,0.5
+2023,daily only,5664,49,63,0.7
+2023,daily only,5664,50,21,0.6
+2023,daily only,5664,51,10,0.6
+2023,daily only,5664,52,21,0.6
+2023,daily only,5664,53,21,0.8
+2023,daily only,5664,54,10,0.7
+2023,daily only,5664,55,21,0.8
+2023,daily only,5664,56,21,0.8
+2023,daily only,5664,57,10,0.6
+2023,daily only,5664,58,21,0.6
+2023,daily only,5664,59,21,0.7
+2023,daily only,5664,60,126,0.9
+2023,daily only,5665,1,10,0.8
+2023,daily only,5665,2,42,0.95
+2023,daily only,5665,3,42,0.9
+2023,daily only,5665,4,5,0.8
+2023,daily only,5665,5,21,0.7
+2023,daily only,5665,6,42,0.6
+2023,daily only,5665,7,10,0.7
+2023,daily only,5665,8,21,0.6
+2023,daily only,5665,9,21,0.85
+2023,daily only,5665,10,21,0.7
+2023,daily only,5665,11,63,0.7
+2023,daily only,5665,12,10,0.4
+2023,daily only,5665,13,10,0.5
+2023,daily only,5665,14,42,0.6
+2023,daily only,5665,15,21,0.7
+2023,daily only,5665,16,21,0.6
+2023,daily only,5665,17,21,0.4
+2023,daily only,5665,18,42,0.5
+2023,daily only,5665,19,5,0.2
+2023,daily only,5665,20,42,0.4
+2023,daily only,5665,21,21,0.5
+2023,daily only,5665,22,126,0.95
+2023,daily only,5665,23,42,0.8
+2023,daily only,5665,24,21,0.5
+2023,daily only,5665,25,10,0.2
+2023,daily only,5665,26,42,0.5
+2023,daily only,5665,27,10,0.4
+2023,daily only,5665,28,21,0.4
+2023,daily only,5665,29,21,0.7
+2023,daily only,5665,30,5,0.6
+2023,daily only,5665,31,21,0.7
+2023,daily only,5665,32,10,0.6
+2023,daily only,5665,33,10,0.7
+2023,daily only,5665,34,10,0.6
+2023,daily only,5665,35,21,0.6
+2023,daily only,5665,36,21,0.8
+2023,daily only,5665,37,21,0.7
+2023,daily only,5665,38,21,0.5
+2023,daily only,5665,39,21,0.6
+2023,daily only,5665,40,21,0.4
+2023,daily only,5665,41,42,0.5
+2023,daily only,5665,42,10,0.6
+2023,daily only,5665,43,21,0.8
+2023,daily only,5665,44,10,0.4
+2023,daily only,5665,45,21,0.4
+2023,daily only,5665,46,126,0.95
+2023,daily only,5665,47,10,0.2
+2023,daily only,5665,48,21,0.4
+2023,daily only,5665,49,63,0.7
+2023,daily only,5665,50,21,0.7
+2023,daily only,5665,51,10,0.6
+2023,daily only,5665,52,21,0.6
+2023,daily only,5665,53,21,0.8
+2023,daily only,5665,54,10,0.7
+2023,daily only,5665,55,21,0.8
+2023,daily only,5665,56,21,0.8
+2023,daily only,5665,57,10,0.5
+2023,daily only,5665,58,42,0.5
+2023,daily only,5665,59,21,0.7
+2023,daily only,5665,60,10,0.5
+2023,daily only,5666,1,5,0.8
+2023,daily only,5666,2,42,0.95
+2023,daily only,5666,3,21,0.8
+2023,daily only,5666,4,5,0.8
+2023,daily only,5666,5,21,0.7
+2023,daily only,5666,6,21,0.6
+2023,daily only,5666,7,10,0.7
+2023,daily only,5666,8,21,0.6
+2023,daily only,5666,9,21,0.85
+2023,daily only,5666,10,21,0.7
+2023,daily only,5666,11,42,0.7
+2023,daily only,5666,12,10,0.4
+2023,daily only,5666,13,10,0.5
+2023,daily only,5666,14,42,0.6
+2023,daily only,5666,15,21,0.7
+2023,daily only,5666,16,21,0.6
+2023,daily only,5666,17,10,0.4
+2023,daily only,5666,18,63,0.5
+2023,daily only,5666,19,5,0.2
+2023,daily only,5666,20,21,0.5
+2023,daily only,5666,21,42,0.5
+2023,daily only,5666,22,63,0.7
+2023,daily only,5666,23,42,0.85
+2023,daily only,5666,24,21,0.2
+2023,daily only,5666,25,21,0.4
+2023,daily only,5666,26,63,0.5
+2023,daily only,5666,27,5,0.2
+2023,daily only,5666,28,21,0.5
+2023,daily only,5666,29,21,0.7
+2023,daily only,5666,30,10,0.7
+2023,daily only,5666,31,10,0.7
+2023,daily only,5666,32,10,0.6
+2023,daily only,5666,33,10,0.7
+2023,daily only,5666,34,10,0.6
+2023,daily only,5666,35,21,0.6
+2023,daily only,5666,36,21,0.7
+2023,daily only,5666,37,21,0.7
+2023,daily only,5666,38,21,0.6
+2023,daily only,5666,39,21,0.6
+2023,daily only,5666,40,21,0.5
+2023,daily only,5666,41,42,0.5
+2023,daily only,5666,42,21,0.6
+2023,daily only,5666,43,21,0.8
+2023,daily only,5666,44,10,0.4
+2023,daily only,5666,45,21,0.5
+2023,daily only,5666,46,42,0.7
+2023,daily only,5666,47,10,0.2
+2023,daily only,5666,48,21,0.5
+2023,daily only,5666,49,63,0.7
+2023,daily only,5666,50,21,0.6
+2023,daily only,5666,51,10,0.6
+2023,daily only,5666,52,21,0.5
+2023,daily only,5666,53,21,0.8
+2023,daily only,5666,54,10,0.7
+2023,daily only,5666,55,21,0.8
+2023,daily only,5666,56,21,0.8
+2023,daily only,5666,57,10,0.6
+2023,daily only,5666,58,21,0.5
+2023,daily only,5666,59,21,0.8
+2023,daily only,5666,60,42,0.6
+2023,daily only,5667,1,10,0.7
+2023,daily only,5667,2,42,0.95
+2023,daily only,5667,3,21,0.8
+2023,daily only,5667,4,5,0.8
+2023,daily only,5667,5,21,0.7
+2023,daily only,5667,6,42,0.6
+2023,daily only,5667,7,10,0.7
+2023,daily only,5667,8,21,0.6
+2023,daily only,5667,9,21,0.85
+2023,daily only,5667,10,21,0.7
+2023,daily only,5667,11,42,0.7
+2023,daily only,5667,12,10,0.4
+2023,daily only,5667,13,10,0.5
+2023,daily only,5667,14,42,0.7
+2023,daily only,5667,15,21,0.7
+2023,daily only,5667,16,21,0.6
+2023,daily only,5667,17,21,0.5
+2023,daily only,5667,18,42,0.4
+2023,daily only,5667,19,10,0.2
+2023,daily only,5667,20,21,0.5
+2023,daily only,5667,21,21,0.5
+2023,daily only,5667,22,63,0.7
+2023,daily only,5667,23,63,0.85
+2023,daily only,5667,24,10,0.2
+2023,daily only,5667,25,10,0.4
+2023,daily only,5667,26,63,0.5
+2023,daily only,5667,27,10,0.4
+2023,daily only,5667,28,21,0.5
+2023,daily only,5667,29,21,0.7
+2023,daily only,5667,30,5,0.6
+2023,daily only,5667,31,21,0.7
+2023,daily only,5667,32,10,0.6
+2023,daily only,5667,33,10,0.7
+2023,daily only,5667,34,10,0.6
+2023,daily only,5667,35,21,0.6
+2023,daily only,5667,36,21,0.7
+2023,daily only,5667,37,21,0.7
+2023,daily only,5667,38,21,0.5
+2023,daily only,5667,39,21,0.6
+2023,daily only,5667,40,21,0.4
+2023,daily only,5667,41,42,0.5
+2023,daily only,5667,42,21,0.6
+2023,daily only,5667,43,21,0.8
+2023,daily only,5667,44,10,0.4
+2023,daily only,5667,45,21,0.5
+2023,daily only,5667,46,42,0.7
+2023,daily only,5667,47,10,0.2
+2023,daily only,5667,48,21,0.5
+2023,daily only,5667,49,42,0.5
+2023,daily only,5667,50,21,0.6
+2023,daily only,5667,51,10,0.6
+2023,daily only,5667,52,21,0.6
+2023,daily only,5667,53,21,0.8
+2023,daily only,5667,54,10,0.7
+2023,daily only,5667,55,21,0.8
+2023,daily only,5667,56,21,0.8
+2023,daily only,5667,57,10,0.6
+2023,daily only,5667,58,21,0.6
+2023,daily only,5667,59,21,0.8
+2023,daily only,5667,60,10,0.6
+2023,daily only,5668,1,10,0.7
+2023,daily only,5668,2,42,0.95
+2023,daily only,5668,3,21,0.8
+2023,daily only,5668,4,5,0.8
+2023,daily only,5668,5,21,0.7
+2023,daily only,5668,6,42,0.6
+2023,daily only,5668,7,10,0.7
+2023,daily only,5668,8,21,0.6
+2023,daily only,5668,9,21,0.85
+2023,daily only,5668,10,21,0.7
+2023,daily only,5668,11,42,0.7
+2023,daily only,5668,12,10,0.4
+2023,daily only,5668,13,10,0.5
+2023,daily only,5668,14,63,0.7
+2023,daily only,5668,15,21,0.7
+2023,daily only,5668,16,21,0.7
+2023,daily only,5668,17,21,0.5
+2023,daily only,5668,18,63,0.5
+2023,daily only,5668,19,5,0.2
+2023,daily only,5668,20,21,0.5
+2023,daily only,5668,21,21,0.5
+2023,daily only,5668,22,42,0.6
+2023,daily only,5668,23,42,0.8
+2023,daily only,5668,24,5,0.2
+2023,daily only,5668,25,10,0.4
+2023,daily only,5668,26,21,0.4
+2023,daily only,5668,27,5,0.2
+2023,daily only,5668,28,21,0.4
+2023,daily only,5668,29,21,0.7
+2023,daily only,5668,30,10,0.6
+2023,daily only,5668,31,10,0.7
+2023,daily only,5668,32,10,0.6
+2023,daily only,5668,33,10,0.7
+2023,daily only,5668,34,10,0.6
+2023,daily only,5668,35,21,0.6
+2023,daily only,5668,36,21,0.7
+2023,daily only,5668,37,21,0.7
+2023,daily only,5668,38,21,0.4
+2023,daily only,5668,39,21,0.6
+2023,daily only,5668,40,21,0.4
+2023,daily only,5668,41,63,0.7
+2023,daily only,5668,42,10,0.6
+2023,daily only,5668,43,21,0.7
+2023,daily only,5668,44,10,0.4
+2023,daily only,5668,45,10,0.4
+2023,daily only,5668,46,42,0.7
+2023,daily only,5668,47,10,0.2
+2023,daily only,5668,48,21,0.4
+2023,daily only,5668,49,63,0.7
+2023,daily only,5668,50,21,0.6
+2023,daily only,5668,51,10,0.6
+2023,daily only,5668,52,21,0.6
+2023,daily only,5668,53,21,0.8
+2023,daily only,5668,54,10,0.7
+2023,daily only,5668,55,21,0.8
+2023,daily only,5668,56,21,0.8
+2023,daily only,5668,57,10,0.6
+2023,daily only,5668,58,21,0.5
+2023,daily only,5668,59,21,0.7
+2023,daily only,5668,60,63,0.7
+2023,daily only,5669,1,10,0.7
+2023,daily only,5669,2,42,0.95
+2023,daily only,5669,3,42,0.9
+2023,daily only,5669,4,5,0.8
+2023,daily only,5669,5,21,0.7
+2023,daily only,5669,6,42,0.6
+2023,daily only,5669,7,10,0.7
+2023,daily only,5669,8,21,0.6
+2023,daily only,5669,9,21,0.85
+2023,daily only,5669,10,21,0.7
+2023,daily only,5669,11,42,0.7
+2023,daily only,5669,12,10,0.4
+2023,daily only,5669,13,10,0.5
+2023,daily only,5669,14,42,0.7
+2023,daily only,5669,15,21,0.7
+2023,daily only,5669,16,21,0.6
+2023,daily only,5669,17,21,0.4
+2023,daily only,5669,18,42,0.4
+2023,daily only,5669,19,5,0.2
+2023,daily only,5669,20,21,0.4
+2023,daily only,5669,21,63,0.6
+2023,daily only,5669,22,63,0.7
+2023,daily only,5669,23,42,0.8
+2023,daily only,5669,24,5,0.2
+2023,daily only,5669,25,5,0.2
+2023,daily only,5669,26,42,0.5
+2023,daily only,5669,27,10,0.4
+2023,daily only,5669,28,21,0.4
+2023,daily only,5669,29,21,0.7
+2023,daily only,5669,30,5,0.6
+2023,daily only,5669,31,10,0.7
+2023,daily only,5669,32,10,0.6
+2023,daily only,5669,33,21,0.7
+2023,daily only,5669,34,21,0.6
+2023,daily only,5669,35,21,0.6
+2023,daily only,5669,36,21,0.7
+2023,daily only,5669,37,21,0.7
+2023,daily only,5669,38,21,0.5
+2023,daily only,5669,39,21,0.6
+2023,daily only,5669,40,21,0.5
+2023,daily only,5669,41,63,0.6
+2023,daily only,5669,42,10,0.6
+2023,daily only,5669,43,21,0.8
+2023,daily only,5669,44,10,0.4
+2023,daily only,5669,45,21,0.4
+2023,daily only,5669,46,126,0.9
+2023,daily only,5669,47,10,0.2
+2023,daily only,5669,48,21,0.4
+2023,daily only,5669,49,42,0.6
+2023,daily only,5669,50,21,0.6
+2023,daily only,5669,51,10,0.6
+2023,daily only,5669,52,21,0.6
+2023,daily only,5669,53,21,0.8
+2023,daily only,5669,54,10,0.7
+2023,daily only,5669,55,21,0.8
+2023,daily only,5669,56,21,0.8
+2023,daily only,5669,57,21,0.6
+2023,daily only,5669,58,21,0.6
+2023,daily only,5669,59,21,0.7
+2023,daily only,5669,60,10,0.5
+2023,daily only,5670,1,5,0.8
+2023,daily only,5670,2,42,0.95
+2023,daily only,5670,3,21,0.8
+2023,daily only,5670,4,5,0.8
+2023,daily only,5670,5,21,0.7
+2023,daily only,5670,6,42,0.6
+2023,daily only,5670,7,10,0.7
+2023,daily only,5670,8,21,0.6
+2023,daily only,5670,9,21,0.85
+2023,daily only,5670,10,21,0.7
+2023,daily only,5670,11,126,0.9
+2023,daily only,5670,12,10,0.4
+2023,daily only,5670,13,10,0.5
+2023,daily only,5670,14,42,0.6
+2023,daily only,5670,15,21,0.7
+2023,daily only,5670,16,21,0.6
+2023,daily only,5670,17,21,0.4
+2023,daily only,5670,18,42,0.4
+2023,daily only,5670,19,5,0.2
+2023,daily only,5670,20,21,0.4
+2023,daily only,5670,21,21,0.5
+2023,daily only,5670,22,63,0.8
+2023,daily only,5670,23,63,0.85
+2023,daily only,5670,24,21,0.2
+2023,daily only,5670,25,5,0.2
+2023,daily only,5670,26,42,0.5
+2023,daily only,5670,27,10,0.4
+2023,daily only,5670,28,21,0.5
+2023,daily only,5670,29,21,0.7
+2023,daily only,5670,30,10,0.6
+2023,daily only,5670,31,10,0.7
+2023,daily only,5670,32,10,0.6
+2023,daily only,5670,33,10,0.7
+2023,daily only,5670,34,10,0.6
+2023,daily only,5670,35,21,0.6
+2023,daily only,5670,36,21,0.7
+2023,daily only,5670,37,21,0.7
+2023,daily only,5670,38,21,0.5
+2023,daily only,5670,39,21,0.6
+2023,daily only,5670,40,21,0.4
+2023,daily only,5670,41,42,0.5
+2023,daily only,5670,42,10,0.6
+2023,daily only,5670,43,21,0.8
+2023,daily only,5670,44,21,0.4
+2023,daily only,5670,45,21,0.5
+2023,daily only,5670,46,63,0.7
+2023,daily only,5670,47,10,0.2
+2023,daily only,5670,48,21,0.5
+2023,daily only,5670,49,63,0.7
+2023,daily only,5670,50,21,0.6
+2023,daily only,5670,51,10,0.6
+2023,daily only,5670,52,21,0.6
+2023,daily only,5670,53,21,0.8
+2023,daily only,5670,54,10,0.7
+2023,daily only,5670,55,21,0.8
+2023,daily only,5670,56,21,0.8
+2023,daily only,5670,57,10,0.6
+2023,daily only,5670,58,21,0.6
+2023,daily only,5670,59,21,0.8
+2023,daily only,5670,60,10,0.5
+2023,daily only,5671,1,10,0.7
+2023,daily only,5671,2,42,0.95
+2023,daily only,5671,3,21,0.8
+2023,daily only,5671,4,5,0.8
+2023,daily only,5671,5,21,0.7
+2023,daily only,5671,6,42,0.6
+2023,daily only,5671,7,10,0.7
+2023,daily only,5671,8,21,0.6
+2023,daily only,5671,9,21,0.85
+2023,daily only,5671,10,21,0.8
+2023,daily only,5671,11,42,0.7
+2023,daily only,5671,12,10,0.4
+2023,daily only,5671,13,10,0.5
+2023,daily only,5671,14,42,0.6
+2023,daily only,5671,15,21,0.7
+2023,daily only,5671,16,21,0.7
+2023,daily only,5671,17,10,0.4
+2023,daily only,5671,18,42,0.5
+2023,daily only,5671,19,10,0.2
+2023,daily only,5671,20,21,0.4
+2023,daily only,5671,21,42,0.5
+2023,daily only,5671,22,63,0.7
+2023,daily only,5671,23,42,0.8
+2023,daily only,5671,24,21,0.4
+2023,daily only,5671,25,21,0.4
+2023,daily only,5671,26,21,0.4
+2023,daily only,5671,27,10,0.4
+2023,daily only,5671,28,21,0.5
+2023,daily only,5671,29,21,0.7
+2023,daily only,5671,30,5,0.6
+2023,daily only,5671,31,10,0.7
+2023,daily only,5671,32,10,0.6
+2023,daily only,5671,33,21,0.7
+2023,daily only,5671,34,21,0.6
+2023,daily only,5671,35,21,0.6
+2023,daily only,5671,36,21,0.7
+2023,daily only,5671,37,21,0.7
+2023,daily only,5671,38,21,0.5
+2023,daily only,5671,39,21,0.6
+2023,daily only,5671,40,21,0.4
+2023,daily only,5671,41,126,0.8
+2023,daily only,5671,42,10,0.6
+2023,daily only,5671,43,21,0.7
+2023,daily only,5671,44,10,0.4
+2023,daily only,5671,45,21,0.4
+2023,daily only,5671,46,63,0.8
+2023,daily only,5671,47,10,0.4
+2023,daily only,5671,48,21,0.5
+2023,daily only,5671,49,63,0.7
+2023,daily only,5671,50,21,0.6
+2023,daily only,5671,51,10,0.6
+2023,daily only,5671,52,21,0.5
+2023,daily only,5671,53,21,0.8
+2023,daily only,5671,54,10,0.7
+2023,daily only,5671,55,21,0.8
+2023,daily only,5671,56,21,0.8
+2023,daily only,5671,57,10,0.6
+2023,daily only,5671,58,10,0.6
+2023,daily only,5671,59,21,0.7
+2023,daily only,5671,60,10,0.4
+2023,daily only,5672,1,5,0.8
+2023,daily only,5672,2,42,0.9
+2023,daily only,5672,3,42,0.9
+2023,daily only,5672,4,5,0.8
+2023,daily only,5672,5,21,0.7
+2023,daily only,5672,6,42,0.6
+2023,daily only,5672,7,10,0.7
+2023,daily only,5672,8,21,0.6
+2023,daily only,5672,9,21,0.85
+2023,daily only,5672,10,21,0.7
+2023,daily only,5672,11,126,0.9
+2023,daily only,5672,12,10,0.4
+2023,daily only,5672,13,10,0.5
+2023,daily only,5672,14,63,0.7
+2023,daily only,5672,15,21,0.7
+2023,daily only,5672,16,21,0.6
+2023,daily only,5672,17,10,0.4
+2023,daily only,5672,18,63,0.4
+2023,daily only,5672,19,10,0.2
+2023,daily only,5672,20,42,0.5
+2023,daily only,5672,21,42,0.5
+2023,daily only,5672,22,63,0.7
+2023,daily only,5672,23,63,0.85
+2023,daily only,5672,24,5,0.2
+2023,daily only,5672,25,21,0.4
+2023,daily only,5672,26,42,0.5
+2023,daily only,5672,27,10,0.4
+2023,daily only,5672,28,21,0.5
+2023,daily only,5672,29,21,0.7
+2023,daily only,5672,30,10,0.6
+2023,daily only,5672,31,10,0.6
+2023,daily only,5672,32,10,0.6
+2023,daily only,5672,33,10,0.6
+2023,daily only,5672,34,21,0.6
+2023,daily only,5672,35,21,0.6
+2023,daily only,5672,36,21,0.7
+2023,daily only,5672,37,21,0.7
+2023,daily only,5672,38,21,0.5
+2023,daily only,5672,39,21,0.6
+2023,daily only,5672,40,21,0.4
+2023,daily only,5672,41,42,0.6
+2023,daily only,5672,42,21,0.6
+2023,daily only,5672,43,21,0.7
+2023,daily only,5672,44,10,0.4
+2023,daily only,5672,45,21,0.4
+2023,daily only,5672,46,63,0.8
+2023,daily only,5672,47,10,0.2
+2023,daily only,5672,48,21,0.4
+2023,daily only,5672,49,63,0.7
+2023,daily only,5672,50,21,0.6
+2023,daily only,5672,51,10,0.6
+2023,daily only,5672,52,21,0.6
+2023,daily only,5672,53,21,0.8
+2023,daily only,5672,54,21,0.7
+2023,daily only,5672,55,21,0.8
+2023,daily only,5672,56,21,0.8
+2023,daily only,5672,57,21,0.6
+2023,daily only,5672,58,21,0.6
+2023,daily only,5672,59,21,0.7
+2023,daily only,5672,60,126,0.95
+2023,daily only,5673,1,5,0.7
+2023,daily only,5673,2,42,0.95
+2023,daily only,5673,3,21,0.8
+2023,daily only,5673,4,5,0.8
+2023,daily only,5673,5,21,0.7
+2023,daily only,5673,6,21,0.6
+2023,daily only,5673,7,10,0.7
+2023,daily only,5673,8,21,0.6
+2023,daily only,5673,9,42,0.9
+2023,daily only,5673,10,21,0.7
+2023,daily only,5673,11,126,0.95
+2023,daily only,5673,12,10,0.4
+2023,daily only,5673,13,10,0.5
+2023,daily only,5673,14,42,0.7
+2023,daily only,5673,15,21,0.7
+2023,daily only,5673,16,21,0.6
+2023,daily only,5673,17,21,0.5
+2023,daily only,5673,18,63,0.4
+2023,daily only,5673,19,5,0.2
+2023,daily only,5673,20,21,0.4
+2023,daily only,5673,21,21,0.5
+2023,daily only,5673,22,63,0.7
+2023,daily only,5673,23,42,0.8
+2023,daily only,5673,24,10,0.2
+2023,daily only,5673,25,21,0.4
+2023,daily only,5673,26,63,0.5
+2023,daily only,5673,27,5,0.2
+2023,daily only,5673,28,21,0.5
+2023,daily only,5673,29,21,0.7
+2023,daily only,5673,30,10,0.6
+2023,daily only,5673,31,10,0.7
+2023,daily only,5673,32,10,0.6
+2023,daily only,5673,33,21,0.7
+2023,daily only,5673,34,10,0.6
+2023,daily only,5673,35,21,0.6
+2023,daily only,5673,36,42,0.8
+2023,daily only,5673,37,21,0.7
+2023,daily only,5673,38,21,0.6
+2023,daily only,5673,39,21,0.6
+2023,daily only,5673,40,21,0.5
+2023,daily only,5673,41,63,0.7
+2023,daily only,5673,42,10,0.6
+2023,daily only,5673,43,21,0.8
+2023,daily only,5673,44,10,0.4
+2023,daily only,5673,45,21,0.4
+2023,daily only,5673,46,63,0.85
+2023,daily only,5673,47,10,0.2
+2023,daily only,5673,48,21,0.4
+2023,daily only,5673,49,63,0.7
+2023,daily only,5673,50,21,0.6
+2023,daily only,5673,51,10,0.6
+2023,daily only,5673,52,21,0.6
+2023,daily only,5673,53,21,0.8
+2023,daily only,5673,54,10,0.7
+2023,daily only,5673,55,21,0.8
+2023,daily only,5673,56,21,0.8
+2023,daily only,5673,57,10,0.6
+2023,daily only,5673,58,21,0.6
+2023,daily only,5673,59,21,0.8
+2023,daily only,5673,60,63,0.8
+2023,daily only,5674,1,5,0.8
+2023,daily only,5674,2,42,0.95
+2023,daily only,5674,3,21,0.85
+2023,daily only,5674,4,5,0.8
+2023,daily only,5674,5,21,0.7
+2023,daily only,5674,6,21,0.6
+2023,daily only,5674,7,10,0.7
+2023,daily only,5674,8,10,0.6
+2023,daily only,5674,9,21,0.85
+2023,daily only,5674,10,21,0.7
+2023,daily only,5674,11,126,0.95
+2023,daily only,5674,12,10,0.4
+2023,daily only,5674,13,10,0.5
+2023,daily only,5674,14,42,0.7
+2023,daily only,5674,15,21,0.6
+2023,daily only,5674,16,21,0.6
+2023,daily only,5674,17,21,0.5
+2023,daily only,5674,18,42,0.4
+2023,daily only,5674,19,5,0.2
+2023,daily only,5674,20,21,0.5
+2023,daily only,5674,21,42,0.5
+2023,daily only,5674,22,63,0.7
+2023,daily only,5674,23,63,0.85
+2023,daily only,5674,24,21,0.4
+2023,daily only,5674,25,21,0.4
+2023,daily only,5674,26,42,0.4
+2023,daily only,5674,27,10,0.4
+2023,daily only,5674,28,21,0.5
+2023,daily only,5674,29,21,0.7
+2023,daily only,5674,30,5,0.6
+2023,daily only,5674,31,10,0.7
+2023,daily only,5674,32,10,0.6
+2023,daily only,5674,33,21,0.7
+2023,daily only,5674,34,10,0.6
+2023,daily only,5674,35,21,0.6
+2023,daily only,5674,36,21,0.7
+2023,daily only,5674,37,21,0.7
+2023,daily only,5674,38,21,0.5
+2023,daily only,5674,39,21,0.6
+2023,daily only,5674,40,21,0.4
+2023,daily only,5674,41,42,0.6
+2023,daily only,5674,42,21,0.6
+2023,daily only,5674,43,21,0.8
+2023,daily only,5674,44,10,0.5
+2023,daily only,5674,45,21,0.5
+2023,daily only,5674,46,42,0.7
+2023,daily only,5674,47,10,0.2
+2023,daily only,5674,48,21,0.4
+2023,daily only,5674,49,63,0.7
+2023,daily only,5674,50,21,0.6
+2023,daily only,5674,51,10,0.6
+2023,daily only,5674,52,21,0.6
+2023,daily only,5674,53,21,0.8
+2023,daily only,5674,54,10,0.7
+2023,daily only,5674,55,21,0.8
+2023,daily only,5674,56,21,0.8
+2023,daily only,5674,57,10,0.6
+2023,daily only,5674,58,21,0.6
+2023,daily only,5674,59,21,0.7
+2023,daily only,5674,60,126,0.95
+2023,daily only,5675,1,10,0.7
+2023,daily only,5675,2,63,0.95
+2023,daily only,5675,3,21,0.8
+2023,daily only,5675,4,5,0.8
+2023,daily only,5675,5,21,0.7
+2023,daily only,5675,6,42,0.6
+2023,daily only,5675,7,10,0.7
+2023,daily only,5675,8,21,0.6
+2023,daily only,5675,9,21,0.85
+2023,daily only,5675,10,21,0.7
+2023,daily only,5675,11,126,0.95
+2023,daily only,5675,12,10,0.2
+2023,daily only,5675,13,10,0.5
+2023,daily only,5675,14,42,0.6
+2023,daily only,5675,15,21,0.6
+2023,daily only,5675,16,21,0.6
+2023,daily only,5675,17,21,0.5
+2023,daily only,5675,18,42,0.5
+2023,daily only,5675,19,5,0.2
+2023,daily only,5675,20,42,0.4
+2023,daily only,5675,21,21,0.5
+2023,daily only,5675,22,63,0.7
+2023,daily only,5675,23,63,0.85
+2023,daily only,5675,24,21,0.4
+2023,daily only,5675,25,5,0.2
+2023,daily only,5675,26,42,0.4
+2023,daily only,5675,27,126,0.4
+2023,daily only,5675,28,21,0.5
+2023,daily only,5675,29,21,0.7
+2023,daily only,5675,30,5,0.6
+2023,daily only,5675,31,21,0.7
+2023,daily only,5675,32,10,0.6
+2023,daily only,5675,33,10,0.7
+2023,daily only,5675,34,21,0.6
+2023,daily only,5675,35,21,0.7
+2023,daily only,5675,36,21,0.7
+2023,daily only,5675,37,21,0.7
+2023,daily only,5675,38,21,0.6
+2023,daily only,5675,39,21,0.6
+2023,daily only,5675,40,21,0.4
+2023,daily only,5675,41,42,0.6
+2023,daily only,5675,42,10,0.6
+2023,daily only,5675,43,21,0.8
+2023,daily only,5675,44,10,0.5
+2023,daily only,5675,45,21,0.4
+2023,daily only,5675,46,63,0.8
+2023,daily only,5675,47,10,0.2
+2023,daily only,5675,48,21,0.4
+2023,daily only,5675,49,63,0.7
+2023,daily only,5675,50,21,0.6
+2023,daily only,5675,51,10,0.6
+2023,daily only,5675,52,21,0.6
+2023,daily only,5675,53,21,0.8
+2023,daily only,5675,54,10,0.7
+2023,daily only,5675,55,21,0.8
+2023,daily only,5675,56,21,0.8
+2023,daily only,5675,57,21,0.6
+2023,daily only,5675,58,21,0.5
+2023,daily only,5675,59,21,0.8
+2023,daily only,5675,60,63,0.6
+2023,daily only,5676,1,10,0.7
+2023,daily only,5676,2,42,0.95
+2023,daily only,5676,3,21,0.85
+2023,daily only,5676,4,5,0.8
+2023,daily only,5676,5,21,0.7
+2023,daily only,5676,6,42,0.6
+2023,daily only,5676,7,21,0.7
+2023,daily only,5676,8,21,0.6
+2023,daily only,5676,9,21,0.85
+2023,daily only,5676,10,21,0.7
+2023,daily only,5676,11,42,0.7
+2023,daily only,5676,12,10,0.4
+2023,daily only,5676,13,10,0.5
+2023,daily only,5676,14,63,0.7
+2023,daily only,5676,15,21,0.7
+2023,daily only,5676,16,21,0.6
+2023,daily only,5676,17,21,0.5
+2023,daily only,5676,18,63,0.5
+2023,daily only,5676,19,10,0.2
+2023,daily only,5676,20,21,0.4
+2023,daily only,5676,21,21,0.4
+2023,daily only,5676,22,63,0.8
+2023,daily only,5676,23,42,0.8
+2023,daily only,5676,24,5,0.2
+2023,daily only,5676,25,10,0.4
+2023,daily only,5676,26,42,0.6
+2023,daily only,5676,27,10,0.4
+2023,daily only,5676,28,21,0.5
+2023,daily only,5676,29,21,0.7
+2023,daily only,5676,30,5,0.6
+2023,daily only,5676,31,10,0.7
+2023,daily only,5676,32,10,0.6
+2023,daily only,5676,33,10,0.6
+2023,daily only,5676,34,10,0.6
+2023,daily only,5676,35,21,0.6
+2023,daily only,5676,36,21,0.7
+2023,daily only,5676,37,21,0.7
+2023,daily only,5676,38,21,0.5
+2023,daily only,5676,39,21,0.5
+2023,daily only,5676,40,21,0.4
+2023,daily only,5676,41,42,0.5
+2023,daily only,5676,42,10,0.6
+2023,daily only,5676,43,21,0.7
+2023,daily only,5676,44,10,0.4
+2023,daily only,5676,45,21,0.4
+2023,daily only,5676,46,126,0.95
+2023,daily only,5676,47,10,0.2
+2023,daily only,5676,48,21,0.4
+2023,daily only,5676,49,63,0.7
+2023,daily only,5676,50,21,0.6
+2023,daily only,5676,51,10,0.6
+2023,daily only,5676,52,42,0.6
+2023,daily only,5676,53,21,0.8
+2023,daily only,5676,54,10,0.7
+2023,daily only,5676,55,21,0.8
+2023,daily only,5676,56,21,0.8
+2023,daily only,5676,57,21,0.7
+2023,daily only,5676,58,21,0.5
+2023,daily only,5676,59,21,0.7
+2023,daily only,5676,60,10,0.6
+2023,daily only,5677,1,5,0.8
+2023,daily only,5677,2,42,0.9
+2023,daily only,5677,3,21,0.8
+2023,daily only,5677,4,5,0.8
+2023,daily only,5677,5,21,0.7
+2023,daily only,5677,6,42,0.7
+2023,daily only,5677,7,10,0.7
+2023,daily only,5677,8,21,0.6
+2023,daily only,5677,9,21,0.85
+2023,daily only,5677,10,21,0.7
+2023,daily only,5677,11,126,0.9
+2023,daily only,5677,12,10,0.4
+2023,daily only,5677,13,10,0.5
+2023,daily only,5677,14,63,0.7
+2023,daily only,5677,15,21,0.6
+2023,daily only,5677,16,21,0.6
+2023,daily only,5677,17,21,0.4
+2023,daily only,5677,18,10,0.2
+2023,daily only,5677,19,10,0.2
+2023,daily only,5677,20,21,0.5
+2023,daily only,5677,21,21,0.5
+2023,daily only,5677,22,63,0.7
+2023,daily only,5677,23,63,0.85
+2023,daily only,5677,24,21,0.5
+2023,daily only,5677,25,10,0.4
+2023,daily only,5677,26,42,0.5
+2023,daily only,5677,27,5,0.4
+2023,daily only,5677,28,21,0.5
+2023,daily only,5677,29,21,0.7
+2023,daily only,5677,30,5,0.6
+2023,daily only,5677,31,21,0.7
+2023,daily only,5677,32,10,0.6
+2023,daily only,5677,33,10,0.7
+2023,daily only,5677,34,10,0.6
+2023,daily only,5677,35,21,0.6
+2023,daily only,5677,36,21,0.7
+2023,daily only,5677,37,21,0.7
+2023,daily only,5677,38,21,0.5
+2023,daily only,5677,39,21,0.6
+2023,daily only,5677,40,21,0.4
+2023,daily only,5677,41,42,0.6
+2023,daily only,5677,42,10,0.6
+2023,daily only,5677,43,21,0.7
+2023,daily only,5677,44,10,0.2
+2023,daily only,5677,45,21,0.4
+2023,daily only,5677,46,126,0.95
+2023,daily only,5677,47,10,0.2
+2023,daily only,5677,48,21,0.4
+2023,daily only,5677,49,42,0.6
+2023,daily only,5677,50,21,0.6
+2023,daily only,5677,51,10,0.6
+2023,daily only,5677,52,21,0.5
+2023,daily only,5677,53,21,0.8
+2023,daily only,5677,54,10,0.7
+2023,daily only,5677,55,21,0.8
+2023,daily only,5677,56,21,0.8
+2023,daily only,5677,57,21,0.6
+2023,daily only,5677,58,21,0.6
+2023,daily only,5677,59,21,0.7
+2023,daily only,5677,60,63,0.6
+2023,daily only,5678,1,5,0.8
+2023,daily only,5678,2,42,0.95
+2023,daily only,5678,3,42,0.9
+2023,daily only,5678,4,5,0.85
+2023,daily only,5678,5,21,0.7
+2023,daily only,5678,6,42,0.7
+2023,daily only,5678,7,10,0.7
+2023,daily only,5678,8,21,0.6
+2023,daily only,5678,9,21,0.85
+2023,daily only,5678,10,21,0.7
+2023,daily only,5678,11,42,0.7
+2023,daily only,5678,12,10,0.4
+2023,daily only,5678,13,10,0.5
+2023,daily only,5678,14,42,0.7
+2023,daily only,5678,15,21,0.7
+2023,daily only,5678,16,21,0.6
+2023,daily only,5678,17,21,0.5
+2023,daily only,5678,18,63,0.5
+2023,daily only,5678,19,5,0.2
+2023,daily only,5678,20,42,0.5
+2023,daily only,5678,21,42,0.5
+2023,daily only,5678,22,126,0.95
+2023,daily only,5678,23,42,0.8
+2023,daily only,5678,24,21,0.4
+2023,daily only,5678,25,5,0.2
+2023,daily only,5678,26,21,0.4
+2023,daily only,5678,27,5,0.2
+2023,daily only,5678,28,21,0.5
+2023,daily only,5678,29,21,0.7
+2023,daily only,5678,30,5,0.6
+2023,daily only,5678,31,10,0.7
+2023,daily only,5678,32,10,0.6
+2023,daily only,5678,33,21,0.7
+2023,daily only,5678,34,10,0.6
+2023,daily only,5678,35,21,0.7
+2023,daily only,5678,36,21,0.7
+2023,daily only,5678,37,21,0.7
+2023,daily only,5678,38,21,0.5
+2023,daily only,5678,39,21,0.6
+2023,daily only,5678,40,21,0.4
+2023,daily only,5678,41,63,0.7
+2023,daily only,5678,42,10,0.6
+2023,daily only,5678,43,21,0.8
+2023,daily only,5678,44,10,0.4
+2023,daily only,5678,45,21,0.4
+2023,daily only,5678,46,42,0.7
+2023,daily only,5678,47,10,0.2
+2023,daily only,5678,48,21,0.5
+2023,daily only,5678,49,63,0.6
+2023,daily only,5678,50,21,0.6
+2023,daily only,5678,51,10,0.6
+2023,daily only,5678,52,21,0.6
+2023,daily only,5678,53,21,0.8
+2023,daily only,5678,54,10,0.7
+2023,daily only,5678,55,21,0.8
+2023,daily only,5678,56,21,0.8
+2023,daily only,5678,57,21,0.6
+2023,daily only,5678,58,21,0.4
+2023,daily only,5678,59,21,0.7
+2023,daily only,5678,60,10,0.5
+2023,daily only,5679,1,5,0.7
+2023,daily only,5679,2,42,0.95
+2023,daily only,5679,3,21,0.8
+2023,daily only,5679,4,5,0.8
+2023,daily only,5679,5,21,0.7
+2023,daily only,5679,6,21,0.5
+2023,daily only,5679,7,10,0.7
+2023,daily only,5679,8,21,0.6
+2023,daily only,5679,9,21,0.85
+2023,daily only,5679,10,21,0.7
+2023,daily only,5679,11,42,0.7
+2023,daily only,5679,12,10,0.4
+2023,daily only,5679,13,10,0.5
+2023,daily only,5679,14,42,0.6
+2023,daily only,5679,15,21,0.7
+2023,daily only,5679,16,21,0.6
+2023,daily only,5679,17,21,0.5
+2023,daily only,5679,18,63,0.4
+2023,daily only,5679,19,10,0.2
+2023,daily only,5679,20,21,0.4
+2023,daily only,5679,21,42,0.5
+2023,daily only,5679,22,63,0.8
+2023,daily only,5679,23,63,0.8
+2023,daily only,5679,24,5,0.2
+2023,daily only,5679,25,5,0.2
+2023,daily only,5679,26,42,0.5
+2023,daily only,5679,27,10,0.4
+2023,daily only,5679,28,21,0.4
+2023,daily only,5679,29,21,0.7
+2023,daily only,5679,30,5,0.6
+2023,daily only,5679,31,10,0.7
+2023,daily only,5679,32,10,0.6
+2023,daily only,5679,33,10,0.7
+2023,daily only,5679,34,10,0.6
+2023,daily only,5679,35,21,0.6
+2023,daily only,5679,36,21,0.7
+2023,daily only,5679,37,21,0.7
+2023,daily only,5679,38,21,0.5
+2023,daily only,5679,39,21,0.6
+2023,daily only,5679,40,21,0.4
+2023,daily only,5679,41,42,0.6
+2023,daily only,5679,42,21,0.6
+2023,daily only,5679,43,21,0.7
+2023,daily only,5679,44,10,0.4
+2023,daily only,5679,45,21,0.4
+2023,daily only,5679,46,42,0.7
+2023,daily only,5679,47,10,0.2
+2023,daily only,5679,48,21,0.4
+2023,daily only,5679,49,63,0.7
+2023,daily only,5679,50,21,0.6
+2023,daily only,5679,51,10,0.6
+2023,daily only,5679,52,21,0.6
+2023,daily only,5679,53,21,0.8
+2023,daily only,5679,54,10,0.7
+2023,daily only,5679,55,21,0.8
+2023,daily only,5679,56,21,0.8
+2023,daily only,5679,57,21,0.6
+2023,daily only,5679,58,21,0.6
+2023,daily only,5679,59,21,0.7
+2023,daily only,5679,60,10,0.5
+2023,slow only,5660,1,10,0.7
+2023,slow only,5660,2,42,0.9
+2023,slow only,5660,3,21,0.8
+2023,slow only,5660,4,5,0.8
+2023,slow only,5660,5,21,0.7
+2023,slow only,5660,6,42,0.6
+2023,slow only,5660,7,10,0.7
+2023,slow only,5660,8,10,0.5
+2023,slow only,5660,9,21,0.85
+2023,slow only,5660,10,21,0.7
+2023,slow only,5660,11,42,0.7
+2023,slow only,5660,12,10,0.4
+2023,slow only,5660,13,10,0.5
+2023,slow only,5660,14,42,0.6
+2023,slow only,5660,15,21,0.7
+2023,slow only,5660,16,21,0.6
+2023,slow only,5660,17,10,0.4
+2023,slow only,5660,18,63,0.4
+2023,slow only,5660,19,5,0.2
+2023,slow only,5660,20,21,0.5
+2023,slow only,5660,21,21,0.6
+2023,slow only,5660,22,63,0.7
+2023,slow only,5660,23,21,0.7
+2023,slow only,5660,24,21,0.4
+2023,slow only,5660,25,5,0.2
+2023,slow only,5660,26,21,0.4
+2023,slow only,5660,27,10,0.4
+2023,slow only,5660,28,21,0.6
+2023,slow only,5660,29,21,0.7
+2023,slow only,5660,30,5,0.7
+2023,slow only,5660,31,21,0.7
+2023,slow only,5660,32,10,0.6
+2023,slow only,5660,33,21,0.7
+2023,slow only,5660,34,10,0.6
+2023,slow only,5660,35,21,0.7
+2023,slow only,5660,36,21,0.7
+2023,slow only,5660,37,21,0.7
+2023,slow only,5660,38,21,0.5
+2023,slow only,5660,39,21,0.6
+2023,slow only,5660,40,21,0.4
+2023,slow only,5660,41,42,0.6
+2023,slow only,5660,42,21,0.6
+2023,slow only,5660,43,21,0.8
+2023,slow only,5660,44,10,0.4
+2023,slow only,5660,45,21,0.4
+2023,slow only,5660,46,63,0.8
+2023,slow only,5660,47,10,0.2
+2023,slow only,5660,48,21,0.4
+2023,slow only,5660,49,63,0.6
+2023,slow only,5660,50,21,0.6
+2023,slow only,5660,51,10,0.6
+2023,slow only,5660,52,21,0.6
+2023,slow only,5660,53,21,0.8
+2023,slow only,5660,54,10,0.7
+2023,slow only,5660,55,21,0.8
+2023,slow only,5660,56,21,0.8
+2023,slow only,5660,57,10,0.6
+2023,slow only,5660,58,21,0.5
+2023,slow only,5660,59,21,0.7
+2023,slow only,5660,60,10,0.5
+2023,slow only,5661,1,5,0.8
+2023,slow only,5661,2,42,0.9
+2023,slow only,5661,3,21,0.8
+2023,slow only,5661,4,5,0.8
+2023,slow only,5661,5,21,0.7
+2023,slow only,5661,6,42,0.6
+2023,slow only,5661,7,10,0.7
+2023,slow only,5661,8,21,0.6
+2023,slow only,5661,9,21,0.85
+2023,slow only,5661,10,21,0.7
+2023,slow only,5661,11,126,0.9
+2023,slow only,5661,12,10,0.4
+2023,slow only,5661,13,10,0.5
+2023,slow only,5661,14,63,0.7
+2023,slow only,5661,15,21,0.7
+2023,slow only,5661,16,21,0.6
+2023,slow only,5661,17,21,0.4
+2023,slow only,5661,18,42,0.5
+2023,slow only,5661,19,10,0.2
+2023,slow only,5661,20,21,0.4
+2023,slow only,5661,21,42,0.6
+2023,slow only,5661,22,126,0.95
+2023,slow only,5661,23,63,0.85
+2023,slow only,5661,24,21,0.5
+2023,slow only,5661,25,10,0.4
+2023,slow only,5661,26,21,0.4
+2023,slow only,5661,27,10,0.4
+2023,slow only,5661,28,21,0.4
+2023,slow only,5661,29,21,0.7
+2023,slow only,5661,30,5,0.6
+2023,slow only,5661,31,21,0.7
+2023,slow only,5661,32,21,0.6
+2023,slow only,5661,33,21,0.7
+2023,slow only,5661,34,10,0.6
+2023,slow only,5661,35,21,0.6
+2023,slow only,5661,36,42,0.85
+2023,slow only,5661,37,21,0.6
+2023,slow only,5661,38,21,0.5
+2023,slow only,5661,39,21,0.6
+2023,slow only,5661,40,21,0.4
+2023,slow only,5661,41,42,0.6
+2023,slow only,5661,42,10,0.6
+2023,slow only,5661,43,42,0.85
+2023,slow only,5661,44,10,0.4
+2023,slow only,5661,45,21,0.4
+2023,slow only,5661,46,42,0.7
+2023,slow only,5661,47,10,0.2
+2023,slow only,5661,48,21,0.5
+2023,slow only,5661,49,63,0.7
+2023,slow only,5661,50,21,0.6
+2023,slow only,5661,51,10,0.6
+2023,slow only,5661,52,21,0.6
+2023,slow only,5661,53,42,0.85
+2023,slow only,5661,54,10,0.7
+2023,slow only,5661,55,21,0.8
+2023,slow only,5661,56,21,0.8
+2023,slow only,5661,57,10,0.6
+2023,slow only,5661,58,42,0.6
+2023,slow only,5661,59,21,0.8
+2023,slow only,5661,60,21,0.4
+2023,slow only,5662,1,5,0.8
+2023,slow only,5662,2,42,0.95
+2023,slow only,5662,3,42,0.9
+2023,slow only,5662,4,5,0.8
+2023,slow only,5662,5,21,0.7
+2023,slow only,5662,6,42,0.6
+2023,slow only,5662,7,10,0.7
+2023,slow only,5662,8,21,0.6
+2023,slow only,5662,9,21,0.85
+2023,slow only,5662,10,21,0.7
+2023,slow only,5662,11,126,0.9
+2023,slow only,5662,12,10,0.4
+2023,slow only,5662,13,10,0.5
+2023,slow only,5662,14,42,0.6
+2023,slow only,5662,15,21,0.6
+2023,slow only,5662,16,21,0.6
+2023,slow only,5662,17,42,0.5
+2023,slow only,5662,18,42,0.2
+2023,slow only,5662,19,10,0.2
+2023,slow only,5662,20,21,0.4
+2023,slow only,5662,21,21,0.4
+2023,slow only,5662,22,42,0.7
+2023,slow only,5662,23,42,0.8
+2023,slow only,5662,24,21,0.2
+2023,slow only,5662,25,5,0.2
+2023,slow only,5662,26,42,0.4
+2023,slow only,5662,27,10,0.2
+2023,slow only,5662,28,21,0.5
+2023,slow only,5662,29,21,0.7
+2023,slow only,5662,30,5,0.6
+2023,slow only,5662,31,10,0.7
+2023,slow only,5662,32,10,0.6
+2023,slow only,5662,33,21,0.7
+2023,slow only,5662,34,10,0.6
+2023,slow only,5662,35,21,0.6
+2023,slow only,5662,36,21,0.7
+2023,slow only,5662,37,21,0.6
+2023,slow only,5662,38,21,0.6
+2023,slow only,5662,39,21,0.6
+2023,slow only,5662,40,21,0.4
+2023,slow only,5662,41,42,0.6
+2023,slow only,5662,42,21,0.6
+2023,slow only,5662,43,21,0.8
+2023,slow only,5662,44,10,0.4
+2023,slow only,5662,45,21,0.4
+2023,slow only,5662,46,63,0.7
+2023,slow only,5662,47,10,0.2
+2023,slow only,5662,48,21,0.4
+2023,slow only,5662,49,63,0.6
+2023,slow only,5662,50,21,0.6
+2023,slow only,5662,51,10,0.6
+2023,slow only,5662,52,21,0.6
+2023,slow only,5662,53,21,0.8
+2023,slow only,5662,54,10,0.7
+2023,slow only,5662,55,21,0.8
+2023,slow only,5662,56,21,0.8
+2023,slow only,5662,57,21,0.6
+2023,slow only,5662,58,10,0.5
+2023,slow only,5662,59,21,0.7
+2023,slow only,5662,60,10,0.5
+2023,slow only,5663,1,5,0.8
+2023,slow only,5663,2,42,0.95
+2023,slow only,5663,3,42,0.9
+2023,slow only,5663,4,5,0.8
+2023,slow only,5663,5,21,0.7
+2023,slow only,5663,6,42,0.6
+2023,slow only,5663,7,10,0.7
+2023,slow only,5663,8,21,0.6
+2023,slow only,5663,9,21,0.85
+2023,slow only,5663,10,21,0.8
+2023,slow only,5663,11,126,0.95
+2023,slow only,5663,12,10,0.4
+2023,slow only,5663,13,10,0.5
+2023,slow only,5663,14,42,0.6
+2023,slow only,5663,15,21,0.7
+2023,slow only,5663,16,21,0.6
+2023,slow only,5663,17,21,0.4
+2023,slow only,5663,18,63,0.5
+2023,slow only,5663,19,5,0.2
+2023,slow only,5663,20,42,0.4
+2023,slow only,5663,21,42,0.6
+2023,slow only,5663,22,63,0.8
+2023,slow only,5663,23,42,0.8
+2023,slow only,5663,24,21,0.4
+2023,slow only,5663,25,5,0.2
+2023,slow only,5663,26,42,0.4
+2023,slow only,5663,27,10,0.4
+2023,slow only,5663,28,21,0.5
+2023,slow only,5663,29,21,0.7
+2023,slow only,5663,30,10,0.6
+2023,slow only,5663,31,10,0.7
+2023,slow only,5663,32,10,0.6
+2023,slow only,5663,33,10,0.7
+2023,slow only,5663,34,10,0.6
+2023,slow only,5663,35,21,0.7
+2023,slow only,5663,36,21,0.7
+2023,slow only,5663,37,21,0.7
+2023,slow only,5663,38,21,0.5
+2023,slow only,5663,39,21,0.6
+2023,slow only,5663,40,21,0.5
+2023,slow only,5663,41,63,0.6
+2023,slow only,5663,42,10,0.6
+2023,slow only,5663,43,21,0.8
+2023,slow only,5663,44,10,0.4
+2023,slow only,5663,45,21,0.4
+2023,slow only,5663,46,126,0.95
+2023,slow only,5663,47,10,0.2
+2023,slow only,5663,48,21,0.5
+2023,slow only,5663,49,63,0.6
+2023,slow only,5663,50,21,0.6
+2023,slow only,5663,51,10,0.6
+2023,slow only,5663,52,42,0.6
+2023,slow only,5663,53,21,0.8
+2023,slow only,5663,54,10,0.7
+2023,slow only,5663,55,21,0.8
+2023,slow only,5663,56,21,0.8
+2023,slow only,5663,57,21,0.6
+2023,slow only,5663,58,21,0.5
+2023,slow only,5663,59,21,0.7
+2023,slow only,5663,60,63,0.7
+2023,slow only,5664,1,5,0.8
+2023,slow only,5664,2,42,0.95
+2023,slow only,5664,3,42,0.9
+2023,slow only,5664,4,5,0.8
+2023,slow only,5664,5,21,0.7
+2023,slow only,5664,6,21,0.6
+2023,slow only,5664,7,10,0.7
+2023,slow only,5664,8,21,0.6
+2023,slow only,5664,9,21,0.85
+2023,slow only,5664,10,21,0.7
+2023,slow only,5664,11,63,0.7
+2023,slow only,5664,12,10,0.4
+2023,slow only,5664,13,10,0.5
+2023,slow only,5664,14,42,0.6
+2023,slow only,5664,15,42,0.7
+2023,slow only,5664,16,21,0.6
+2023,slow only,5664,17,21,0.5
+2023,slow only,5664,18,63,0.4
+2023,slow only,5664,19,10,0.2
+2023,slow only,5664,20,42,0.5
+2023,slow only,5664,21,42,0.5
+2023,slow only,5664,22,63,0.7
+2023,slow only,5664,23,42,0.8
+2023,slow only,5664,24,21,0.2
+2023,slow only,5664,25,5,0.2
+2023,slow only,5664,26,63,0.6
+2023,slow only,5664,27,5,0.2
+2023,slow only,5664,28,21,0.5
+2023,slow only,5664,29,21,0.7
+2023,slow only,5664,30,5,0.6
+2023,slow only,5664,31,10,0.7
+2023,slow only,5664,32,10,0.6
+2023,slow only,5664,33,10,0.7
+2023,slow only,5664,34,10,0.6
+2023,slow only,5664,35,21,0.7
+2023,slow only,5664,36,42,0.8
+2023,slow only,5664,37,21,0.7
+2023,slow only,5664,38,21,0.5
+2023,slow only,5664,39,21,0.5
+2023,slow only,5664,40,21,0.4
+2023,slow only,5664,41,63,0.7
+2023,slow only,5664,42,10,0.6
+2023,slow only,5664,43,21,0.7
+2023,slow only,5664,44,10,0.4
+2023,slow only,5664,45,21,0.4
+2023,slow only,5664,46,42,0.7
+2023,slow only,5664,47,5,0.2
+2023,slow only,5664,48,21,0.5
+2023,slow only,5664,49,42,0.5
+2023,slow only,5664,50,21,0.6
+2023,slow only,5664,51,10,0.6
+2023,slow only,5664,52,42,0.5
+2023,slow only,5664,53,21,0.8
+2023,slow only,5664,54,10,0.7
+2023,slow only,5664,55,21,0.8
+2023,slow only,5664,56,21,0.8
+2023,slow only,5664,57,21,0.6
+2023,slow only,5664,58,21,0.5
+2023,slow only,5664,59,21,0.8
+2023,slow only,5664,60,10,0.5
+2023,slow only,5665,1,5,0.8
+2023,slow only,5665,2,42,0.95
+2023,slow only,5665,3,42,0.9
+2023,slow only,5665,4,5,0.8
+2023,slow only,5665,5,21,0.7
+2023,slow only,5665,6,42,0.6
+2023,slow only,5665,7,10,0.7
+2023,slow only,5665,8,21,0.6
+2023,slow only,5665,9,21,0.85
+2023,slow only,5665,10,21,0.7
+2023,slow only,5665,11,126,0.9
+2023,slow only,5665,12,10,0.4
+2023,slow only,5665,13,10,0.5
+2023,slow only,5665,14,42,0.7
+2023,slow only,5665,15,21,0.6
+2023,slow only,5665,16,21,0.6
+2023,slow only,5665,17,21,0.4
+2023,slow only,5665,18,42,0.5
+2023,slow only,5665,19,5,0.2
+2023,slow only,5665,20,21,0.4
+2023,slow only,5665,21,21,0.5
+2023,slow only,5665,22,63,0.8
+2023,slow only,5665,23,42,0.8
+2023,slow only,5665,24,21,0.4
+2023,slow only,5665,25,5,0.2
+2023,slow only,5665,26,63,0.5
+2023,slow only,5665,27,5,0.2
+2023,slow only,5665,28,21,0.4
+2023,slow only,5665,29,21,0.7
+2023,slow only,5665,30,5,0.6
+2023,slow only,5665,31,21,0.7
+2023,slow only,5665,32,10,0.5
+2023,slow only,5665,33,10,0.7
+2023,slow only,5665,34,10,0.6
+2023,slow only,5665,35,21,0.7
+2023,slow only,5665,36,21,0.7
+2023,slow only,5665,37,21,0.7
+2023,slow only,5665,38,21,0.5
+2023,slow only,5665,39,21,0.6
+2023,slow only,5665,40,21,0.4
+2023,slow only,5665,41,42,0.5
+2023,slow only,5665,42,10,0.6
+2023,slow only,5665,43,21,0.7
+2023,slow only,5665,44,10,0.4
+2023,slow only,5665,45,21,0.5
+2023,slow only,5665,46,42,0.7
+2023,slow only,5665,47,10,0.2
+2023,slow only,5665,48,21,0.4
+2023,slow only,5665,49,63,0.6
+2023,slow only,5665,50,21,0.7
+2023,slow only,5665,51,10,0.6
+2023,slow only,5665,52,21,0.5
+2023,slow only,5665,53,21,0.8
+2023,slow only,5665,54,10,0.7
+2023,slow only,5665,55,21,0.8
+2023,slow only,5665,56,21,0.8
+2023,slow only,5665,57,10,0.6
+2023,slow only,5665,58,42,0.6
+2023,slow only,5665,59,21,0.8
+2023,slow only,5665,60,10,0.5
+2023,slow only,5666,1,5,0.8
+2023,slow only,5666,2,42,0.95
+2023,slow only,5666,3,21,0.8
+2023,slow only,5666,4,5,0.8
+2023,slow only,5666,5,21,0.7
+2023,slow only,5666,6,42,0.6
+2023,slow only,5666,7,10,0.7
+2023,slow only,5666,8,10,0.5
+2023,slow only,5666,9,21,0.85
+2023,slow only,5666,10,21,0.7
+2023,slow only,5666,11,63,0.8
+2023,slow only,5666,12,10,0.2
+2023,slow only,5666,13,10,0.5
+2023,slow only,5666,14,63,0.7
+2023,slow only,5666,15,42,0.7
+2023,slow only,5666,16,21,0.6
+2023,slow only,5666,17,21,0.4
+2023,slow only,5666,18,42,0.4
+2023,slow only,5666,19,10,0.2
+2023,slow only,5666,20,21,0.5
+2023,slow only,5666,21,42,0.6
+2023,slow only,5666,22,63,0.7
+2023,slow only,5666,23,42,0.8
+2023,slow only,5666,24,21,0.5
+2023,slow only,5666,25,5,0.2
+2023,slow only,5666,26,42,0.4
+2023,slow only,5666,27,10,0.2
+2023,slow only,5666,28,21,0.5
+2023,slow only,5666,29,21,0.7
+2023,slow only,5666,30,5,0.6
+2023,slow only,5666,31,10,0.7
+2023,slow only,5666,32,10,0.7
+2023,slow only,5666,33,10,0.7
+2023,slow only,5666,34,10,0.6
+2023,slow only,5666,35,21,0.6
+2023,slow only,5666,36,21,0.7
+2023,slow only,5666,37,21,0.7
+2023,slow only,5666,38,21,0.6
+2023,slow only,5666,39,21,0.6
+2023,slow only,5666,40,21,0.4
+2023,slow only,5666,41,42,0.5
+2023,slow only,5666,42,10,0.6
+2023,slow only,5666,43,21,0.8
+2023,slow only,5666,44,10,0.4
+2023,slow only,5666,45,10,0.4
+2023,slow only,5666,46,63,0.7
+2023,slow only,5666,47,10,0.2
+2023,slow only,5666,48,21,0.5
+2023,slow only,5666,49,63,0.7
+2023,slow only,5666,50,21,0.6
+2023,slow only,5666,51,10,0.6
+2023,slow only,5666,52,42,0.6
+2023,slow only,5666,53,21,0.8
+2023,slow only,5666,54,10,0.7
+2023,slow only,5666,55,21,0.8
+2023,slow only,5666,56,21,0.8
+2023,slow only,5666,57,10,0.6
+2023,slow only,5666,58,21,0.4
+2023,slow only,5666,59,21,0.7
+2023,slow only,5666,60,10,0.5
+2023,slow only,5667,1,5,0.7
+2023,slow only,5667,2,42,0.95
+2023,slow only,5667,3,21,0.8
+2023,slow only,5667,4,5,0.8
+2023,slow only,5667,5,21,0.7
+2023,slow only,5667,6,21,0.6
+2023,slow only,5667,7,5,0.7
+2023,slow only,5667,8,21,0.6
+2023,slow only,5667,9,21,0.85
+2023,slow only,5667,10,21,0.7
+2023,slow only,5667,11,126,0.9
+2023,slow only,5667,12,5,0.4
+2023,slow only,5667,13,10,0.5
+2023,slow only,5667,14,42,0.7
+2023,slow only,5667,15,21,0.7
+2023,slow only,5667,16,21,0.6
+2023,slow only,5667,17,21,0.4
+2023,slow only,5667,18,42,0.4
+2023,slow only,5667,19,10,0.2
+2023,slow only,5667,20,21,0.5
+2023,slow only,5667,21,21,0.5
+2023,slow only,5667,22,126,0.95
+2023,slow only,5667,23,42,0.8
+2023,slow only,5667,24,63,0.4
+2023,slow only,5667,25,10,0.4
+2023,slow only,5667,26,63,0.5
+2023,slow only,5667,27,5,0.2
+2023,slow only,5667,28,21,0.4
+2023,slow only,5667,29,21,0.7
+2023,slow only,5667,30,5,0.6
+2023,slow only,5667,31,10,0.7
+2023,slow only,5667,32,10,0.6
+2023,slow only,5667,33,10,0.7
+2023,slow only,5667,34,10,0.5
+2023,slow only,5667,35,21,0.7
+2023,slow only,5667,36,21,0.8
+2023,slow only,5667,37,21,0.7
+2023,slow only,5667,38,21,0.5
+2023,slow only,5667,39,21,0.6
+2023,slow only,5667,40,21,0.4
+2023,slow only,5667,41,42,0.5
+2023,slow only,5667,42,21,0.6
+2023,slow only,5667,43,21,0.8
+2023,slow only,5667,44,21,0.4
+2023,slow only,5667,45,21,0.5
+2023,slow only,5667,46,63,0.8
+2023,slow only,5667,47,10,0.2
+2023,slow only,5667,48,21,0.4
+2023,slow only,5667,49,63,0.7
+2023,slow only,5667,50,21,0.6
+2023,slow only,5667,51,10,0.6
+2023,slow only,5667,52,21,0.6
+2023,slow only,5667,53,21,0.8
+2023,slow only,5667,54,10,0.7
+2023,slow only,5667,55,21,0.8
+2023,slow only,5667,56,21,0.8
+2023,slow only,5667,57,10,0.6
+2023,slow only,5667,58,21,0.5
+2023,slow only,5667,59,21,0.8
+2023,slow only,5667,60,63,0.7
+2023,slow only,5668,1,5,0.8
+2023,slow only,5668,2,42,0.95
+2023,slow only,5668,3,21,0.8
+2023,slow only,5668,4,5,0.8
+2023,slow only,5668,5,21,0.7
+2023,slow only,5668,6,42,0.6
+2023,slow only,5668,7,10,0.7
+2023,slow only,5668,8,21,0.6
+2023,slow only,5668,9,21,0.85
+2023,slow only,5668,10,21,0.7
+2023,slow only,5668,11,63,0.8
+2023,slow only,5668,12,10,0.4
+2023,slow only,5668,13,10,0.5
+2023,slow only,5668,14,63,0.7
+2023,slow only,5668,15,21,0.7
+2023,slow only,5668,16,21,0.6
+2023,slow only,5668,17,21,0.4
+2023,slow only,5668,18,63,0.5
+2023,slow only,5668,19,10,0.2
+2023,slow only,5668,20,21,0.5
+2023,slow only,5668,21,42,0.5
+2023,slow only,5668,22,126,0.95
+2023,slow only,5668,23,42,0.8
+2023,slow only,5668,24,42,0.5
+2023,slow only,5668,25,10,0.4
+2023,slow only,5668,26,21,0.4
+2023,slow only,5668,27,10,0.4
+2023,slow only,5668,28,21,0.5
+2023,slow only,5668,29,21,0.7
+2023,slow only,5668,30,10,0.7
+2023,slow only,5668,31,10,0.7
+2023,slow only,5668,32,10,0.6
+2023,slow only,5668,33,10,0.7
+2023,slow only,5668,34,21,0.6
+2023,slow only,5668,35,21,0.7
+2023,slow only,5668,36,21,0.7
+2023,slow only,5668,37,21,0.7
+2023,slow only,5668,38,21,0.5
+2023,slow only,5668,39,21,0.6
+2023,slow only,5668,40,21,0.4
+2023,slow only,5668,41,42,0.6
+2023,slow only,5668,42,10,0.6
+2023,slow only,5668,43,21,0.8
+2023,slow only,5668,44,10,0.4
+2023,slow only,5668,45,21,0.4
+2023,slow only,5668,46,42,0.7
+2023,slow only,5668,47,10,0.2
+2023,slow only,5668,48,21,0.4
+2023,slow only,5668,49,42,0.6
+2023,slow only,5668,50,21,0.6
+2023,slow only,5668,51,10,0.6
+2023,slow only,5668,52,21,0.6
+2023,slow only,5668,53,21,0.8
+2023,slow only,5668,54,10,0.7
+2023,slow only,5668,55,21,0.8
+2023,slow only,5668,56,21,0.8
+2023,slow only,5668,57,21,0.6
+2023,slow only,5668,58,21,0.6
+2023,slow only,5668,59,21,0.7
+2023,slow only,5668,60,10,0.5
+2023,slow only,5669,1,5,0.8
+2023,slow only,5669,2,42,0.95
+2023,slow only,5669,3,42,0.9
+2023,slow only,5669,4,5,0.8
+2023,slow only,5669,5,21,0.7
+2023,slow only,5669,6,42,0.7
+2023,slow only,5669,7,10,0.7
+2023,slow only,5669,8,21,0.6
+2023,slow only,5669,9,21,0.85
+2023,slow only,5669,10,21,0.7
+2023,slow only,5669,11,126,0.9
+2023,slow only,5669,12,10,0.4
+2023,slow only,5669,13,10,0.5
+2023,slow only,5669,14,42,0.6
+2023,slow only,5669,15,21,0.6
+2023,slow only,5669,16,21,0.6
+2023,slow only,5669,17,21,0.5
+2023,slow only,5669,18,63,0.5
+2023,slow only,5669,19,5,0.2
+2023,slow only,5669,20,21,0.5
+2023,slow only,5669,21,21,0.5
+2023,slow only,5669,22,126,0.95
+2023,slow only,5669,23,63,0.85
+2023,slow only,5669,24,10,0.2
+2023,slow only,5669,25,5,0.2
+2023,slow only,5669,26,63,0.5
+2023,slow only,5669,27,10,0.2
+2023,slow only,5669,28,21,0.5
+2023,slow only,5669,29,21,0.7
+2023,slow only,5669,30,10,0.6
+2023,slow only,5669,31,10,0.6
+2023,slow only,5669,32,21,0.6
+2023,slow only,5669,33,10,0.7
+2023,slow only,5669,34,10,0.6
+2023,slow only,5669,35,21,0.6
+2023,slow only,5669,36,21,0.7
+2023,slow only,5669,37,21,0.7
+2023,slow only,5669,38,21,0.5
+2023,slow only,5669,39,21,0.6
+2023,slow only,5669,40,42,0.5
+2023,slow only,5669,41,42,0.5
+2023,slow only,5669,42,10,0.6
+2023,slow only,5669,43,21,0.8
+2023,slow only,5669,44,10,0.4
+2023,slow only,5669,45,21,0.5
+2023,slow only,5669,46,63,0.8
+2023,slow only,5669,47,10,0.2
+2023,slow only,5669,48,21,0.4
+2023,slow only,5669,49,42,0.6
+2023,slow only,5669,50,21,0.7
+2023,slow only,5669,51,10,0.6
+2023,slow only,5669,52,21,0.6
+2023,slow only,5669,53,21,0.8
+2023,slow only,5669,54,10,0.7
+2023,slow only,5669,55,21,0.8
+2023,slow only,5669,56,21,0.8
+2023,slow only,5669,57,10,0.6
+2023,slow only,5669,58,21,0.5
+2023,slow only,5669,59,21,0.7
+2023,slow only,5669,60,10,0.5
+2023,slow only,5670,1,5,0.8
+2023,slow only,5670,2,42,0.95
+2023,slow only,5670,3,21,0.8
+2023,slow only,5670,4,5,0.8
+2023,slow only,5670,5,21,0.7
+2023,slow only,5670,6,42,0.6
+2023,slow only,5670,7,10,0.7
+2023,slow only,5670,8,21,0.6
+2023,slow only,5670,9,21,0.85
+2023,slow only,5670,10,21,0.7
+2023,slow only,5670,11,42,0.7
+2023,slow only,5670,12,10,0.4
+2023,slow only,5670,13,10,0.5
+2023,slow only,5670,14,42,0.7
+2023,slow only,5670,15,21,0.6
+2023,slow only,5670,16,21,0.6
+2023,slow only,5670,17,42,0.6
+2023,slow only,5670,18,63,0.5
+2023,slow only,5670,19,21,0.2
+2023,slow only,5670,20,21,0.5
+2023,slow only,5670,21,42,0.6
+2023,slow only,5670,22,42,0.7
+2023,slow only,5670,23,63,0.85
+2023,slow only,5670,24,21,0.4
+2023,slow only,5670,25,5,0.2
+2023,slow only,5670,26,63,0.5
+2023,slow only,5670,27,5,0.2
+2023,slow only,5670,28,21,0.5
+2023,slow only,5670,29,21,0.7
+2023,slow only,5670,30,5,0.7
+2023,slow only,5670,31,10,0.7
+2023,slow only,5670,32,10,0.6
+2023,slow only,5670,33,10,0.7
+2023,slow only,5670,34,10,0.6
+2023,slow only,5670,35,21,0.6
+2023,slow only,5670,36,21,0.8
+2023,slow only,5670,37,21,0.7
+2023,slow only,5670,38,21,0.5
+2023,slow only,5670,39,21,0.6
+2023,slow only,5670,40,21,0.4
+2023,slow only,5670,41,63,0.7
+2023,slow only,5670,42,10,0.6
+2023,slow only,5670,43,21,0.8
+2023,slow only,5670,44,10,0.4
+2023,slow only,5670,45,21,0.5
+2023,slow only,5670,46,42,0.7
+2023,slow only,5670,47,10,0.2
+2023,slow only,5670,48,21,0.4
+2023,slow only,5670,49,63,0.7
+2023,slow only,5670,50,21,0.7
+2023,slow only,5670,51,10,0.6
+2023,slow only,5670,52,21,0.5
+2023,slow only,5670,53,21,0.8
+2023,slow only,5670,54,10,0.7
+2023,slow only,5670,55,21,0.8
+2023,slow only,5670,56,21,0.8
+2023,slow only,5670,57,21,0.6
+2023,slow only,5670,58,21,0.6
+2023,slow only,5670,59,21,0.8
+2023,slow only,5670,60,10,0.5
+2023,slow only,5671,1,5,0.8
+2023,slow only,5671,2,42,0.95
+2023,slow only,5671,3,42,0.9
+2023,slow only,5671,4,5,0.8
+2023,slow only,5671,5,21,0.7
+2023,slow only,5671,6,42,0.6
+2023,slow only,5671,7,10,0.7
+2023,slow only,5671,8,21,0.6
+2023,slow only,5671,9,21,0.85
+2023,slow only,5671,10,21,0.7
+2023,slow only,5671,11,63,0.8
+2023,slow only,5671,12,10,0.4
+2023,slow only,5671,13,10,0.5
+2023,slow only,5671,14,42,0.7
+2023,slow only,5671,15,21,0.6
+2023,slow only,5671,16,21,0.6
+2023,slow only,5671,17,21,0.5
+2023,slow only,5671,18,63,0.4
+2023,slow only,5671,19,10,0.2
+2023,slow only,5671,20,42,0.5
+2023,slow only,5671,21,21,0.4
+2023,slow only,5671,22,63,0.8
+2023,slow only,5671,23,42,0.8
+2023,slow only,5671,24,21,0.4
+2023,slow only,5671,25,5,0.2
+2023,slow only,5671,26,21,0.4
+2023,slow only,5671,27,21,0.2
+2023,slow only,5671,28,21,0.4
+2023,slow only,5671,29,21,0.7
+2023,slow only,5671,30,5,0.6
+2023,slow only,5671,31,10,0.7
+2023,slow only,5671,32,10,0.7
+2023,slow only,5671,33,10,0.7
+2023,slow only,5671,34,21,0.6
+2023,slow only,5671,35,21,0.6
+2023,slow only,5671,36,21,0.7
+2023,slow only,5671,37,10,0.6
+2023,slow only,5671,38,21,0.5
+2023,slow only,5671,39,21,0.6
+2023,slow only,5671,40,21,0.4
+2023,slow only,5671,41,42,0.6
+2023,slow only,5671,42,10,0.6
+2023,slow only,5671,43,21,0.7
+2023,slow only,5671,44,21,0.5
+2023,slow only,5671,45,21,0.4
+2023,slow only,5671,46,42,0.7
+2023,slow only,5671,47,10,0.2
+2023,slow only,5671,48,21,0.5
+2023,slow only,5671,49,63,0.6
+2023,slow only,5671,50,21,0.6
+2023,slow only,5671,51,10,0.6
+2023,slow only,5671,52,21,0.6
+2023,slow only,5671,53,21,0.8
+2023,slow only,5671,54,10,0.7
+2023,slow only,5671,55,21,0.8
+2023,slow only,5671,56,21,0.8
+2023,slow only,5671,57,21,0.6
+2023,slow only,5671,58,21,0.5
+2023,slow only,5671,59,21,0.7
+2023,slow only,5671,60,10,0.5
+2023,slow only,5672,1,5,0.8
+2023,slow only,5672,2,42,0.9
+2023,slow only,5672,3,21,0.8
+2023,slow only,5672,4,5,0.8
+2023,slow only,5672,5,21,0.7
+2023,slow only,5672,6,42,0.6
+2023,slow only,5672,7,10,0.7
+2023,slow only,5672,8,21,0.6
+2023,slow only,5672,9,42,0.9
+2023,slow only,5672,10,21,0.7
+2023,slow only,5672,11,126,0.9
+2023,slow only,5672,12,10,0.4
+2023,slow only,5672,13,10,0.5
+2023,slow only,5672,14,63,0.7
+2023,slow only,5672,15,21,0.7
+2023,slow only,5672,16,21,0.6
+2023,slow only,5672,17,21,0.6
+2023,slow only,5672,18,63,0.5
+2023,slow only,5672,19,5,0.2
+2023,slow only,5672,20,21,0.5
+2023,slow only,5672,21,42,0.6
+2023,slow only,5672,22,63,0.8
+2023,slow only,5672,23,42,0.8
+2023,slow only,5672,24,21,0.5
+2023,slow only,5672,25,10,0.4
+2023,slow only,5672,26,42,0.4
+2023,slow only,5672,27,10,0.2
+2023,slow only,5672,28,21,0.5
+2023,slow only,5672,29,21,0.7
+2023,slow only,5672,30,10,0.6
+2023,slow only,5672,31,10,0.7
+2023,slow only,5672,32,10,0.6
+2023,slow only,5672,33,21,0.7
+2023,slow only,5672,34,21,0.6
+2023,slow only,5672,35,21,0.6
+2023,slow only,5672,36,42,0.8
+2023,slow only,5672,37,21,0.6
+2023,slow only,5672,38,21,0.5
+2023,slow only,5672,39,21,0.6
+2023,slow only,5672,40,21,0.5
+2023,slow only,5672,41,63,0.7
+2023,slow only,5672,42,21,0.6
+2023,slow only,5672,43,21,0.7
+2023,slow only,5672,44,10,0.4
+2023,slow only,5672,45,21,0.5
+2023,slow only,5672,46,63,0.85
+2023,slow only,5672,47,5,0.2
+2023,slow only,5672,48,21,0.5
+2023,slow only,5672,49,63,0.7
+2023,slow only,5672,50,21,0.6
+2023,slow only,5672,51,10,0.6
+2023,slow only,5672,52,21,0.6
+2023,slow only,5672,53,21,0.8
+2023,slow only,5672,54,10,0.7
+2023,slow only,5672,55,21,0.8
+2023,slow only,5672,56,21,0.85
+2023,slow only,5672,57,21,0.6
+2023,slow only,5672,58,21,0.5
+2023,slow only,5672,59,21,0.7
+2023,slow only,5672,60,63,0.7
+2023,slow only,5673,1,5,0.8
+2023,slow only,5673,2,42,0.9
+2023,slow only,5673,3,21,0.8
+2023,slow only,5673,4,5,0.8
+2023,slow only,5673,5,21,0.7
+2023,slow only,5673,6,21,0.6
+2023,slow only,5673,7,10,0.7
+2023,slow only,5673,8,21,0.6
+2023,slow only,5673,9,21,0.85
+2023,slow only,5673,10,21,0.7
+2023,slow only,5673,11,42,0.7
+2023,slow only,5673,12,10,0.4
+2023,slow only,5673,13,10,0.5
+2023,slow only,5673,14,42,0.7
+2023,slow only,5673,15,21,0.7
+2023,slow only,5673,16,21,0.6
+2023,slow only,5673,17,21,0.4
+2023,slow only,5673,18,42,0.5
+2023,slow only,5673,19,5,0.2
+2023,slow only,5673,20,10,0.4
+2023,slow only,5673,21,42,0.5
+2023,slow only,5673,22,126,0.95
+2023,slow only,5673,23,42,0.8
+2023,slow only,5673,24,21,0.4
+2023,slow only,5673,25,10,0.4
+2023,slow only,5673,26,63,0.7
+2023,slow only,5673,27,5,0.4
+2023,slow only,5673,28,21,0.5
+2023,slow only,5673,29,21,0.7
+2023,slow only,5673,30,5,0.6
+2023,slow only,5673,31,21,0.7
+2023,slow only,5673,32,10,0.6
+2023,slow only,5673,33,10,0.7
+2023,slow only,5673,34,10,0.6
+2023,slow only,5673,35,21,0.7
+2023,slow only,5673,36,21,0.7
+2023,slow only,5673,37,21,0.7
+2023,slow only,5673,38,21,0.5
+2023,slow only,5673,39,21,0.6
+2023,slow only,5673,40,21,0.4
+2023,slow only,5673,41,42,0.6
+2023,slow only,5673,42,10,0.5
+2023,slow only,5673,43,21,0.7
+2023,slow only,5673,44,10,0.4
+2023,slow only,5673,45,21,0.4
+2023,slow only,5673,46,63,0.8
+2023,slow only,5673,47,5,0.2
+2023,slow only,5673,48,21,0.5
+2023,slow only,5673,49,63,0.6
+2023,slow only,5673,50,21,0.6
+2023,slow only,5673,51,10,0.6
+2023,slow only,5673,52,21,0.5
+2023,slow only,5673,53,21,0.8
+2023,slow only,5673,54,21,0.7
+2023,slow only,5673,55,21,0.8
+2023,slow only,5673,56,21,0.8
+2023,slow only,5673,57,10,0.6
+2023,slow only,5673,58,21,0.5
+2023,slow only,5673,59,21,0.7
+2023,slow only,5673,60,42,0.7
+2023,slow only,5674,1,5,0.8
+2023,slow only,5674,2,42,0.95
+2023,slow only,5674,3,42,0.95
+2023,slow only,5674,4,5,0.8
+2023,slow only,5674,5,21,0.7
+2023,slow only,5674,6,42,0.6
+2023,slow only,5674,7,10,0.7
+2023,slow only,5674,8,21,0.6
+2023,slow only,5674,9,21,0.85
+2023,slow only,5674,10,21,0.7
+2023,slow only,5674,11,42,0.7
+2023,slow only,5674,12,10,0.4
+2023,slow only,5674,13,10,0.5
+2023,slow only,5674,14,42,0.6
+2023,slow only,5674,15,21,0.6
+2023,slow only,5674,16,21,0.6
+2023,slow only,5674,17,21,0.5
+2023,slow only,5674,18,42,0.4
+2023,slow only,5674,19,10,0.2
+2023,slow only,5674,20,21,0.4
+2023,slow only,5674,21,21,0.4
+2023,slow only,5674,22,63,0.7
+2023,slow only,5674,23,42,0.8
+2023,slow only,5674,24,21,0.4
+2023,slow only,5674,25,5,0.2
+2023,slow only,5674,26,42,0.5
+2023,slow only,5674,27,10,0.2
+2023,slow only,5674,28,42,0.5
+2023,slow only,5674,29,21,0.7
+2023,slow only,5674,30,5,0.6
+2023,slow only,5674,31,10,0.7
+2023,slow only,5674,32,10,0.7
+2023,slow only,5674,33,10,0.7
+2023,slow only,5674,34,10,0.7
+2023,slow only,5674,35,21,0.6
+2023,slow only,5674,36,21,0.7
+2023,slow only,5674,37,21,0.7
+2023,slow only,5674,38,21,0.5
+2023,slow only,5674,39,21,0.6
+2023,slow only,5674,40,21,0.5
+2023,slow only,5674,41,42,0.7
+2023,slow only,5674,42,10,0.6
+2023,slow only,5674,43,21,0.8
+2023,slow only,5674,44,10,0.4
+2023,slow only,5674,45,21,0.4
+2023,slow only,5674,46,63,0.8
+2023,slow only,5674,47,10,0.2
+2023,slow only,5674,48,21,0.4
+2023,slow only,5674,49,63,0.7
+2023,slow only,5674,50,21,0.6
+2023,slow only,5674,51,10,0.6
+2023,slow only,5674,52,42,0.6
+2023,slow only,5674,53,21,0.8
+2023,slow only,5674,54,10,0.7
+2023,slow only,5674,55,21,0.8
+2023,slow only,5674,56,21,0.8
+2023,slow only,5674,57,10,0.6
+2023,slow only,5674,58,21,0.5
+2023,slow only,5674,59,21,0.7
+2023,slow only,5674,60,10,0.5
+2023,slow only,5675,1,10,0.7
+2023,slow only,5675,2,42,0.9
+2023,slow only,5675,3,42,0.9
+2023,slow only,5675,4,5,0.8
+2023,slow only,5675,5,21,0.7
+2023,slow only,5675,6,21,0.5
+2023,slow only,5675,7,10,0.7
+2023,slow only,5675,8,21,0.6
+2023,slow only,5675,9,21,0.85
+2023,slow only,5675,10,21,0.7
+2023,slow only,5675,11,126,0.95
+2023,slow only,5675,12,10,0.4
+2023,slow only,5675,13,10,0.5
+2023,slow only,5675,14,42,0.6
+2023,slow only,5675,15,21,0.7
+2023,slow only,5675,16,21,0.6
+2023,slow only,5675,17,21,0.5
+2023,slow only,5675,18,42,0.4
+2023,slow only,5675,19,21,0.2
+2023,slow only,5675,20,21,0.4
+2023,slow only,5675,21,21,0.5
+2023,slow only,5675,22,63,0.8
+2023,slow only,5675,23,63,0.8
+2023,slow only,5675,24,21,0.4
+2023,slow only,5675,25,21,0.2
+2023,slow only,5675,26,63,0.5
+2023,slow only,5675,27,10,0.2
+2023,slow only,5675,28,21,0.5
+2023,slow only,5675,29,21,0.7
+2023,slow only,5675,30,10,0.6
+2023,slow only,5675,31,21,0.7
+2023,slow only,5675,32,10,0.6
+2023,slow only,5675,33,21,0.7
+2023,slow only,5675,34,10,0.6
+2023,slow only,5675,35,21,0.6
+2023,slow only,5675,36,21,0.7
+2023,slow only,5675,37,21,0.7
+2023,slow only,5675,38,21,0.5
+2023,slow only,5675,39,21,0.6
+2023,slow only,5675,40,21,0.4
+2023,slow only,5675,41,42,0.6
+2023,slow only,5675,42,10,0.6
+2023,slow only,5675,43,21,0.8
+2023,slow only,5675,44,10,0.4
+2023,slow only,5675,45,21,0.4
+2023,slow only,5675,46,42,0.7
+2023,slow only,5675,47,10,0.2
+2023,slow only,5675,48,21,0.4
+2023,slow only,5675,49,42,0.6
+2023,slow only,5675,50,21,0.6
+2023,slow only,5675,51,10,0.6
+2023,slow only,5675,52,21,0.5
+2023,slow only,5675,53,21,0.8
+2023,slow only,5675,54,10,0.7
+2023,slow only,5675,55,21,0.8
+2023,slow only,5675,56,21,0.8
+2023,slow only,5675,57,21,0.6
+2023,slow only,5675,58,21,0.5
+2023,slow only,5675,59,10,0.7
+2023,slow only,5675,60,10,0.5
+2023,slow only,5676,1,5,0.8
+2023,slow only,5676,2,42,0.95
+2023,slow only,5676,3,21,0.85
+2023,slow only,5676,4,5,0.8
+2023,slow only,5676,5,21,0.7
+2023,slow only,5676,6,42,0.6
+2023,slow only,5676,7,10,0.7
+2023,slow only,5676,8,21,0.6
+2023,slow only,5676,9,21,0.85
+2023,slow only,5676,10,21,0.7
+2023,slow only,5676,11,63,0.8
+2023,slow only,5676,12,10,0.4
+2023,slow only,5676,13,10,0.5
+2023,slow only,5676,14,63,0.7
+2023,slow only,5676,15,42,0.7
+2023,slow only,5676,16,21,0.6
+2023,slow only,5676,17,21,0.5
+2023,slow only,5676,18,63,0.5
+2023,slow only,5676,19,5,0.2
+2023,slow only,5676,20,21,0.5
+2023,slow only,5676,21,21,0.5
+2023,slow only,5676,22,63,0.7
+2023,slow only,5676,23,42,0.8
+2023,slow only,5676,24,21,0.4
+2023,slow only,5676,25,5,0.2
+2023,slow only,5676,26,42,0.5
+2023,slow only,5676,27,5,0.2
+2023,slow only,5676,28,21,0.5
+2023,slow only,5676,29,21,0.7
+2023,slow only,5676,30,5,0.6
+2023,slow only,5676,31,21,0.7
+2023,slow only,5676,32,10,0.6
+2023,slow only,5676,33,10,0.7
+2023,slow only,5676,34,10,0.6
+2023,slow only,5676,35,21,0.6
+2023,slow only,5676,36,42,0.8
+2023,slow only,5676,37,21,0.7
+2023,slow only,5676,38,21,0.5
+2023,slow only,5676,39,21,0.5
+2023,slow only,5676,40,21,0.4
+2023,slow only,5676,41,42,0.6
+2023,slow only,5676,42,10,0.6
+2023,slow only,5676,43,21,0.7
+2023,slow only,5676,44,10,0.4
+2023,slow only,5676,45,21,0.4
+2023,slow only,5676,46,63,0.7
+2023,slow only,5676,47,10,0.2
+2023,slow only,5676,48,21,0.4
+2023,slow only,5676,49,63,0.6
+2023,slow only,5676,50,21,0.6
+2023,slow only,5676,51,10,0.6
+2023,slow only,5676,52,21,0.6
+2023,slow only,5676,53,21,0.8
+2023,slow only,5676,54,21,0.7
+2023,slow only,5676,55,21,0.8
+2023,slow only,5676,56,21,0.8
+2023,slow only,5676,57,10,0.7
+2023,slow only,5676,58,21,0.5
+2023,slow only,5676,59,21,0.7
+2023,slow only,5676,60,10,0.5
+2023,slow only,5677,1,5,0.8
+2023,slow only,5677,2,42,0.9
+2023,slow only,5677,3,42,0.85
+2023,slow only,5677,4,5,0.8
+2023,slow only,5677,5,21,0.7
+2023,slow only,5677,6,42,0.6
+2023,slow only,5677,7,10,0.7
+2023,slow only,5677,8,10,0.6
+2023,slow only,5677,9,21,0.85
+2023,slow only,5677,10,21,0.7
+2023,slow only,5677,11,126,0.95
+2023,slow only,5677,12,10,0.4
+2023,slow only,5677,13,10,0.5
+2023,slow only,5677,14,42,0.7
+2023,slow only,5677,15,21,0.6
+2023,slow only,5677,16,21,0.6
+2023,slow only,5677,17,10,0.4
+2023,slow only,5677,18,63,0.7
+2023,slow only,5677,19,21,0.2
+2023,slow only,5677,20,21,0.4
+2023,slow only,5677,21,21,0.5
+2023,slow only,5677,22,126,0.95
+2023,slow only,5677,23,42,0.8
+2023,slow only,5677,24,21,0.4
+2023,slow only,5677,25,5,0.2
+2023,slow only,5677,26,42,0.5
+2023,slow only,5677,27,10,0.4
+2023,slow only,5677,28,21,0.5
+2023,slow only,5677,29,21,0.7
+2023,slow only,5677,30,5,0.6
+2023,slow only,5677,31,10,0.7
+2023,slow only,5677,32,10,0.6
+2023,slow only,5677,33,10,0.7
+2023,slow only,5677,34,10,0.6
+2023,slow only,5677,35,21,0.6
+2023,slow only,5677,36,21,0.7
+2023,slow only,5677,37,21,0.7
+2023,slow only,5677,38,21,0.6
+2023,slow only,5677,39,21,0.6
+2023,slow only,5677,40,21,0.4
+2023,slow only,5677,41,42,0.7
+2023,slow only,5677,42,10,0.6
+2023,slow only,5677,43,21,0.8
+2023,slow only,5677,44,10,0.4
+2023,slow only,5677,45,21,0.5
+2023,slow only,5677,46,63,0.7
+2023,slow only,5677,47,10,0.2
+2023,slow only,5677,48,21,0.5
+2023,slow only,5677,49,63,0.5
+2023,slow only,5677,50,21,0.6
+2023,slow only,5677,51,10,0.6
+2023,slow only,5677,52,21,0.5
+2023,slow only,5677,53,21,0.8
+2023,slow only,5677,54,10,0.7
+2023,slow only,5677,55,21,0.8
+2023,slow only,5677,56,21,0.8
+2023,slow only,5677,57,10,0.6
+2023,slow only,5677,58,42,0.6
+2023,slow only,5677,59,42,0.8
+2023,slow only,5677,60,42,0.6
+2023,slow only,5678,1,5,0.8
+2023,slow only,5678,2,42,0.95
+2023,slow only,5678,3,21,0.85
+2023,slow only,5678,4,5,0.8
+2023,slow only,5678,5,21,0.7
+2023,slow only,5678,6,42,0.6
+2023,slow only,5678,7,10,0.7
+2023,slow only,5678,8,21,0.6
+2023,slow only,5678,9,21,0.85
+2023,slow only,5678,10,21,0.7
+2023,slow only,5678,11,42,0.7
+2023,slow only,5678,12,21,0.4
+2023,slow only,5678,13,10,0.5
+2023,slow only,5678,14,63,0.7
+2023,slow only,5678,15,21,0.6
+2023,slow only,5678,16,21,0.6
+2023,slow only,5678,17,21,0.5
+2023,slow only,5678,18,63,0.5
+2023,slow only,5678,19,5,0.2
+2023,slow only,5678,20,21,0.4
+2023,slow only,5678,21,42,0.5
+2023,slow only,5678,22,63,0.7
+2023,slow only,5678,23,42,0.8
+2023,slow only,5678,24,21,0.4
+2023,slow only,5678,25,21,0.4
+2023,slow only,5678,26,42,0.5
+2023,slow only,5678,27,5,0.2
+2023,slow only,5678,28,21,0.5
+2023,slow only,5678,29,21,0.7
+2023,slow only,5678,30,10,0.7
+2023,slow only,5678,31,10,0.7
+2023,slow only,5678,32,10,0.7
+2023,slow only,5678,33,21,0.7
+2023,slow only,5678,34,10,0.6
+2023,slow only,5678,35,21,0.7
+2023,slow only,5678,36,42,0.7
+2023,slow only,5678,37,21,0.7
+2023,slow only,5678,38,21,0.6
+2023,slow only,5678,39,21,0.6
+2023,slow only,5678,40,21,0.5
+2023,slow only,5678,41,42,0.7
+2023,slow only,5678,42,10,0.6
+2023,slow only,5678,43,21,0.8
+2023,slow only,5678,44,21,0.5
+2023,slow only,5678,45,21,0.4
+2023,slow only,5678,46,42,0.7
+2023,slow only,5678,47,10,0.2
+2023,slow only,5678,48,21,0.5
+2023,slow only,5678,49,42,0.7
+2023,slow only,5678,50,21,0.6
+2023,slow only,5678,51,10,0.6
+2023,slow only,5678,52,21,0.6
+2023,slow only,5678,53,21,0.8
+2023,slow only,5678,54,10,0.7
+2023,slow only,5678,55,21,0.8
+2023,slow only,5678,56,21,0.8
+2023,slow only,5678,57,21,0.6
+2023,slow only,5678,58,21,0.5
+2023,slow only,5678,59,21,0.7
+2023,slow only,5678,60,42,0.6
+2023,slow only,5679,1,10,0.7
+2023,slow only,5679,2,42,0.95
+2023,slow only,5679,3,21,0.8
+2023,slow only,5679,4,5,0.8
+2023,slow only,5679,5,21,0.7
+2023,slow only,5679,6,42,0.6
+2023,slow only,5679,7,10,0.7
+2023,slow only,5679,8,21,0.6
+2023,slow only,5679,9,42,0.9
+2023,slow only,5679,10,21,0.7
+2023,slow only,5679,11,42,0.7
+2023,slow only,5679,12,21,0.5
+2023,slow only,5679,13,10,0.5
+2023,slow only,5679,14,42,0.6
+2023,slow only,5679,15,21,0.7
+2023,slow only,5679,16,21,0.6
+2023,slow only,5679,17,21,0.4
+2023,slow only,5679,18,42,0.4
+2023,slow only,5679,19,10,0.2
+2023,slow only,5679,20,21,0.5
+2023,slow only,5679,21,42,0.6
+2023,slow only,5679,22,63,0.7
+2023,slow only,5679,23,63,0.85
+2023,slow only,5679,24,10,0.4
+2023,slow only,5679,25,21,0.4
+2023,slow only,5679,26,42,0.5
+2023,slow only,5679,27,5,0.2
+2023,slow only,5679,28,21,0.4
+2023,slow only,5679,29,21,0.7
+2023,slow only,5679,30,5,0.6
+2023,slow only,5679,31,21,0.7
+2023,slow only,5679,32,10,0.6
+2023,slow only,5679,33,10,0.7
+2023,slow only,5679,34,10,0.6
+2023,slow only,5679,35,21,0.7
+2023,slow only,5679,36,21,0.7
+2023,slow only,5679,37,21,0.7
+2023,slow only,5679,38,21,0.5
+2023,slow only,5679,39,21,0.6
+2023,slow only,5679,40,21,0.4
+2023,slow only,5679,41,42,0.6
+2023,slow only,5679,42,10,0.6
+2023,slow only,5679,43,21,0.7
+2023,slow only,5679,44,21,0.5
+2023,slow only,5679,45,21,0.4
+2023,slow only,5679,46,63,0.8
+2023,slow only,5679,47,10,0.2
+2023,slow only,5679,48,21,0.4
+2023,slow only,5679,49,63,0.7
+2023,slow only,5679,50,21,0.6
+2023,slow only,5679,51,10,0.5
+2023,slow only,5679,52,21,0.6
+2023,slow only,5679,53,21,0.8
+2023,slow only,5679,54,10,0.7
+2023,slow only,5679,55,21,0.8
+2023,slow only,5679,56,21,0.8
+2023,slow only,5679,57,21,0.6
+2023,slow only,5679,58,21,0.5
+2023,slow only,5679,59,21,0.7
+2023,slow only,5679,60,10,0.5
+2023,both,5660,1,10,0.7
+2023,both,5660,2,42,0.95
+2023,both,5660,3,21,0.85
+2023,both,5660,4,5,0.8
+2023,both,5660,5,21,0.7
+2023,both,5660,6,42,0.6
+2023,both,5660,7,10,0.7
+2023,both,5660,8,21,0.6
+2023,both,5660,9,21,0.85
+2023,both,5660,10,21,0.7
+2023,both,5660,11,42,0.7
+2023,both,5660,12,10,0.4
+2023,both,5660,13,10,0.5
+2023,both,5660,14,42,0.6
+2023,both,5660,15,21,0.7
+2023,both,5660,16,21,0.6
+2023,both,5660,17,21,0.4
+2023,both,5660,18,63,0.4
+2023,both,5660,19,5,0.2
+2023,both,5660,20,21,0.4
+2023,both,5660,21,21,0.5
+2023,both,5660,22,126,0.95
+2023,both,5660,23,42,0.8
+2023,both,5660,24,21,0.4
+2023,both,5660,25,21,0.4
+2023,both,5660,26,42,0.5
+2023,both,5660,27,10,0.2
+2023,both,5660,28,21,0.4
+2023,both,5660,29,21,0.7
+2023,both,5660,30,5,0.6
+2023,both,5660,31,10,0.7
+2023,both,5660,32,10,0.6
+2023,both,5660,33,21,0.7
+2023,both,5660,34,21,0.6
+2023,both,5660,35,21,0.6
+2023,both,5660,36,21,0.7
+2023,both,5660,37,21,0.7
+2023,both,5660,38,21,0.5
+2023,both,5660,39,21,0.6
+2023,both,5660,40,21,0.4
+2023,both,5660,41,126,0.8
+2023,both,5660,42,10,0.6
+2023,both,5660,43,21,0.8
+2023,both,5660,44,10,0.4
+2023,both,5660,45,21,0.4
+2023,both,5660,46,63,0.8
+2023,both,5660,47,10,0.2
+2023,both,5660,48,21,0.4
+2023,both,5660,49,63,0.7
+2023,both,5660,50,21,0.6
+2023,both,5660,51,10,0.6
+2023,both,5660,52,21,0.6
+2023,both,5660,53,21,0.8
+2023,both,5660,54,10,0.7
+2023,both,5660,55,21,0.8
+2023,both,5660,56,21,0.8
+2023,both,5660,57,21,0.6
+2023,both,5660,58,21,0.5
+2023,both,5660,59,21,0.7
+2023,both,5660,60,10,0.5
+2023,both,5661,1,10,0.7
+2023,both,5661,2,42,0.95
+2023,both,5661,3,42,0.9
+2023,both,5661,4,5,0.8
+2023,both,5661,5,21,0.7
+2023,both,5661,6,42,0.6
+2023,both,5661,7,21,0.7
+2023,both,5661,8,21,0.6
+2023,both,5661,9,21,0.85
+2023,both,5661,10,21,0.7
+2023,both,5661,11,42,0.7
+2023,both,5661,12,10,0.4
+2023,both,5661,13,10,0.5
+2023,both,5661,14,63,0.7
+2023,both,5661,15,21,0.7
+2023,both,5661,16,21,0.6
+2023,both,5661,17,10,0.4
+2023,both,5661,18,42,0.4
+2023,both,5661,19,10,0.2
+2023,both,5661,20,21,0.4
+2023,both,5661,21,21,0.5
+2023,both,5661,22,126,0.95
+2023,both,5661,23,42,0.8
+2023,both,5661,24,21,0.4
+2023,both,5661,25,10,0.2
+2023,both,5661,26,42,0.5
+2023,both,5661,27,10,0.2
+2023,both,5661,28,21,0.5
+2023,both,5661,29,21,0.6
+2023,both,5661,30,10,0.7
+2023,both,5661,31,21,0.7
+2023,both,5661,32,10,0.6
+2023,both,5661,33,10,0.7
+2023,both,5661,34,10,0.6
+2023,both,5661,35,21,0.6
+2023,both,5661,36,21,0.7
+2023,both,5661,37,10,0.6
+2023,both,5661,38,21,0.6
+2023,both,5661,39,21,0.5
+2023,both,5661,40,21,0.4
+2023,both,5661,41,126,0.8
+2023,both,5661,42,10,0.6
+2023,both,5661,43,21,0.7
+2023,both,5661,44,21,0.4
+2023,both,5661,45,21,0.5
+2023,both,5661,46,63,0.8
+2023,both,5661,47,10,0.2
+2023,both,5661,48,21,0.4
+2023,both,5661,49,63,0.6
+2023,both,5661,50,21,0.6
+2023,both,5661,51,10,0.6
+2023,both,5661,52,21,0.5
+2023,both,5661,53,21,0.8
+2023,both,5661,54,21,0.7
+2023,both,5661,55,21,0.8
+2023,both,5661,56,21,0.8
+2023,both,5661,57,10,0.6
+2023,both,5661,58,21,0.5
+2023,both,5661,59,10,0.7
+2023,both,5661,60,63,0.7
+2023,both,5662,1,5,0.8
+2023,both,5662,2,42,0.95
+2023,both,5662,3,42,0.9
+2023,both,5662,4,5,0.8
+2023,both,5662,5,21,0.7
+2023,both,5662,6,42,0.6
+2023,both,5662,7,10,0.7
+2023,both,5662,8,21,0.6
+2023,both,5662,9,21,0.85
+2023,both,5662,10,21,0.7
+2023,both,5662,11,126,0.85
+2023,both,5662,12,10,0.4
+2023,both,5662,13,10,0.5
+2023,both,5662,14,42,0.6
+2023,both,5662,15,21,0.7
+2023,both,5662,16,21,0.6
+2023,both,5662,17,21,0.4
+2023,both,5662,18,63,0.4
+2023,both,5662,19,10,0.2
+2023,both,5662,20,21,0.4
+2023,both,5662,21,42,0.6
+2023,both,5662,22,126,0.95
+2023,both,5662,23,42,0.8
+2023,both,5662,24,5,0.2
+2023,both,5662,25,21,0.2
+2023,both,5662,26,42,0.4
+2023,both,5662,27,10,0.4
+2023,both,5662,28,21,0.5
+2023,both,5662,29,21,0.7
+2023,both,5662,30,10,0.6
+2023,both,5662,31,10,0.6
+2023,both,5662,32,10,0.6
+2023,both,5662,33,10,0.7
+2023,both,5662,34,10,0.6
+2023,both,5662,35,21,0.6
+2023,both,5662,36,42,0.8
+2023,both,5662,37,21,0.7
+2023,both,5662,38,21,0.5
+2023,both,5662,39,21,0.6
+2023,both,5662,40,21,0.5
+2023,both,5662,41,42,0.5
+2023,both,5662,42,10,0.6
+2023,both,5662,43,21,0.7
+2023,both,5662,44,10,0.4
+2023,both,5662,45,21,0.4
+2023,both,5662,46,63,0.8
+2023,both,5662,47,10,0.4
+2023,both,5662,48,21,0.5
+2023,both,5662,49,63,0.6
+2023,both,5662,50,21,0.6
+2023,both,5662,51,10,0.6
+2023,both,5662,52,21,0.6
+2023,both,5662,53,21,0.8
+2023,both,5662,54,10,0.7
+2023,both,5662,55,21,0.8
+2023,both,5662,56,21,0.8
+2023,both,5662,57,21,0.6
+2023,both,5662,58,10,0.5
+2023,both,5662,59,21,0.7
+2023,both,5662,60,10,0.5
+2023,both,5663,1,5,0.7
+2023,both,5663,2,42,0.95
+2023,both,5663,3,42,0.9
+2023,both,5663,4,5,0.8
+2023,both,5663,5,21,0.7
+2023,both,5663,6,42,0.6
+2023,both,5663,7,10,0.7
+2023,both,5663,8,21,0.6
+2023,both,5663,9,21,0.85
+2023,both,5663,10,21,0.8
+2023,both,5663,11,42,0.7
+2023,both,5663,12,10,0.4
+2023,both,5663,13,10,0.5
+2023,both,5663,14,42,0.6
+2023,both,5663,15,21,0.7
+2023,both,5663,16,21,0.6
+2023,both,5663,17,21,0.5
+2023,both,5663,18,42,0.2
+2023,both,5663,19,10,0.2
+2023,both,5663,20,21,0.4
+2023,both,5663,21,10,0.4
+2023,both,5663,22,63,0.8
+2023,both,5663,23,42,0.8
+2023,both,5663,24,21,0.4
+2023,both,5663,25,21,0.2
+2023,both,5663,26,42,0.4
+2023,both,5663,27,5,0.4
+2023,both,5663,28,21,0.4
+2023,both,5663,29,21,0.7
+2023,both,5663,30,5,0.6
+2023,both,5663,31,10,0.7
+2023,both,5663,32,21,0.7
+2023,both,5663,33,10,0.7
+2023,both,5663,34,10,0.6
+2023,both,5663,35,21,0.7
+2023,both,5663,36,21,0.7
+2023,both,5663,37,21,0.7
+2023,both,5663,38,21,0.6
+2023,both,5663,39,21,0.6
+2023,both,5663,40,21,0.4
+2023,both,5663,41,42,0.5
+2023,both,5663,42,10,0.6
+2023,both,5663,43,21,0.8
+2023,both,5663,44,10,0.4
+2023,both,5663,45,21,0.5
+2023,both,5663,46,42,0.7
+2023,both,5663,47,10,0.2
+2023,both,5663,48,21,0.4
+2023,both,5663,49,63,0.7
+2023,both,5663,50,21,0.7
+2023,both,5663,51,10,0.5
+2023,both,5663,52,21,0.6
+2023,both,5663,53,21,0.8
+2023,both,5663,54,10,0.7
+2023,both,5663,55,21,0.8
+2023,both,5663,56,21,0.8
+2023,both,5663,57,21,0.6
+2023,both,5663,58,21,0.5
+2023,both,5663,59,21,0.7
+2023,both,5663,60,10,0.5
+2023,both,5664,1,5,0.8
+2023,both,5664,2,42,0.95
+2023,both,5664,3,21,0.8
+2023,both,5664,4,5,0.8
+2023,both,5664,5,21,0.7
+2023,both,5664,6,42,0.6
+2023,both,5664,7,10,0.7
+2023,both,5664,8,21,0.6
+2023,both,5664,9,42,0.9
+2023,both,5664,10,21,0.7
+2023,both,5664,11,42,0.7
+2023,both,5664,12,10,0.4
+2023,both,5664,13,10,0.5
+2023,both,5664,14,42,0.7
+2023,both,5664,15,42,0.7
+2023,both,5664,16,21,0.6
+2023,both,5664,17,21,0.4
+2023,both,5664,18,10,0.2
+2023,both,5664,19,10,0.2
+2023,both,5664,20,21,0.4
+2023,both,5664,21,21,0.5
+2023,both,5664,22,63,0.7
+2023,both,5664,23,42,0.8
+2023,both,5664,24,5,0.2
+2023,both,5664,25,10,0.4
+2023,both,5664,26,42,0.4
+2023,both,5664,27,5,0.2
+2023,both,5664,28,21,0.4
+2023,both,5664,29,21,0.7
+2023,both,5664,30,10,0.6
+2023,both,5664,31,10,0.7
+2023,both,5664,32,10,0.6
+2023,both,5664,33,10,0.7
+2023,both,5664,34,10,0.7
+2023,both,5664,35,21,0.6
+2023,both,5664,36,42,0.8
+2023,both,5664,37,21,0.7
+2023,both,5664,38,21,0.5
+2023,both,5664,39,21,0.5
+2023,both,5664,40,21,0.4
+2023,both,5664,41,42,0.6
+2023,both,5664,42,10,0.6
+2023,both,5664,43,21,0.8
+2023,both,5664,44,10,0.4
+2023,both,5664,45,10,0.4
+2023,both,5664,46,42,0.7
+2023,both,5664,47,10,0.2
+2023,both,5664,48,21,0.5
+2023,both,5664,49,63,0.6
+2023,both,5664,50,21,0.6
+2023,both,5664,51,10,0.6
+2023,both,5664,52,21,0.6
+2023,both,5664,53,21,0.8
+2023,both,5664,54,10,0.7
+2023,both,5664,55,21,0.8
+2023,both,5664,56,21,0.8
+2023,both,5664,57,21,0.6
+2023,both,5664,58,21,0.5
+2023,both,5664,59,21,0.8
+2023,both,5664,60,10,0.6
+2023,both,5665,1,10,0.7
+2023,both,5665,2,42,0.95
+2023,both,5665,3,42,0.9
+2023,both,5665,4,5,0.8
+2023,both,5665,5,21,0.7
+2023,both,5665,6,21,0.5
+2023,both,5665,7,10,0.7
+2023,both,5665,8,21,0.6
+2023,both,5665,9,21,0.85
+2023,both,5665,10,21,0.7
+2023,both,5665,11,42,0.7
+2023,both,5665,12,10,0.4
+2023,both,5665,13,10,0.5
+2023,both,5665,14,42,0.6
+2023,both,5665,15,21,0.6
+2023,both,5665,16,21,0.6
+2023,both,5665,17,21,0.4
+2023,both,5665,18,63,0.4
+2023,both,5665,19,10,0.2
+2023,both,5665,20,21,0.4
+2023,both,5665,21,21,0.5
+2023,both,5665,22,63,0.8
+2023,both,5665,23,42,0.8
+2023,both,5665,24,21,0.2
+2023,both,5665,25,5,0.2
+2023,both,5665,26,63,0.5
+2023,both,5665,27,10,0.2
+2023,both,5665,28,21,0.5
+2023,both,5665,29,21,0.7
+2023,both,5665,30,5,0.6
+2023,both,5665,31,21,0.7
+2023,both,5665,32,10,0.6
+2023,both,5665,33,10,0.7
+2023,both,5665,34,21,0.6
+2023,both,5665,35,21,0.6
+2023,both,5665,36,21,0.7
+2023,both,5665,37,21,0.7
+2023,both,5665,38,21,0.5
+2023,both,5665,39,21,0.6
+2023,both,5665,40,42,0.5
+2023,both,5665,41,42,0.6
+2023,both,5665,42,10,0.6
+2023,both,5665,43,21,0.8
+2023,both,5665,44,10,0.4
+2023,both,5665,45,21,0.4
+2023,both,5665,46,126,0.95
+2023,both,5665,47,5,0.2
+2023,both,5665,48,21,0.4
+2023,both,5665,49,63,0.7
+2023,both,5665,50,21,0.6
+2023,both,5665,51,10,0.6
+2023,both,5665,52,21,0.6
+2023,both,5665,53,42,0.8
+2023,both,5665,54,10,0.7
+2023,both,5665,55,21,0.8
+2023,both,5665,56,21,0.8
+2023,both,5665,57,21,0.7
+2023,both,5665,58,21,0.5
+2023,both,5665,59,21,0.8
+2023,both,5665,60,10,0.5
+2023,both,5666,1,10,0.7
+2023,both,5666,2,42,0.95
+2023,both,5666,3,21,0.8
+2023,both,5666,4,5,0.8
+2023,both,5666,5,21,0.7
+2023,both,5666,6,42,0.6
+2023,both,5666,7,10,0.7
+2023,both,5666,8,10,0.5
+2023,both,5666,9,21,0.85
+2023,both,5666,10,21,0.7
+2023,both,5666,11,63,0.7
+2023,both,5666,12,10,0.4
+2023,both,5666,13,10,0.5
+2023,both,5666,14,42,0.6
+2023,both,5666,15,42,0.7
+2023,both,5666,16,21,0.6
+2023,both,5666,17,21,0.4
+2023,both,5666,18,42,0.4
+2023,both,5666,19,10,0.2
+2023,both,5666,20,21,0.5
+2023,both,5666,21,21,0.4
+2023,both,5666,22,63,0.7
+2023,both,5666,23,63,0.85
+2023,both,5666,24,10,0.2
+2023,both,5666,25,5,0.2
+2023,both,5666,26,42,0.4
+2023,both,5666,27,5,0.2
+2023,both,5666,28,21,0.5
+2023,both,5666,29,21,0.7
+2023,both,5666,30,10,0.7
+2023,both,5666,31,10,0.7
+2023,both,5666,32,10,0.6
+2023,both,5666,33,10,0.7
+2023,both,5666,34,10,0.6
+2023,both,5666,35,21,0.6
+2023,both,5666,36,21,0.7
+2023,both,5666,37,21,0.7
+2023,both,5666,38,21,0.5
+2023,both,5666,39,21,0.6
+2023,both,5666,40,21,0.4
+2023,both,5666,41,63,0.6
+2023,both,5666,42,10,0.6
+2023,both,5666,43,21,0.7
+2023,both,5666,44,10,0.4
+2023,both,5666,45,21,0.4
+2023,both,5666,46,63,0.7
+2023,both,5666,47,10,0.2
+2023,both,5666,48,21,0.4
+2023,both,5666,49,63,0.7
+2023,both,5666,50,21,0.6
+2023,both,5666,51,10,0.6
+2023,both,5666,52,21,0.6
+2023,both,5666,53,21,0.8
+2023,both,5666,54,21,0.7
+2023,both,5666,55,21,0.8
+2023,both,5666,56,21,0.8
+2023,both,5666,57,10,0.6
+2023,both,5666,58,21,0.5
+2023,both,5666,59,21,0.7
+2023,both,5666,60,63,0.7
+2023,both,5667,1,5,0.7
+2023,both,5667,2,42,0.95
+2023,both,5667,3,21,0.8
+2023,both,5667,4,10,0.7
+2023,both,5667,5,21,0.7
+2023,both,5667,6,42,0.7
+2023,both,5667,7,10,0.7
+2023,both,5667,8,21,0.6
+2023,both,5667,9,21,0.85
+2023,both,5667,10,21,0.7
+2023,both,5667,11,42,0.7
+2023,both,5667,12,10,0.4
+2023,both,5667,13,10,0.5
+2023,both,5667,14,42,0.6
+2023,both,5667,15,21,0.7
+2023,both,5667,16,21,0.6
+2023,both,5667,17,21,0.4
+2023,both,5667,18,42,0.4
+2023,both,5667,19,10,0.2
+2023,both,5667,20,42,0.5
+2023,both,5667,21,21,0.4
+2023,both,5667,22,126,0.95
+2023,both,5667,23,42,0.8
+2023,both,5667,24,10,0.2
+2023,both,5667,25,21,0.4
+2023,both,5667,26,21,0.4
+2023,both,5667,27,5,0.2
+2023,both,5667,28,21,0.5
+2023,both,5667,29,21,0.7
+2023,both,5667,30,10,0.6
+2023,both,5667,31,10,0.6
+2023,both,5667,32,10,0.6
+2023,both,5667,33,21,0.7
+2023,both,5667,34,10,0.6
+2023,both,5667,35,21,0.6
+2023,both,5667,36,21,0.7
+2023,both,5667,37,21,0.7
+2023,both,5667,38,21,0.5
+2023,both,5667,39,21,0.6
+2023,both,5667,40,21,0.4
+2023,both,5667,41,63,0.7
+2023,both,5667,42,10,0.6
+2023,both,5667,43,21,0.8
+2023,both,5667,44,10,0.4
+2023,both,5667,45,21,0.4
+2023,both,5667,46,63,0.8
+2023,both,5667,47,10,0.2
+2023,both,5667,48,21,0.4
+2023,both,5667,49,63,0.7
+2023,both,5667,50,21,0.6
+2023,both,5667,51,10,0.6
+2023,both,5667,52,10,0.4
+2023,both,5667,53,21,0.8
+2023,both,5667,54,21,0.7
+2023,both,5667,55,21,0.8
+2023,both,5667,56,21,0.8
+2023,both,5667,57,21,0.6
+2023,both,5667,58,21,0.6
+2023,both,5667,59,21,0.8
+2023,both,5667,60,10,0.5
+2023,both,5668,1,10,0.7
+2023,both,5668,2,42,0.95
+2023,both,5668,3,21,0.85
+2023,both,5668,4,5,0.8
+2023,both,5668,5,21,0.7
+2023,both,5668,6,42,0.7
+2023,both,5668,7,10,0.7
+2023,both,5668,8,21,0.6
+2023,both,5668,9,21,0.85
+2023,both,5668,10,21,0.7
+2023,both,5668,11,126,0.95
+2023,both,5668,12,10,0.4
+2023,both,5668,13,10,0.5
+2023,both,5668,14,63,0.7
+2023,both,5668,15,21,0.7
+2023,both,5668,16,21,0.6
+2023,both,5668,17,21,0.5
+2023,both,5668,18,42,0.4
+2023,both,5668,19,21,0.2
+2023,both,5668,20,21,0.4
+2023,both,5668,21,21,0.5
+2023,both,5668,22,126,0.95
+2023,both,5668,23,42,0.8
+2023,both,5668,24,21,0.5
+2023,both,5668,25,10,0.4
+2023,both,5668,26,63,0.6
+2023,both,5668,27,5,0.2
+2023,both,5668,28,21,0.5
+2023,both,5668,29,21,0.7
+2023,both,5668,30,5,0.6
+2023,both,5668,31,10,0.7
+2023,both,5668,32,10,0.6
+2023,both,5668,33,10,0.7
+2023,both,5668,34,10,0.6
+2023,both,5668,35,21,0.6
+2023,both,5668,36,21,0.7
+2023,both,5668,37,21,0.7
+2023,both,5668,38,21,0.6
+2023,both,5668,39,21,0.6
+2023,both,5668,40,21,0.4
+2023,both,5668,41,63,0.7
+2023,both,5668,42,10,0.6
+2023,both,5668,43,21,0.7
+2023,both,5668,44,10,0.4
+2023,both,5668,45,21,0.4
+2023,both,5668,46,42,0.7
+2023,both,5668,47,5,0.2
+2023,both,5668,48,21,0.4
+2023,both,5668,49,42,0.6
+2023,both,5668,50,21,0.6
+2023,both,5668,51,10,0.6
+2023,both,5668,52,21,0.6
+2023,both,5668,53,42,0.85
+2023,both,5668,54,10,0.7
+2023,both,5668,55,21,0.8
+2023,both,5668,56,21,0.85
+2023,both,5668,57,10,0.6
+2023,both,5668,58,21,0.5
+2023,both,5668,59,21,0.8
+2023,both,5668,60,10,0.5
+2023,both,5669,1,5,0.8
+2023,both,5669,2,42,0.95
+2023,both,5669,3,42,0.9
+2023,both,5669,4,5,0.8
+2023,both,5669,5,21,0.7
+2023,both,5669,6,42,0.6
+2023,both,5669,7,10,0.7
+2023,both,5669,8,21,0.6
+2023,both,5669,9,21,0.85
+2023,both,5669,10,21,0.7
+2023,both,5669,11,126,0.9
+2023,both,5669,12,10,0.4
+2023,both,5669,13,10,0.5
+2023,both,5669,14,42,0.6
+2023,both,5669,15,21,0.7
+2023,both,5669,16,21,0.6
+2023,both,5669,17,21,0.5
+2023,both,5669,18,63,0.4
+2023,both,5669,19,5,0.2
+2023,both,5669,20,21,0.4
+2023,both,5669,21,21,0.5
+2023,both,5669,22,63,0.7
+2023,both,5669,23,42,0.8
+2023,both,5669,24,21,0.4
+2023,both,5669,25,21,0.4
+2023,both,5669,26,42,0.4
+2023,both,5669,27,10,0.4
+2023,both,5669,28,21,0.5
+2023,both,5669,29,21,0.7
+2023,both,5669,30,10,0.7
+2023,both,5669,31,10,0.7
+2023,both,5669,32,10,0.6
+2023,both,5669,33,21,0.7
+2023,both,5669,34,10,0.6
+2023,both,5669,35,21,0.6
+2023,both,5669,36,21,0.7
+2023,both,5669,37,21,0.7
+2023,both,5669,38,21,0.5
+2023,both,5669,39,21,0.6
+2023,both,5669,40,21,0.5
+2023,both,5669,41,42,0.6
+2023,both,5669,42,21,0.6
+2023,both,5669,43,21,0.8
+2023,both,5669,44,10,0.4
+2023,both,5669,45,21,0.4
+2023,both,5669,46,126,0.95
+2023,both,5669,47,10,0.2
+2023,both,5669,48,21,0.5
+2023,both,5669,49,63,0.7
+2023,both,5669,50,21,0.6
+2023,both,5669,51,10,0.6
+2023,both,5669,52,21,0.6
+2023,both,5669,53,21,0.8
+2023,both,5669,54,10,0.7
+2023,both,5669,55,21,0.8
+2023,both,5669,56,21,0.8
+2023,both,5669,57,21,0.6
+2023,both,5669,58,21,0.5
+2023,both,5669,59,21,0.8
+2023,both,5669,60,10,0.5
+2023,both,5670,1,5,0.8
+2023,both,5670,2,42,0.95
+2023,both,5670,3,42,0.85
+2023,both,5670,4,5,0.8
+2023,both,5670,5,21,0.7
+2023,both,5670,6,42,0.7
+2023,both,5670,7,10,0.7
+2023,both,5670,8,21,0.6
+2023,both,5670,9,21,0.85
+2023,both,5670,10,21,0.7
+2023,both,5670,11,42,0.7
+2023,both,5670,12,10,0.2
+2023,both,5670,13,10,0.5
+2023,both,5670,14,63,0.7
+2023,both,5670,15,21,0.7
+2023,both,5670,16,21,0.6
+2023,both,5670,17,21,0.4
+2023,both,5670,18,63,0.4
+2023,both,5670,19,21,0.2
+2023,both,5670,20,21,0.5
+2023,both,5670,21,42,0.5
+2023,both,5670,22,63,0.8
+2023,both,5670,23,42,0.8
+2023,both,5670,24,21,0.4
+2023,both,5670,25,21,0.4
+2023,both,5670,26,42,0.5
+2023,both,5670,27,10,0.2
+2023,both,5670,28,21,0.5
+2023,both,5670,29,21,0.7
+2023,both,5670,30,10,0.6
+2023,both,5670,31,21,0.7
+2023,both,5670,32,10,0.6
+2023,both,5670,33,21,0.7
+2023,both,5670,34,10,0.6
+2023,both,5670,35,21,0.6
+2023,both,5670,36,21,0.8
+2023,both,5670,37,21,0.7
+2023,both,5670,38,21,0.5
+2023,both,5670,39,21,0.6
+2023,both,5670,40,21,0.4
+2023,both,5670,41,42,0.6
+2023,both,5670,42,21,0.6
+2023,both,5670,43,21,0.8
+2023,both,5670,44,5,0.2
+2023,both,5670,45,10,0.2
+2023,both,5670,46,42,0.7
+2023,both,5670,47,10,0.2
+2023,both,5670,48,21,0.4
+2023,both,5670,49,63,0.7
+2023,both,5670,50,21,0.6
+2023,both,5670,51,10,0.6
+2023,both,5670,52,21,0.6
+2023,both,5670,53,21,0.8
+2023,both,5670,54,10,0.7
+2023,both,5670,55,21,0.8
+2023,both,5670,56,21,0.8
+2023,both,5670,57,21,0.6
+2023,both,5670,58,21,0.6
+2023,both,5670,59,21,0.7
+2023,both,5670,60,10,0.5
+2023,both,5671,1,10,0.7
+2023,both,5671,2,42,0.95
+2023,both,5671,3,42,0.9
+2023,both,5671,4,5,0.8
+2023,both,5671,5,21,0.7
+2023,both,5671,6,42,0.6
+2023,both,5671,7,10,0.7
+2023,both,5671,8,21,0.6
+2023,both,5671,9,21,0.85
+2023,both,5671,10,21,0.7
+2023,both,5671,11,63,0.7
+2023,both,5671,12,10,0.4
+2023,both,5671,13,10,0.5
+2023,both,5671,14,42,0.6
+2023,both,5671,15,21,0.6
+2023,both,5671,16,21,0.6
+2023,both,5671,17,21,0.5
+2023,both,5671,18,42,0.5
+2023,both,5671,19,5,0.2
+2023,both,5671,20,42,0.5
+2023,both,5671,21,42,0.6
+2023,both,5671,22,63,0.7
+2023,both,5671,23,63,0.85
+2023,both,5671,24,21,0.4
+2023,both,5671,25,5,0.2
+2023,both,5671,26,42,0.5
+2023,both,5671,27,5,0.2
+2023,both,5671,28,21,0.5
+2023,both,5671,29,21,0.7
+2023,both,5671,30,10,0.7
+2023,both,5671,31,10,0.7
+2023,both,5671,32,10,0.6
+2023,both,5671,33,10,0.7
+2023,both,5671,34,10,0.6
+2023,both,5671,35,21,0.6
+2023,both,5671,36,21,0.7
+2023,both,5671,37,21,0.7
+2023,both,5671,38,21,0.5
+2023,both,5671,39,21,0.6
+2023,both,5671,40,21,0.4
+2023,both,5671,41,42,0.7
+2023,both,5671,42,10,0.6
+2023,both,5671,43,21,0.7
+2023,both,5671,44,21,0.4
+2023,both,5671,45,21,0.4
+2023,both,5671,46,42,0.7
+2023,both,5671,47,10,0.2
+2023,both,5671,48,21,0.5
+2023,both,5671,49,63,0.7
+2023,both,5671,50,21,0.6
+2023,both,5671,51,10,0.6
+2023,both,5671,52,21,0.6
+2023,both,5671,53,21,0.8
+2023,both,5671,54,10,0.7
+2023,both,5671,55,21,0.8
+2023,both,5671,56,21,0.8
+2023,both,5671,57,21,0.7
+2023,both,5671,58,21,0.5
+2023,both,5671,59,21,0.7
+2023,both,5671,60,10,0.5
+2023,both,5672,1,10,0.7
+2023,both,5672,2,42,0.9
+2023,both,5672,3,42,0.85
+2023,both,5672,4,5,0.8
+2023,both,5672,5,21,0.7
+2023,both,5672,6,42,0.6
+2023,both,5672,7,10,0.7
+2023,both,5672,8,21,0.6
+2023,both,5672,9,21,0.85
+2023,both,5672,10,21,0.7
+2023,both,5672,11,126,0.9
+2023,both,5672,12,10,0.5
+2023,both,5672,13,10,0.5
+2023,both,5672,14,42,0.7
+2023,both,5672,15,21,0.7
+2023,both,5672,16,21,0.6
+2023,both,5672,17,21,0.5
+2023,both,5672,18,63,0.4
+2023,both,5672,19,10,0.2
+2023,both,5672,20,21,0.4
+2023,both,5672,21,42,0.5
+2023,both,5672,22,126,0.9
+2023,both,5672,23,42,0.8
+2023,both,5672,24,5,0.2
+2023,both,5672,25,21,0.2
+2023,both,5672,26,63,0.5
+2023,both,5672,27,10,0.4
+2023,both,5672,28,21,0.5
+2023,both,5672,29,21,0.7
+2023,both,5672,30,10,0.6
+2023,both,5672,31,10,0.7
+2023,both,5672,32,10,0.6
+2023,both,5672,33,21,0.7
+2023,both,5672,34,10,0.6
+2023,both,5672,35,21,0.6
+2023,both,5672,36,21,0.7
+2023,both,5672,37,21,0.7
+2023,both,5672,38,21,0.5
+2023,both,5672,39,21,0.6
+2023,both,5672,40,21,0.4
+2023,both,5672,41,42,0.6
+2023,both,5672,42,10,0.6
+2023,both,5672,43,21,0.7
+2023,both,5672,44,21,0.5
+2023,both,5672,45,21,0.4
+2023,both,5672,46,63,0.85
+2023,both,5672,47,5,0.2
+2023,both,5672,48,21,0.5
+2023,both,5672,49,63,0.7
+2023,both,5672,50,21,0.6
+2023,both,5672,51,10,0.6
+2023,both,5672,52,21,0.5
+2023,both,5672,53,21,0.8
+2023,both,5672,54,10,0.7
+2023,both,5672,55,21,0.8
+2023,both,5672,56,21,0.8
+2023,both,5672,57,21,0.6
+2023,both,5672,58,21,0.5
+2023,both,5672,59,21,0.7
+2023,both,5672,60,126,0.95
+2023,both,5673,1,5,0.8
+2023,both,5673,2,42,0.9
+2023,both,5673,3,21,0.85
+2023,both,5673,4,5,0.8
+2023,both,5673,5,21,0.7
+2023,both,5673,6,42,0.6
+2023,both,5673,7,10,0.7
+2023,both,5673,8,10,0.5
+2023,both,5673,9,42,0.9
+2023,both,5673,10,21,0.7
+2023,both,5673,11,126,0.9
+2023,both,5673,12,10,0.4
+2023,both,5673,13,10,0.5
+2023,both,5673,14,42,0.6
+2023,both,5673,15,21,0.6
+2023,both,5673,16,21,0.6
+2023,both,5673,17,21,0.5
+2023,both,5673,18,42,0.5
+2023,both,5673,19,10,0.2
+2023,both,5673,20,21,0.4
+2023,both,5673,21,21,0.5
+2023,both,5673,22,126,0.95
+2023,both,5673,23,42,0.8
+2023,both,5673,24,126,0.2
+2023,both,5673,25,21,0.4
+2023,both,5673,26,42,0.4
+2023,both,5673,27,5,0.2
+2023,both,5673,28,21,0.5
+2023,both,5673,29,21,0.7
+2023,both,5673,30,10,0.6
+2023,both,5673,31,10,0.7
+2023,both,5673,32,10,0.6
+2023,both,5673,33,21,0.7
+2023,both,5673,34,21,0.6
+2023,both,5673,35,21,0.6
+2023,both,5673,36,21,0.7
+2023,both,5673,37,21,0.7
+2023,both,5673,38,21,0.5
+2023,both,5673,39,21,0.6
+2023,both,5673,40,21,0.5
+2023,both,5673,41,42,0.6
+2023,both,5673,42,10,0.6
+2023,both,5673,43,21,0.8
+2023,both,5673,44,10,0.4
+2023,both,5673,45,21,0.4
+2023,both,5673,46,42,0.7
+2023,both,5673,47,10,0.2
+2023,both,5673,48,21,0.4
+2023,both,5673,49,63,0.7
+2023,both,5673,50,21,0.6
+2023,both,5673,51,10,0.6
+2023,both,5673,52,21,0.6
+2023,both,5673,53,21,0.8
+2023,both,5673,54,10,0.7
+2023,both,5673,55,21,0.8
+2023,both,5673,56,21,0.8
+2023,both,5673,57,10,0.6
+2023,both,5673,58,21,0.6
+2023,both,5673,59,21,0.7
+2023,both,5673,60,10,0.5
+2023,both,5674,1,5,0.8
+2023,both,5674,2,42,0.95
+2023,both,5674,3,42,0.9
+2023,both,5674,4,5,0.8
+2023,both,5674,5,21,0.7
+2023,both,5674,6,21,0.6
+2023,both,5674,7,21,0.7
+2023,both,5674,8,21,0.6
+2023,both,5674,9,21,0.85
+2023,both,5674,10,21,0.7
+2023,both,5674,11,126,0.95
+2023,both,5674,12,10,0.4
+2023,both,5674,13,10,0.5
+2023,both,5674,14,42,0.6
+2023,both,5674,15,21,0.7
+2023,both,5674,16,21,0.6
+2023,both,5674,17,21,0.5
+2023,both,5674,18,10,0.2
+2023,both,5674,19,10,0.2
+2023,both,5674,20,21,0.4
+2023,both,5674,21,42,0.5
+2023,both,5674,22,42,0.6
+2023,both,5674,23,42,0.7
+2023,both,5674,24,21,0.4
+2023,both,5674,25,10,0.4
+2023,both,5674,26,42,0.5
+2023,both,5674,27,5,0.2
+2023,both,5674,28,21,0.4
+2023,both,5674,29,21,0.7
+2023,both,5674,30,5,0.6
+2023,both,5674,31,10,0.7
+2023,both,5674,32,10,0.6
+2023,both,5674,33,10,0.7
+2023,both,5674,34,10,0.6
+2023,both,5674,35,21,0.6
+2023,both,5674,36,21,0.7
+2023,both,5674,37,21,0.7
+2023,both,5674,38,21,0.5
+2023,both,5674,39,21,0.6
+2023,both,5674,40,21,0.5
+2023,both,5674,41,42,0.5
+2023,both,5674,42,21,0.6
+2023,both,5674,43,21,0.8
+2023,both,5674,44,10,0.2
+2023,both,5674,45,21,0.4
+2023,both,5674,46,42,0.7
+2023,both,5674,47,10,0.2
+2023,both,5674,48,21,0.5
+2023,both,5674,49,63,0.7
+2023,both,5674,50,21,0.6
+2023,both,5674,51,10,0.6
+2023,both,5674,52,21,0.6
+2023,both,5674,53,21,0.8
+2023,both,5674,54,10,0.7
+2023,both,5674,55,21,0.8
+2023,both,5674,56,21,0.8
+2023,both,5674,57,21,0.7
+2023,both,5674,58,21,0.5
+2023,both,5674,59,21,0.7
+2023,both,5674,60,21,0.6
+2023,both,5675,1,10,0.7
+2023,both,5675,2,42,0.95
+2023,both,5675,3,21,0.8
+2023,both,5675,4,5,0.8
+2023,both,5675,5,21,0.7
+2023,both,5675,6,42,0.6
+2023,both,5675,7,10,0.7
+2023,both,5675,8,21,0.6
+2023,both,5675,9,21,0.85
+2023,both,5675,10,21,0.7
+2023,both,5675,11,126,0.95
+2023,both,5675,12,10,0.4
+2023,both,5675,13,10,0.5
+2023,both,5675,14,42,0.6
+2023,both,5675,15,21,0.6
+2023,both,5675,16,21,0.6
+2023,both,5675,17,21,0.5
+2023,both,5675,18,42,0.5
+2023,both,5675,19,10,0.2
+2023,both,5675,20,21,0.5
+2023,both,5675,21,21,0.5
+2023,both,5675,22,126,0.95
+2023,both,5675,23,63,0.85
+2023,both,5675,24,21,0.4
+2023,both,5675,25,21,0.4
+2023,both,5675,26,42,0.5
+2023,both,5675,27,5,0.2
+2023,both,5675,28,21,0.5
+2023,both,5675,29,21,0.7
+2023,both,5675,30,10,0.7
+2023,both,5675,31,21,0.7
+2023,both,5675,32,10,0.6
+2023,both,5675,33,21,0.7
+2023,both,5675,34,10,0.6
+2023,both,5675,35,21,0.6
+2023,both,5675,36,21,0.7
+2023,both,5675,37,21,0.7
+2023,both,5675,38,21,0.5
+2023,both,5675,39,21,0.6
+2023,both,5675,40,21,0.4
+2023,both,5675,41,42,0.6
+2023,both,5675,42,21,0.6
+2023,both,5675,43,21,0.8
+2023,both,5675,44,10,0.4
+2023,both,5675,45,10,0.2
+2023,both,5675,46,63,0.7
+2023,both,5675,47,10,0.2
+2023,both,5675,48,21,0.4
+2023,both,5675,49,42,0.6
+2023,both,5675,50,21,0.6
+2023,both,5675,51,10,0.6
+2023,both,5675,52,21,0.6
+2023,both,5675,53,21,0.8
+2023,both,5675,54,21,0.7
+2023,both,5675,55,21,0.8
+2023,both,5675,56,21,0.8
+2023,both,5675,57,10,0.6
+2023,both,5675,58,21,0.5
+2023,both,5675,59,21,0.8
+2023,both,5675,60,63,0.8
+2023,both,5676,1,10,0.7
+2023,both,5676,2,42,0.9
+2023,both,5676,3,42,0.9
+2023,both,5676,4,5,0.8
+2023,both,5676,5,21,0.7
+2023,both,5676,6,42,0.6
+2023,both,5676,7,10,0.7
+2023,both,5676,8,21,0.6
+2023,both,5676,9,21,0.85
+2023,both,5676,10,21,0.7
+2023,both,5676,11,126,0.95
+2023,both,5676,12,10,0.4
+2023,both,5676,13,10,0.5
+2023,both,5676,14,63,0.7
+2023,both,5676,15,21,0.7
+2023,both,5676,16,21,0.6
+2023,both,5676,17,21,0.5
+2023,both,5676,18,63,0.5
+2023,both,5676,19,10,0.2
+2023,both,5676,20,21,0.4
+2023,both,5676,21,21,0.4
+2023,both,5676,22,63,0.7
+2023,both,5676,23,42,0.8
+2023,both,5676,24,21,0.5
+2023,both,5676,25,21,0.4
+2023,both,5676,26,42,0.4
+2023,both,5676,27,10,0.2
+2023,both,5676,28,21,0.5
+2023,both,5676,29,21,0.7
+2023,both,5676,30,10,0.7
+2023,both,5676,31,10,0.7
+2023,both,5676,32,10,0.6
+2023,both,5676,33,10,0.7
+2023,both,5676,34,10,0.6
+2023,both,5676,35,21,0.6
+2023,both,5676,36,21,0.7
+2023,both,5676,37,21,0.7
+2023,both,5676,38,21,0.5
+2023,both,5676,39,21,0.5
+2023,both,5676,40,21,0.4
+2023,both,5676,41,126,0.9
+2023,both,5676,42,10,0.6
+2023,both,5676,43,21,0.8
+2023,both,5676,44,10,0.4
+2023,both,5676,45,21,0.5
+2023,both,5676,46,126,0.95
+2023,both,5676,47,10,0.2
+2023,both,5676,48,21,0.5
+2023,both,5676,49,42,0.6
+2023,both,5676,50,21,0.6
+2023,both,5676,51,10,0.6
+2023,both,5676,52,21,0.6
+2023,both,5676,53,21,0.8
+2023,both,5676,54,10,0.7
+2023,both,5676,55,21,0.8
+2023,both,5676,56,21,0.8
+2023,both,5676,57,10,0.6
+2023,both,5676,58,21,0.6
+2023,both,5676,59,21,0.7
+2023,both,5676,60,10,0.6
+2023,both,5677,1,5,0.8
+2023,both,5677,2,42,0.9
+2023,both,5677,3,21,0.8
+2023,both,5677,4,5,0.8
+2023,both,5677,5,21,0.7
+2023,both,5677,6,42,0.7
+2023,both,5677,7,10,0.7
+2023,both,5677,8,21,0.6
+2023,both,5677,9,21,0.8
+2023,both,5677,10,21,0.7
+2023,both,5677,11,42,0.7
+2023,both,5677,12,10,0.2
+2023,both,5677,13,10,0.5
+2023,both,5677,14,63,0.7
+2023,both,5677,15,21,0.6
+2023,both,5677,16,21,0.6
+2023,both,5677,17,10,0.4
+2023,both,5677,18,10,0.2
+2023,both,5677,19,10,0.2
+2023,both,5677,20,21,0.4
+2023,both,5677,21,42,0.5
+2023,both,5677,22,126,0.95
+2023,both,5677,23,42,0.8
+2023,both,5677,24,21,0.5
+2023,both,5677,25,21,0.4
+2023,both,5677,26,42,0.5
+2023,both,5677,27,5,0.2
+2023,both,5677,28,21,0.4
+2023,both,5677,29,21,0.7
+2023,both,5677,30,5,0.6
+2023,both,5677,31,10,0.7
+2023,both,5677,32,10,0.6
+2023,both,5677,33,21,0.7
+2023,both,5677,34,10,0.6
+2023,both,5677,35,21,0.6
+2023,both,5677,36,42,0.8
+2023,both,5677,37,21,0.7
+2023,both,5677,38,21,0.5
+2023,both,5677,39,21,0.6
+2023,both,5677,40,21,0.4
+2023,both,5677,41,42,0.6
+2023,both,5677,42,21,0.6
+2023,both,5677,43,21,0.8
+2023,both,5677,44,10,0.4
+2023,both,5677,45,21,0.4
+2023,both,5677,46,42,0.7
+2023,both,5677,47,10,0.2
+2023,both,5677,48,21,0.4
+2023,both,5677,49,63,0.6
+2023,both,5677,50,21,0.6
+2023,both,5677,51,10,0.6
+2023,both,5677,52,42,0.6
+2023,both,5677,53,21,0.8
+2023,both,5677,54,10,0.7
+2023,both,5677,55,21,0.8
+2023,both,5677,56,21,0.8
+2023,both,5677,57,10,0.6
+2023,both,5677,58,21,0.5
+2023,both,5677,59,21,0.7
+2023,both,5677,60,63,0.7
+2023,both,5678,1,10,0.7
+2023,both,5678,2,42,0.95
+2023,both,5678,3,21,0.85
+2023,both,5678,4,5,0.8
+2023,both,5678,5,21,0.7
+2023,both,5678,6,42,0.6
+2023,both,5678,7,10,0.7
+2023,both,5678,8,21,0.6
+2023,both,5678,9,21,0.85
+2023,both,5678,10,21,0.7
+2023,both,5678,11,63,0.8
+2023,both,5678,12,10,0.4
+2023,both,5678,13,10,0.5
+2023,both,5678,14,42,0.7
+2023,both,5678,15,21,0.7
+2023,both,5678,16,21,0.6
+2023,both,5678,17,10,0.4
+2023,both,5678,18,63,0.5
+2023,both,5678,19,21,0.2
+2023,both,5678,20,21,0.4
+2023,both,5678,21,21,0.5
+2023,both,5678,22,126,0.95
+2023,both,5678,23,42,0.8
+2023,both,5678,24,21,0.4
+2023,both,5678,25,10,0.4
+2023,both,5678,26,42,0.5
+2023,both,5678,27,42,0.2
+2023,both,5678,28,21,0.4
+2023,both,5678,29,21,0.7
+2023,both,5678,30,10,0.6
+2023,both,5678,31,10,0.7
+2023,both,5678,32,10,0.6
+2023,both,5678,33,10,0.7
+2023,both,5678,34,10,0.6
+2023,both,5678,35,21,0.6
+2023,both,5678,36,21,0.7
+2023,both,5678,37,21,0.6
+2023,both,5678,38,21,0.6
+2023,both,5678,39,21,0.6
+2023,both,5678,40,21,0.5
+2023,both,5678,41,42,0.6
+2023,both,5678,42,10,0.6
+2023,both,5678,43,21,0.8
+2023,both,5678,44,10,0.4
+2023,both,5678,45,21,0.4
+2023,both,5678,46,63,0.8
+2023,both,5678,47,10,0.2
+2023,both,5678,48,21,0.4
+2023,both,5678,49,42,0.6
+2023,both,5678,50,21,0.6
+2023,both,5678,51,10,0.6
+2023,both,5678,52,21,0.6
+2023,both,5678,53,21,0.8
+2023,both,5678,54,10,0.7
+2023,both,5678,55,21,0.8
+2023,both,5678,56,21,0.8
+2023,both,5678,57,10,0.6
+2023,both,5678,58,42,0.7
+2023,both,5678,59,10,0.7
+2023,both,5678,60,21,0.6
+2023,both,5679,1,10,0.7
+2023,both,5679,2,42,0.95
+2023,both,5679,3,42,0.9
+2023,both,5679,4,5,0.8
+2023,both,5679,5,21,0.7
+2023,both,5679,6,21,0.5
+2023,both,5679,7,10,0.7
+2023,both,5679,8,21,0.6
+2023,both,5679,9,21,0.85
+2023,both,5679,10,21,0.7
+2023,both,5679,11,126,0.95
+2023,both,5679,12,21,0.5
+2023,both,5679,13,10,0.5
+2023,both,5679,14,42,0.6
+2023,both,5679,15,21,0.6
+2023,both,5679,16,21,0.6
+2023,both,5679,17,10,0.4
+2023,both,5679,18,63,0.5
+2023,both,5679,19,10,0.2
+2023,both,5679,20,21,0.4
+2023,both,5679,21,42,0.5
+2023,both,5679,22,126,0.95
+2023,both,5679,23,63,0.8
+2023,both,5679,24,10,0.2
+2023,both,5679,25,21,0.4
+2023,both,5679,26,42,0.5
+2023,both,5679,27,5,0.2
+2023,both,5679,28,21,0.5
+2023,both,5679,29,21,0.7
+2023,both,5679,30,10,0.7
+2023,both,5679,31,10,0.6
+2023,both,5679,32,10,0.6
+2023,both,5679,33,10,0.7
+2023,both,5679,34,10,0.6
+2023,both,5679,35,21,0.6
+2023,both,5679,36,42,0.8
+2023,both,5679,37,21,0.7
+2023,both,5679,38,21,0.5
+2023,both,5679,39,21,0.6
+2023,both,5679,40,21,0.4
+2023,both,5679,41,42,0.6
+2023,both,5679,42,21,0.6
+2023,both,5679,43,21,0.7
+2023,both,5679,44,10,0.4
+2023,both,5679,45,21,0.5
+2023,both,5679,46,63,0.8
+2023,both,5679,47,10,0.2
+2023,both,5679,48,21,0.4
+2023,both,5679,49,63,0.7
+2023,both,5679,50,21,0.6
+2023,both,5679,51,10,0.6
+2023,both,5679,52,21,0.6
+2023,both,5679,53,21,0.8
+2023,both,5679,54,10,0.7
+2023,both,5679,55,21,0.8
+2023,both,5679,56,21,0.8
+2023,both,5679,57,21,0.6
+2023,both,5679,58,21,0.6
+2023,both,5679,59,10,0.7
+2023,both,5679,60,10,0.5
+2023,"both, daily part without 2020",5660,1,5,0.8
+2023,"both, daily part without 2020",5660,2,42,0.9
+2023,"both, daily part without 2020",5660,3,21,0.8
+2023,"both, daily part without 2020",5660,4,5,0.8
+2023,"both, daily part without 2020",5660,5,21,0.7
+2023,"both, daily part without 2020",5660,6,42,0.6
+2023,"both, daily part without 2020",5660,7,10,0.7
+2023,"both, daily part without 2020",5660,8,21,0.6
+2023,"both, daily part without 2020",5660,9,21,0.85
+2023,"both, daily part without 2020",5660,10,21,0.7
+2023,"both, daily part without 2020",5660,11,63,0.8
+2023,"both, daily part without 2020",5660,12,10,0.4
+2023,"both, daily part without 2020",5660,13,10,0.5
+2023,"both, daily part without 2020",5660,14,42,0.6
+2023,"both, daily part without 2020",5660,15,21,0.7
+2023,"both, daily part without 2020",5660,16,21,0.6
+2023,"both, daily part without 2020",5660,17,21,0.4
+2023,"both, daily part without 2020",5660,18,63,0.5
+2023,"both, daily part without 2020",5660,19,21,0.2
+2023,"both, daily part without 2020",5660,20,21,0.5
+2023,"both, daily part without 2020",5660,21,42,0.5
+2023,"both, daily part without 2020",5660,22,63,0.8
+2023,"both, daily part without 2020",5660,23,63,0.85
+2023,"both, daily part without 2020",5660,24,21,0.2
+2023,"both, daily part without 2020",5660,25,10,0.2
+2023,"both, daily part without 2020",5660,26,63,0.5
+2023,"both, daily part without 2020",5660,27,10,0.4
+2023,"both, daily part without 2020",5660,28,21,0.4
+2023,"both, daily part without 2020",5660,29,21,0.7
+2023,"both, daily part without 2020",5660,30,5,0.6
+2023,"both, daily part without 2020",5660,31,10,0.7
+2023,"both, daily part without 2020",5660,32,10,0.6
+2023,"both, daily part without 2020",5660,33,21,0.7
+2023,"both, daily part without 2020",5660,34,10,0.6
+2023,"both, daily part without 2020",5660,35,21,0.6
+2023,"both, daily part without 2020",5660,36,21,0.7
+2023,"both, daily part without 2020",5660,37,21,0.7
+2023,"both, daily part without 2020",5660,38,21,0.5
+2023,"both, daily part without 2020",5660,39,21,0.6
+2023,"both, daily part without 2020",5660,40,21,0.4
+2023,"both, daily part without 2020",5660,41,42,0.5
+2023,"both, daily part without 2020",5660,42,10,0.6
+2023,"both, daily part without 2020",5660,43,21,0.8
+2023,"both, daily part without 2020",5660,44,10,0.4
+2023,"both, daily part without 2020",5660,45,21,0.4
+2023,"both, daily part without 2020",5660,46,63,0.8
+2023,"both, daily part without 2020",5660,47,10,0.2
+2023,"both, daily part without 2020",5660,48,21,0.4
+2023,"both, daily part without 2020",5660,49,63,0.7
+2023,"both, daily part without 2020",5660,50,21,0.6
+2023,"both, daily part without 2020",5660,51,10,0.6
+2023,"both, daily part without 2020",5660,52,21,0.6
+2023,"both, daily part without 2020",5660,53,21,0.8
+2023,"both, daily part without 2020",5660,54,10,0.7
+2023,"both, daily part without 2020",5660,55,21,0.8
+2023,"both, daily part without 2020",5660,56,21,0.8
+2023,"both, daily part without 2020",5660,57,21,0.6
+2023,"both, daily part without 2020",5660,58,21,0.5
+2023,"both, daily part without 2020",5660,59,21,0.8
+2023,"both, daily part without 2020",5660,60,10,0.5
+2023,"both, daily part without 2020",5661,1,5,0.8
+2023,"both, daily part without 2020",5661,2,42,0.9
+2023,"both, daily part without 2020",5661,3,21,0.8
+2023,"both, daily part without 2020",5661,4,5,0.8
+2023,"both, daily part without 2020",5661,5,21,0.7
+2023,"both, daily part without 2020",5661,6,42,0.6
+2023,"both, daily part without 2020",5661,7,10,0.7
+2023,"both, daily part without 2020",5661,8,21,0.6
+2023,"both, daily part without 2020",5661,9,21,0.8
+2023,"both, daily part without 2020",5661,10,21,0.7
+2023,"both, daily part without 2020",5661,11,63,0.8
+2023,"both, daily part without 2020",5661,12,10,0.4
+2023,"both, daily part without 2020",5661,13,10,0.5
+2023,"both, daily part without 2020",5661,14,42,0.6
+2023,"both, daily part without 2020",5661,15,21,0.7
+2023,"both, daily part without 2020",5661,16,21,0.6
+2023,"both, daily part without 2020",5661,17,21,0.6
+2023,"both, daily part without 2020",5661,18,42,0.4
+2023,"both, daily part without 2020",5661,19,5,0.2
+2023,"both, daily part without 2020",5661,20,21,0.4
+2023,"both, daily part without 2020",5661,21,42,0.5
+2023,"both, daily part without 2020",5661,22,63,0.8
+2023,"both, daily part without 2020",5661,23,63,0.85
+2023,"both, daily part without 2020",5661,24,21,0.2
+2023,"both, daily part without 2020",5661,25,5,0.2
+2023,"both, daily part without 2020",5661,26,42,0.5
+2023,"both, daily part without 2020",5661,27,5,0.2
+2023,"both, daily part without 2020",5661,28,21,0.5
+2023,"both, daily part without 2020",5661,29,21,0.7
+2023,"both, daily part without 2020",5661,30,5,0.6
+2023,"both, daily part without 2020",5661,31,10,0.7
+2023,"both, daily part without 2020",5661,32,10,0.6
+2023,"both, daily part without 2020",5661,33,21,0.7
+2023,"both, daily part without 2020",5661,34,10,0.6
+2023,"both, daily part without 2020",5661,35,21,0.6
+2023,"both, daily part without 2020",5661,36,42,0.8
+2023,"both, daily part without 2020",5661,37,21,0.6
+2023,"both, daily part without 2020",5661,38,21,0.5
+2023,"both, daily part without 2020",5661,39,21,0.6
+2023,"both, daily part without 2020",5661,40,21,0.4
+2023,"both, daily part without 2020",5661,41,63,0.7
+2023,"both, daily part without 2020",5661,42,21,0.6
+2023,"both, daily part without 2020",5661,43,21,0.7
+2023,"both, daily part without 2020",5661,44,10,0.4
+2023,"both, daily part without 2020",5661,45,21,0.4
+2023,"both, daily part without 2020",5661,46,63,0.8
+2023,"both, daily part without 2020",5661,47,10,0.2
+2023,"both, daily part without 2020",5661,48,21,0.5
+2023,"both, daily part without 2020",5661,49,63,0.7
+2023,"both, daily part without 2020",5661,50,21,0.6
+2023,"both, daily part without 2020",5661,51,10,0.6
+2023,"both, daily part without 2020",5661,52,42,0.6
+2023,"both, daily part without 2020",5661,53,21,0.8
+2023,"both, daily part without 2020",5661,54,10,0.7
+2023,"both, daily part without 2020",5661,55,21,0.8
+2023,"both, daily part without 2020",5661,56,21,0.8
+2023,"both, daily part without 2020",5661,57,21,0.6
+2023,"both, daily part without 2020",5661,58,21,0.6
+2023,"both, daily part without 2020",5661,59,10,0.7
+2023,"both, daily part without 2020",5661,60,63,0.7
+2023,"both, daily part without 2020",5662,1,5,0.8
+2023,"both, daily part without 2020",5662,2,42,0.95
+2023,"both, daily part without 2020",5662,3,21,0.85
+2023,"both, daily part without 2020",5662,4,5,0.8
+2023,"both, daily part without 2020",5662,5,21,0.6
+2023,"both, daily part without 2020",5662,6,42,0.7
+2023,"both, daily part without 2020",5662,7,10,0.7
+2023,"both, daily part without 2020",5662,8,21,0.6
+2023,"both, daily part without 2020",5662,9,42,0.9
+2023,"both, daily part without 2020",5662,10,21,0.7
+2023,"both, daily part without 2020",5662,11,126,0.9
+2023,"both, daily part without 2020",5662,12,10,0.4
+2023,"both, daily part without 2020",5662,13,10,0.5
+2023,"both, daily part without 2020",5662,14,42,0.6
+2023,"both, daily part without 2020",5662,15,21,0.7
+2023,"both, daily part without 2020",5662,16,21,0.6
+2023,"both, daily part without 2020",5662,17,21,0.5
+2023,"both, daily part without 2020",5662,18,42,0.4
+2023,"both, daily part without 2020",5662,19,5,0.2
+2023,"both, daily part without 2020",5662,20,42,0.5
+2023,"both, daily part without 2020",5662,21,21,0.4
+2023,"both, daily part without 2020",5662,22,63,0.7
+2023,"both, daily part without 2020",5662,23,42,0.8
+2023,"both, daily part without 2020",5662,24,21,0.4
+2023,"both, daily part without 2020",5662,25,21,0.5
+2023,"both, daily part without 2020",5662,26,42,0.4
+2023,"both, daily part without 2020",5662,27,5,0.2
+2023,"both, daily part without 2020",5662,28,21,0.4
+2023,"both, daily part without 2020",5662,29,21,0.7
+2023,"both, daily part without 2020",5662,30,5,0.6
+2023,"both, daily part without 2020",5662,31,10,0.6
+2023,"both, daily part without 2020",5662,32,10,0.7
+2023,"both, daily part without 2020",5662,33,21,0.7
+2023,"both, daily part without 2020",5662,34,10,0.6
+2023,"both, daily part without 2020",5662,35,21,0.6
+2023,"both, daily part without 2020",5662,36,21,0.7
+2023,"both, daily part without 2020",5662,37,21,0.7
+2023,"both, daily part without 2020",5662,38,21,0.5
+2023,"both, daily part without 2020",5662,39,21,0.6
+2023,"both, daily part without 2020",5662,40,21,0.5
+2023,"both, daily part without 2020",5662,41,42,0.6
+2023,"both, daily part without 2020",5662,42,10,0.6
+2023,"both, daily part without 2020",5662,43,21,0.7
+2023,"both, daily part without 2020",5662,44,21,0.4
+2023,"both, daily part without 2020",5662,45,21,0.4
+2023,"both, daily part without 2020",5662,46,126,0.9
+2023,"both, daily part without 2020",5662,47,10,0.2
+2023,"both, daily part without 2020",5662,48,21,0.4
+2023,"both, daily part without 2020",5662,49,42,0.6
+2023,"both, daily part without 2020",5662,50,21,0.6
+2023,"both, daily part without 2020",5662,51,10,0.6
+2023,"both, daily part without 2020",5662,52,21,0.6
+2023,"both, daily part without 2020",5662,53,21,0.8
+2023,"both, daily part without 2020",5662,54,21,0.7
+2023,"both, daily part without 2020",5662,55,21,0.8
+2023,"both, daily part without 2020",5662,56,21,0.8
+2023,"both, daily part without 2020",5662,57,21,0.6
+2023,"both, daily part without 2020",5662,58,10,0.5
+2023,"both, daily part without 2020",5662,59,21,0.7
+2023,"both, daily part without 2020",5662,60,10,0.5
+2023,"both, daily part without 2020",5663,1,5,0.8
+2023,"both, daily part without 2020",5663,2,42,0.9
+2023,"both, daily part without 2020",5663,3,42,0.9
+2023,"both, daily part without 2020",5663,4,5,0.8
+2023,"both, daily part without 2020",5663,5,21,0.7
+2023,"both, daily part without 2020",5663,6,42,0.6
+2023,"both, daily part without 2020",5663,7,10,0.7
+2023,"both, daily part without 2020",5663,8,21,0.6
+2023,"both, daily part without 2020",5663,9,21,0.85
+2023,"both, daily part without 2020",5663,10,21,0.7
+2023,"both, daily part without 2020",5663,11,126,0.95
+2023,"both, daily part without 2020",5663,12,10,0.4
+2023,"both, daily part without 2020",5663,13,10,0.5
+2023,"both, daily part without 2020",5663,14,63,0.7
+2023,"both, daily part without 2020",5663,15,21,0.7
+2023,"both, daily part without 2020",5663,16,21,0.6
+2023,"both, daily part without 2020",5663,17,21,0.4
+2023,"both, daily part without 2020",5663,18,10,0.2
+2023,"both, daily part without 2020",5663,19,21,0.2
+2023,"both, daily part without 2020",5663,20,21,0.4
+2023,"both, daily part without 2020",5663,21,42,0.5
+2023,"both, daily part without 2020",5663,22,126,0.9
+2023,"both, daily part without 2020",5663,23,42,0.8
+2023,"both, daily part without 2020",5663,24,42,0.5
+2023,"both, daily part without 2020",5663,25,21,0.4
+2023,"both, daily part without 2020",5663,26,21,0.4
+2023,"both, daily part without 2020",5663,27,10,0.4
+2023,"both, daily part without 2020",5663,28,21,0.5
+2023,"both, daily part without 2020",5663,29,21,0.7
+2023,"both, daily part without 2020",5663,30,10,0.6
+2023,"both, daily part without 2020",5663,31,21,0.7
+2023,"both, daily part without 2020",5663,32,10,0.6
+2023,"both, daily part without 2020",5663,33,21,0.7
+2023,"both, daily part without 2020",5663,34,10,0.6
+2023,"both, daily part without 2020",5663,35,21,0.6
+2023,"both, daily part without 2020",5663,36,21,0.7
+2023,"both, daily part without 2020",5663,37,21,0.6
+2023,"both, daily part without 2020",5663,38,21,0.5
+2023,"both, daily part without 2020",5663,39,21,0.6
+2023,"both, daily part without 2020",5663,40,21,0.4
+2023,"both, daily part without 2020",5663,41,42,0.6
+2023,"both, daily part without 2020",5663,42,21,0.6
+2023,"both, daily part without 2020",5663,43,21,0.8
+2023,"both, daily part without 2020",5663,44,10,0.4
+2023,"both, daily part without 2020",5663,45,21,0.4
+2023,"both, daily part without 2020",5663,46,63,0.8
+2023,"both, daily part without 2020",5663,47,10,0.2
+2023,"both, daily part without 2020",5663,48,21,0.4
+2023,"both, daily part without 2020",5663,49,63,0.7
+2023,"both, daily part without 2020",5663,50,21,0.6
+2023,"both, daily part without 2020",5663,51,10,0.6
+2023,"both, daily part without 2020",5663,52,21,0.6
+2023,"both, daily part without 2020",5663,53,21,0.8
+2023,"both, daily part without 2020",5663,54,10,0.7
+2023,"both, daily part without 2020",5663,55,21,0.8
+2023,"both, daily part without 2020",5663,56,21,0.8
+2023,"both, daily part without 2020",5663,57,21,0.6
+2023,"both, daily part without 2020",5663,58,21,0.6
+2023,"both, daily part without 2020",5663,59,10,0.7
+2023,"both, daily part without 2020",5663,60,10,0.5
+2023,"both, daily part without 2020",5664,1,5,0.8
+2023,"both, daily part without 2020",5664,2,42,0.95
+2023,"both, daily part without 2020",5664,3,42,0.9
+2023,"both, daily part without 2020",5664,4,5,0.8
+2023,"both, daily part without 2020",5664,5,21,0.7
+2023,"both, daily part without 2020",5664,6,42,0.6
+2023,"both, daily part without 2020",5664,7,10,0.7
+2023,"both, daily part without 2020",5664,8,21,0.6
+2023,"both, daily part without 2020",5664,9,21,0.85
+2023,"both, daily part without 2020",5664,10,21,0.7
+2023,"both, daily part without 2020",5664,11,42,0.7
+2023,"both, daily part without 2020",5664,12,10,0.4
+2023,"both, daily part without 2020",5664,13,10,0.5
+2023,"both, daily part without 2020",5664,14,42,0.6
+2023,"both, daily part without 2020",5664,15,21,0.7
+2023,"both, daily part without 2020",5664,16,21,0.6
+2023,"both, daily part without 2020",5664,17,21,0.4
+2023,"both, daily part without 2020",5664,18,63,0.4
+2023,"both, daily part without 2020",5664,19,10,0.2
+2023,"both, daily part without 2020",5664,20,21,0.5
+2023,"both, daily part without 2020",5664,21,42,0.6
+2023,"both, daily part without 2020",5664,22,63,0.8
+2023,"both, daily part without 2020",5664,23,42,0.8
+2023,"both, daily part without 2020",5664,24,10,0.2
+2023,"both, daily part without 2020",5664,25,5,0.4
+2023,"both, daily part without 2020",5664,26,63,0.6
+2023,"both, daily part without 2020",5664,27,42,0.4
+2023,"both, daily part without 2020",5664,28,21,0.5
+2023,"both, daily part without 2020",5664,29,21,0.7
+2023,"both, daily part without 2020",5664,30,5,0.6
+2023,"both, daily part without 2020",5664,31,10,0.7
+2023,"both, daily part without 2020",5664,32,10,0.6
+2023,"both, daily part without 2020",5664,33,10,0.7
+2023,"both, daily part without 2020",5664,34,10,0.6
+2023,"both, daily part without 2020",5664,35,21,0.6
+2023,"both, daily part without 2020",5664,36,42,0.8
+2023,"both, daily part without 2020",5664,37,21,0.7
+2023,"both, daily part without 2020",5664,38,21,0.6
+2023,"both, daily part without 2020",5664,39,21,0.6
+2023,"both, daily part without 2020",5664,40,21,0.4
+2023,"both, daily part without 2020",5664,41,42,0.6
+2023,"both, daily part without 2020",5664,42,10,0.6
+2023,"both, daily part without 2020",5664,43,21,0.7
+2023,"both, daily part without 2020",5664,44,10,0.4
+2023,"both, daily part without 2020",5664,45,21,0.5
+2023,"both, daily part without 2020",5664,46,63,0.8
+2023,"both, daily part without 2020",5664,47,10,0.2
+2023,"both, daily part without 2020",5664,48,21,0.5
+2023,"both, daily part without 2020",5664,49,63,0.7
+2023,"both, daily part without 2020",5664,50,21,0.6
+2023,"both, daily part without 2020",5664,51,10,0.6
+2023,"both, daily part without 2020",5664,52,21,0.6
+2023,"both, daily part without 2020",5664,53,21,0.8
+2023,"both, daily part without 2020",5664,54,10,0.7
+2023,"both, daily part without 2020",5664,55,21,0.8
+2023,"both, daily part without 2020",5664,56,21,0.8
+2023,"both, daily part without 2020",5664,57,10,0.6
+2023,"both, daily part without 2020",5664,58,21,0.5
+2023,"both, daily part without 2020",5664,59,21,0.7
+2023,"both, daily part without 2020",5664,60,42,0.7
+2023,"both, daily part without 2020",5665,1,5,0.8
+2023,"both, daily part without 2020",5665,2,42,0.95
+2023,"both, daily part without 2020",5665,3,42,0.9
+2023,"both, daily part without 2020",5665,4,5,0.8
+2023,"both, daily part without 2020",5665,5,21,0.7
+2023,"both, daily part without 2020",5665,6,42,0.6
+2023,"both, daily part without 2020",5665,7,10,0.7
+2023,"both, daily part without 2020",5665,8,21,0.6
+2023,"both, daily part without 2020",5665,9,21,0.85
+2023,"both, daily part without 2020",5665,10,21,0.7
+2023,"both, daily part without 2020",5665,11,63,0.7
+2023,"both, daily part without 2020",5665,12,10,0.4
+2023,"both, daily part without 2020",5665,13,10,0.5
+2023,"both, daily part without 2020",5665,14,42,0.6
+2023,"both, daily part without 2020",5665,15,21,0.6
+2023,"both, daily part without 2020",5665,16,21,0.6
+2023,"both, daily part without 2020",5665,17,21,0.4
+2023,"both, daily part without 2020",5665,18,42,0.4
+2023,"both, daily part without 2020",5665,19,5,0.2
+2023,"both, daily part without 2020",5665,20,21,0.4
+2023,"both, daily part without 2020",5665,21,10,0.4
+2023,"both, daily part without 2020",5665,22,63,0.7
+2023,"both, daily part without 2020",5665,23,42,0.8
+2023,"both, daily part without 2020",5665,24,21,0.4
+2023,"both, daily part without 2020",5665,25,5,0.2
+2023,"both, daily part without 2020",5665,26,42,0.5
+2023,"both, daily part without 2020",5665,27,10,0.4
+2023,"both, daily part without 2020",5665,28,21,0.5
+2023,"both, daily part without 2020",5665,29,21,0.7
+2023,"both, daily part without 2020",5665,30,5,0.6
+2023,"both, daily part without 2020",5665,31,10,0.7
+2023,"both, daily part without 2020",5665,32,10,0.6
+2023,"both, daily part without 2020",5665,33,10,0.7
+2023,"both, daily part without 2020",5665,34,10,0.6
+2023,"both, daily part without 2020",5665,35,21,0.6
+2023,"both, daily part without 2020",5665,36,21,0.7
+2023,"both, daily part without 2020",5665,37,21,0.7
+2023,"both, daily part without 2020",5665,38,21,0.5
+2023,"both, daily part without 2020",5665,39,21,0.6
+2023,"both, daily part without 2020",5665,40,21,0.4
+2023,"both, daily part without 2020",5665,41,42,0.6
+2023,"both, daily part without 2020",5665,42,10,0.6
+2023,"both, daily part without 2020",5665,43,21,0.8
+2023,"both, daily part without 2020",5665,44,10,0.4
+2023,"both, daily part without 2020",5665,45,21,0.4
+2023,"both, daily part without 2020",5665,46,42,0.7
+2023,"both, daily part without 2020",5665,47,5,0.2
+2023,"both, daily part without 2020",5665,48,21,0.4
+2023,"both, daily part without 2020",5665,49,63,0.6
+2023,"both, daily part without 2020",5665,50,21,0.6
+2023,"both, daily part without 2020",5665,51,10,0.6
+2023,"both, daily part without 2020",5665,52,21,0.6
+2023,"both, daily part without 2020",5665,53,42,0.85
+2023,"both, daily part without 2020",5665,54,21,0.7
+2023,"both, daily part without 2020",5665,55,21,0.8
+2023,"both, daily part without 2020",5665,56,21,0.8
+2023,"both, daily part without 2020",5665,57,21,0.6
+2023,"both, daily part without 2020",5665,58,21,0.6
+2023,"both, daily part without 2020",5665,59,21,0.7
+2023,"both, daily part without 2020",5665,60,10,0.5
+2023,"both, daily part without 2020",5666,1,10,0.8
+2023,"both, daily part without 2020",5666,2,42,0.95
+2023,"both, daily part without 2020",5666,3,21,0.8
+2023,"both, daily part without 2020",5666,4,5,0.8
+2023,"both, daily part without 2020",5666,5,21,0.7
+2023,"both, daily part without 2020",5666,6,42,0.6
+2023,"both, daily part without 2020",5666,7,10,0.7
+2023,"both, daily part without 2020",5666,8,21,0.6
+2023,"both, daily part without 2020",5666,9,21,0.85
+2023,"both, daily part without 2020",5666,10,21,0.7
+2023,"both, daily part without 2020",5666,11,42,0.7
+2023,"both, daily part without 2020",5666,12,10,0.4
+2023,"both, daily part without 2020",5666,13,10,0.5
+2023,"both, daily part without 2020",5666,14,42,0.6
+2023,"both, daily part without 2020",5666,15,21,0.7
+2023,"both, daily part without 2020",5666,16,21,0.6
+2023,"both, daily part without 2020",5666,17,10,0.4
+2023,"both, daily part without 2020",5666,18,63,0.4
+2023,"both, daily part without 2020",5666,19,10,0.2
+2023,"both, daily part without 2020",5666,20,21,0.5
+2023,"both, daily part without 2020",5666,21,21,0.5
+2023,"both, daily part without 2020",5666,22,63,0.7
+2023,"both, daily part without 2020",5666,23,42,0.8
+2023,"both, daily part without 2020",5666,24,21,0.4
+2023,"both, daily part without 2020",5666,25,5,0.2
+2023,"both, daily part without 2020",5666,26,42,0.5
+2023,"both, daily part without 2020",5666,27,10,0.4
+2023,"both, daily part without 2020",5666,28,21,0.5
+2023,"both, daily part without 2020",5666,29,21,0.7
+2023,"both, daily part without 2020",5666,30,10,0.6
+2023,"both, daily part without 2020",5666,31,10,0.7
+2023,"both, daily part without 2020",5666,32,10,0.7
+2023,"both, daily part without 2020",5666,33,10,0.7
+2023,"both, daily part without 2020",5666,34,10,0.6
+2023,"both, daily part without 2020",5666,35,21,0.6
+2023,"both, daily part without 2020",5666,36,21,0.7
+2023,"both, daily part without 2020",5666,37,21,0.7
+2023,"both, daily part without 2020",5666,38,21,0.5
+2023,"both, daily part without 2020",5666,39,21,0.5
+2023,"both, daily part without 2020",5666,40,21,0.4
+2023,"both, daily part without 2020",5666,41,42,0.6
+2023,"both, daily part without 2020",5666,42,10,0.6
+2023,"both, daily part without 2020",5666,43,21,0.8
+2023,"both, daily part without 2020",5666,44,10,0.4
+2023,"both, daily part without 2020",5666,45,21,0.5
+2023,"both, daily part without 2020",5666,46,42,0.7
+2023,"both, daily part without 2020",5666,47,10,0.2
+2023,"both, daily part without 2020",5666,48,21,0.5
+2023,"both, daily part without 2020",5666,49,63,0.7
+2023,"both, daily part without 2020",5666,50,21,0.6
+2023,"both, daily part without 2020",5666,51,10,0.6
+2023,"both, daily part without 2020",5666,52,42,0.6
+2023,"both, daily part without 2020",5666,53,21,0.8
+2023,"both, daily part without 2020",5666,54,10,0.7
+2023,"both, daily part without 2020",5666,55,21,0.8
+2023,"both, daily part without 2020",5666,56,21,0.8
+2023,"both, daily part without 2020",5666,57,10,0.6
+2023,"both, daily part without 2020",5666,58,21,0.5
+2023,"both, daily part without 2020",5666,59,21,0.7
+2023,"both, daily part without 2020",5666,60,10,0.5
+2023,"both, daily part without 2020",5667,1,5,0.8
+2023,"both, daily part without 2020",5667,2,42,0.95
+2023,"both, daily part without 2020",5667,3,21,0.8
+2023,"both, daily part without 2020",5667,4,10,0.7
+2023,"both, daily part without 2020",5667,5,21,0.7
+2023,"both, daily part without 2020",5667,6,42,0.6
+2023,"both, daily part without 2020",5667,7,10,0.7
+2023,"both, daily part without 2020",5667,8,21,0.6
+2023,"both, daily part without 2020",5667,9,42,0.9
+2023,"both, daily part without 2020",5667,10,21,0.7
+2023,"both, daily part without 2020",5667,11,42,0.7
+2023,"both, daily part without 2020",5667,12,10,0.4
+2023,"both, daily part without 2020",5667,13,10,0.5
+2023,"both, daily part without 2020",5667,14,42,0.7
+2023,"both, daily part without 2020",5667,15,21,0.7
+2023,"both, daily part without 2020",5667,16,21,0.6
+2023,"both, daily part without 2020",5667,17,10,0.4
+2023,"both, daily part without 2020",5667,18,63,0.4
+2023,"both, daily part without 2020",5667,19,5,0.2
+2023,"both, daily part without 2020",5667,20,21,0.4
+2023,"both, daily part without 2020",5667,21,21,0.5
+2023,"both, daily part without 2020",5667,22,63,0.7
+2023,"both, daily part without 2020",5667,23,42,0.8
+2023,"both, daily part without 2020",5667,24,21,0.4
+2023,"both, daily part without 2020",5667,25,10,0.4
+2023,"both, daily part without 2020",5667,26,21,0.5
+2023,"both, daily part without 2020",5667,27,10,0.4
+2023,"both, daily part without 2020",5667,28,21,0.5
+2023,"both, daily part without 2020",5667,29,21,0.7
+2023,"both, daily part without 2020",5667,30,5,0.6
+2023,"both, daily part without 2020",5667,31,10,0.7
+2023,"both, daily part without 2020",5667,32,10,0.6
+2023,"both, daily part without 2020",5667,33,10,0.7
+2023,"both, daily part without 2020",5667,34,10,0.5
+2023,"both, daily part without 2020",5667,35,21,0.7
+2023,"both, daily part without 2020",5667,36,21,0.7
+2023,"both, daily part without 2020",5667,37,21,0.7
+2023,"both, daily part without 2020",5667,38,21,0.5
+2023,"both, daily part without 2020",5667,39,21,0.6
+2023,"both, daily part without 2020",5667,40,21,0.4
+2023,"both, daily part without 2020",5667,41,63,0.7
+2023,"both, daily part without 2020",5667,42,10,0.6
+2023,"both, daily part without 2020",5667,43,21,0.7
+2023,"both, daily part without 2020",5667,44,10,0.4
+2023,"both, daily part without 2020",5667,45,21,0.4
+2023,"both, daily part without 2020",5667,46,42,0.7
+2023,"both, daily part without 2020",5667,47,10,0.2
+2023,"both, daily part without 2020",5667,48,21,0.4
+2023,"both, daily part without 2020",5667,49,42,0.6
+2023,"both, daily part without 2020",5667,50,21,0.6
+2023,"both, daily part without 2020",5667,51,10,0.6
+2023,"both, daily part without 2020",5667,52,42,0.5
+2023,"both, daily part without 2020",5667,53,21,0.8
+2023,"both, daily part without 2020",5667,54,10,0.7
+2023,"both, daily part without 2020",5667,55,21,0.8
+2023,"both, daily part without 2020",5667,56,21,0.8
+2023,"both, daily part without 2020",5667,57,10,0.5
+2023,"both, daily part without 2020",5667,58,21,0.5
+2023,"both, daily part without 2020",5667,59,21,0.8
+2023,"both, daily part without 2020",5667,60,63,0.7
+2023,"both, daily part without 2020",5668,1,5,0.8
+2023,"both, daily part without 2020",5668,2,42,0.95
+2023,"both, daily part without 2020",5668,3,21,0.85
+2023,"both, daily part without 2020",5668,4,5,0.8
+2023,"both, daily part without 2020",5668,5,21,0.7
+2023,"both, daily part without 2020",5668,6,42,0.6
+2023,"both, daily part without 2020",5668,7,10,0.7
+2023,"both, daily part without 2020",5668,8,21,0.6
+2023,"both, daily part without 2020",5668,9,21,0.85
+2023,"both, daily part without 2020",5668,10,21,0.7
+2023,"both, daily part without 2020",5668,11,63,0.8
+2023,"both, daily part without 2020",5668,12,10,0.4
+2023,"both, daily part without 2020",5668,13,10,0.5
+2023,"both, daily part without 2020",5668,14,63,0.7
+2023,"both, daily part without 2020",5668,15,21,0.7
+2023,"both, daily part without 2020",5668,16,21,0.6
+2023,"both, daily part without 2020",5668,17,21,0.6
+2023,"both, daily part without 2020",5668,18,63,0.5
+2023,"both, daily part without 2020",5668,19,10,0.2
+2023,"both, daily part without 2020",5668,20,21,0.4
+2023,"both, daily part without 2020",5668,21,21,0.5
+2023,"both, daily part without 2020",5668,22,63,0.7
+2023,"both, daily part without 2020",5668,23,42,0.8
+2023,"both, daily part without 2020",5668,24,10,0.4
+2023,"both, daily part without 2020",5668,25,5,0.2
+2023,"both, daily part without 2020",5668,26,21,0.4
+2023,"both, daily part without 2020",5668,27,5,0.4
+2023,"both, daily part without 2020",5668,28,42,0.5
+2023,"both, daily part without 2020",5668,29,21,0.7
+2023,"both, daily part without 2020",5668,30,10,0.7
+2023,"both, daily part without 2020",5668,31,10,0.7
+2023,"both, daily part without 2020",5668,32,21,0.6
+2023,"both, daily part without 2020",5668,33,10,0.7
+2023,"both, daily part without 2020",5668,34,10,0.6
+2023,"both, daily part without 2020",5668,35,21,0.6
+2023,"both, daily part without 2020",5668,36,21,0.7
+2023,"both, daily part without 2020",5668,37,21,0.7
+2023,"both, daily part without 2020",5668,38,21,0.6
+2023,"both, daily part without 2020",5668,39,21,0.6
+2023,"both, daily part without 2020",5668,40,21,0.5
+2023,"both, daily part without 2020",5668,41,42,0.6
+2023,"both, daily part without 2020",5668,42,10,0.6
+2023,"both, daily part without 2020",5668,43,21,0.8
+2023,"both, daily part without 2020",5668,44,10,0.4
+2023,"both, daily part without 2020",5668,45,10,0.4
+2023,"both, daily part without 2020",5668,46,42,0.7
+2023,"both, daily part without 2020",5668,47,10,0.2
+2023,"both, daily part without 2020",5668,48,21,0.4
+2023,"both, daily part without 2020",5668,49,42,0.6
+2023,"both, daily part without 2020",5668,50,21,0.6
+2023,"both, daily part without 2020",5668,51,10,0.6
+2023,"both, daily part without 2020",5668,52,21,0.6
+2023,"both, daily part without 2020",5668,53,21,0.8
+2023,"both, daily part without 2020",5668,54,21,0.7
+2023,"both, daily part without 2020",5668,55,21,0.8
+2023,"both, daily part without 2020",5668,56,21,0.8
+2023,"both, daily part without 2020",5668,57,10,0.6
+2023,"both, daily part without 2020",5668,58,21,0.5
+2023,"both, daily part without 2020",5668,59,21,0.7
+2023,"both, daily part without 2020",5668,60,10,0.5
+2023,"both, daily part without 2020",5669,1,5,0.8
+2023,"both, daily part without 2020",5669,2,42,0.95
+2023,"both, daily part without 2020",5669,3,21,0.8
+2023,"both, daily part without 2020",5669,4,5,0.8
+2023,"both, daily part without 2020",5669,5,21,0.7
+2023,"both, daily part without 2020",5669,6,42,0.6
+2023,"both, daily part without 2020",5669,7,10,0.7
+2023,"both, daily part without 2020",5669,8,21,0.6
+2023,"both, daily part without 2020",5669,9,21,0.85
+2023,"both, daily part without 2020",5669,10,21,0.7
+2023,"both, daily part without 2020",5669,11,126,0.95
+2023,"both, daily part without 2020",5669,12,10,0.4
+2023,"both, daily part without 2020",5669,13,10,0.5
+2023,"both, daily part without 2020",5669,14,42,0.6
+2023,"both, daily part without 2020",5669,15,21,0.7
+2023,"both, daily part without 2020",5669,16,21,0.6
+2023,"both, daily part without 2020",5669,17,21,0.5
+2023,"both, daily part without 2020",5669,18,63,0.5
+2023,"both, daily part without 2020",5669,19,5,0.2
+2023,"both, daily part without 2020",5669,20,21,0.5
+2023,"both, daily part without 2020",5669,21,21,0.5
+2023,"both, daily part without 2020",5669,22,126,0.85
+2023,"both, daily part without 2020",5669,23,42,0.8
+2023,"both, daily part without 2020",5669,24,5,0.2
+2023,"both, daily part without 2020",5669,25,10,0.4
+2023,"both, daily part without 2020",5669,26,63,0.6
+2023,"both, daily part without 2020",5669,27,10,0.4
+2023,"both, daily part without 2020",5669,28,21,0.5
+2023,"both, daily part without 2020",5669,29,21,0.7
+2023,"both, daily part without 2020",5669,30,5,0.6
+2023,"both, daily part without 2020",5669,31,10,0.6
+2023,"both, daily part without 2020",5669,32,10,0.6
+2023,"both, daily part without 2020",5669,33,10,0.7
+2023,"both, daily part without 2020",5669,34,21,0.6
+2023,"both, daily part without 2020",5669,35,21,0.6
+2023,"both, daily part without 2020",5669,36,21,0.8
+2023,"both, daily part without 2020",5669,37,21,0.6
+2023,"both, daily part without 2020",5669,38,21,0.5
+2023,"both, daily part without 2020",5669,39,21,0.6
+2023,"both, daily part without 2020",5669,40,21,0.4
+2023,"both, daily part without 2020",5669,41,42,0.6
+2023,"both, daily part without 2020",5669,42,10,0.6
+2023,"both, daily part without 2020",5669,43,21,0.7
+2023,"both, daily part without 2020",5669,44,21,0.4
+2023,"both, daily part without 2020",5669,45,21,0.4
+2023,"both, daily part without 2020",5669,46,42,0.7
+2023,"both, daily part without 2020",5669,47,10,0.2
+2023,"both, daily part without 2020",5669,48,21,0.4
+2023,"both, daily part without 2020",5669,49,42,0.6
+2023,"both, daily part without 2020",5669,50,21,0.6
+2023,"both, daily part without 2020",5669,51,10,0.5
+2023,"both, daily part without 2020",5669,52,21,0.6
+2023,"both, daily part without 2020",5669,53,21,0.8
+2023,"both, daily part without 2020",5669,54,10,0.7
+2023,"both, daily part without 2020",5669,55,21,0.8
+2023,"both, daily part without 2020",5669,56,21,0.8
+2023,"both, daily part without 2020",5669,57,10,0.6
+2023,"both, daily part without 2020",5669,58,21,0.6
+2023,"both, daily part without 2020",5669,59,21,0.8
+2023,"both, daily part without 2020",5669,60,10,0.5
+2023,"both, daily part without 2020",5670,1,5,0.8
+2023,"both, daily part without 2020",5670,2,42,0.95
+2023,"both, daily part without 2020",5670,3,21,0.8
+2023,"both, daily part without 2020",5670,4,5,0.8
+2023,"both, daily part without 2020",5670,5,21,0.7
+2023,"both, daily part without 2020",5670,6,42,0.6
+2023,"both, daily part without 2020",5670,7,10,0.7
+2023,"both, daily part without 2020",5670,8,21,0.6
+2023,"both, daily part without 2020",5670,9,21,0.85
+2023,"both, daily part without 2020",5670,10,21,0.7
+2023,"both, daily part without 2020",5670,11,63,0.7
+2023,"both, daily part without 2020",5670,12,10,0.4
+2023,"both, daily part without 2020",5670,13,10,0.5
+2023,"both, daily part without 2020",5670,14,63,0.7
+2023,"both, daily part without 2020",5670,15,42,0.7
+2023,"both, daily part without 2020",5670,16,21,0.5
+2023,"both, daily part without 2020",5670,17,21,0.6
+2023,"both, daily part without 2020",5670,18,63,0.6
+2023,"both, daily part without 2020",5670,19,5,0.2
+2023,"both, daily part without 2020",5670,20,10,0.4
+2023,"both, daily part without 2020",5670,21,21,0.5
+2023,"both, daily part without 2020",5670,22,63,0.8
+2023,"both, daily part without 2020",5670,23,63,0.85
+2023,"both, daily part without 2020",5670,24,21,0.4
+2023,"both, daily part without 2020",5670,25,5,0.2
+2023,"both, daily part without 2020",5670,26,42,0.5
+2023,"both, daily part without 2020",5670,27,21,0.2
+2023,"both, daily part without 2020",5670,28,21,0.5
+2023,"both, daily part without 2020",5670,29,21,0.7
+2023,"both, daily part without 2020",5670,30,5,0.7
+2023,"both, daily part without 2020",5670,31,10,0.7
+2023,"both, daily part without 2020",5670,32,10,0.6
+2023,"both, daily part without 2020",5670,33,10,0.7
+2023,"both, daily part without 2020",5670,34,10,0.6
+2023,"both, daily part without 2020",5670,35,21,0.6
+2023,"both, daily part without 2020",5670,36,21,0.7
+2023,"both, daily part without 2020",5670,37,21,0.7
+2023,"both, daily part without 2020",5670,38,21,0.5
+2023,"both, daily part without 2020",5670,39,21,0.6
+2023,"both, daily part without 2020",5670,40,21,0.4
+2023,"both, daily part without 2020",5670,41,42,0.6
+2023,"both, daily part without 2020",5670,42,10,0.6
+2023,"both, daily part without 2020",5670,43,21,0.8
+2023,"both, daily part without 2020",5670,44,21,0.4
+2023,"both, daily part without 2020",5670,45,21,0.5
+2023,"both, daily part without 2020",5670,46,42,0.7
+2023,"both, daily part without 2020",5670,47,10,0.2
+2023,"both, daily part without 2020",5670,48,21,0.5
+2023,"both, daily part without 2020",5670,49,42,0.7
+2023,"both, daily part without 2020",5670,50,21,0.6
+2023,"both, daily part without 2020",5670,51,10,0.6
+2023,"both, daily part without 2020",5670,52,21,0.6
+2023,"both, daily part without 2020",5670,53,21,0.8
+2023,"both, daily part without 2020",5670,54,10,0.7
+2023,"both, daily part without 2020",5670,55,21,0.8
+2023,"both, daily part without 2020",5670,56,21,0.8
+2023,"both, daily part without 2020",5670,57,10,0.6
+2023,"both, daily part without 2020",5670,58,21,0.6
+2023,"both, daily part without 2020",5670,59,21,0.7
+2023,"both, daily part without 2020",5670,60,63,0.7
+2023,"both, daily part without 2020",5671,1,5,0.7
+2023,"both, daily part without 2020",5671,2,42,0.9
+2023,"both, daily part without 2020",5671,3,42,0.9
+2023,"both, daily part without 2020",5671,4,5,0.8
+2023,"both, daily part without 2020",5671,5,21,0.7
+2023,"both, daily part without 2020",5671,6,42,0.6
+2023,"both, daily part without 2020",5671,7,10,0.7
+2023,"both, daily part without 2020",5671,8,21,0.6
+2023,"both, daily part without 2020",5671,9,42,0.9
+2023,"both, daily part without 2020",5671,10,21,0.7
+2023,"both, daily part without 2020",5671,11,42,0.7
+2023,"both, daily part without 2020",5671,12,10,0.4
+2023,"both, daily part without 2020",5671,13,10,0.5
+2023,"both, daily part without 2020",5671,14,42,0.6
+2023,"both, daily part without 2020",5671,15,21,0.7
+2023,"both, daily part without 2020",5671,16,21,0.6
+2023,"both, daily part without 2020",5671,17,21,0.5
+2023,"both, daily part without 2020",5671,18,63,0.6
+2023,"both, daily part without 2020",5671,19,5,0.2
+2023,"both, daily part without 2020",5671,20,21,0.5
+2023,"both, daily part without 2020",5671,21,42,0.6
+2023,"both, daily part without 2020",5671,22,63,0.7
+2023,"both, daily part without 2020",5671,23,42,0.8
+2023,"both, daily part without 2020",5671,24,21,0.4
+2023,"both, daily part without 2020",5671,25,5,0.2
+2023,"both, daily part without 2020",5671,26,21,0.4
+2023,"both, daily part without 2020",5671,27,126,0.8
+2023,"both, daily part without 2020",5671,28,21,0.5
+2023,"both, daily part without 2020",5671,29,21,0.7
+2023,"both, daily part without 2020",5671,30,5,0.6
+2023,"both, daily part without 2020",5671,31,10,0.7
+2023,"both, daily part without 2020",5671,32,10,0.6
+2023,"both, daily part without 2020",5671,33,10,0.7
+2023,"both, daily part without 2020",5671,34,10,0.6
+2023,"both, daily part without 2020",5671,35,21,0.6
+2023,"both, daily part without 2020",5671,36,21,0.7
+2023,"both, daily part without 2020",5671,37,21,0.7
+2023,"both, daily part without 2020",5671,38,21,0.5
+2023,"both, daily part without 2020",5671,39,21,0.6
+2023,"both, daily part without 2020",5671,40,21,0.5
+2023,"both, daily part without 2020",5671,41,63,0.6
+2023,"both, daily part without 2020",5671,42,10,0.6
+2023,"both, daily part without 2020",5671,43,21,0.7
+2023,"both, daily part without 2020",5671,44,10,0.4
+2023,"both, daily part without 2020",5671,45,21,0.4
+2023,"both, daily part without 2020",5671,46,42,0.7
+2023,"both, daily part without 2020",5671,47,10,0.2
+2023,"both, daily part without 2020",5671,48,21,0.4
+2023,"both, daily part without 2020",5671,49,42,0.7
+2023,"both, daily part without 2020",5671,50,21,0.6
+2023,"both, daily part without 2020",5671,51,10,0.6
+2023,"both, daily part without 2020",5671,52,21,0.6
+2023,"both, daily part without 2020",5671,53,21,0.8
+2023,"both, daily part without 2020",5671,54,10,0.7
+2023,"both, daily part without 2020",5671,55,21,0.8
+2023,"both, daily part without 2020",5671,56,21,0.8
+2023,"both, daily part without 2020",5671,57,10,0.6
+2023,"both, daily part without 2020",5671,58,21,0.5
+2023,"both, daily part without 2020",5671,59,10,0.7
+2023,"both, daily part without 2020",5671,60,5,0.5
+2023,"both, daily part without 2020",5672,1,5,0.8
+2023,"both, daily part without 2020",5672,2,42,0.95
+2023,"both, daily part without 2020",5672,3,42,0.85
+2023,"both, daily part without 2020",5672,4,5,0.8
+2023,"both, daily part without 2020",5672,5,21,0.7
+2023,"both, daily part without 2020",5672,6,42,0.6
+2023,"both, daily part without 2020",5672,7,10,0.7
+2023,"both, daily part without 2020",5672,8,21,0.6
+2023,"both, daily part without 2020",5672,9,21,0.85
+2023,"both, daily part without 2020",5672,10,21,0.7
+2023,"both, daily part without 2020",5672,11,126,0.95
+2023,"both, daily part without 2020",5672,12,10,0.4
+2023,"both, daily part without 2020",5672,13,10,0.5
+2023,"both, daily part without 2020",5672,14,42,0.6
+2023,"both, daily part without 2020",5672,15,21,0.7
+2023,"both, daily part without 2020",5672,16,21,0.6
+2023,"both, daily part without 2020",5672,17,21,0.5
+2023,"both, daily part without 2020",5672,18,63,0.5
+2023,"both, daily part without 2020",5672,19,10,0.2
+2023,"both, daily part without 2020",5672,20,42,0.5
+2023,"both, daily part without 2020",5672,21,42,0.5
+2023,"both, daily part without 2020",5672,22,63,0.7
+2023,"both, daily part without 2020",5672,23,42,0.8
+2023,"both, daily part without 2020",5672,24,42,0.4
+2023,"both, daily part without 2020",5672,25,21,0.4
+2023,"both, daily part without 2020",5672,26,42,0.5
+2023,"both, daily part without 2020",5672,27,5,0.2
+2023,"both, daily part without 2020",5672,28,21,0.5
+2023,"both, daily part without 2020",5672,29,21,0.7
+2023,"both, daily part without 2020",5672,30,5,0.6
+2023,"both, daily part without 2020",5672,31,10,0.7
+2023,"both, daily part without 2020",5672,32,10,0.6
+2023,"both, daily part without 2020",5672,33,10,0.6
+2023,"both, daily part without 2020",5672,34,10,0.6
+2023,"both, daily part without 2020",5672,35,21,0.6
+2023,"both, daily part without 2020",5672,36,21,0.7
+2023,"both, daily part without 2020",5672,37,21,0.7
+2023,"both, daily part without 2020",5672,38,21,0.5
+2023,"both, daily part without 2020",5672,39,21,0.6
+2023,"both, daily part without 2020",5672,40,21,0.4
+2023,"both, daily part without 2020",5672,41,63,0.6
+2023,"both, daily part without 2020",5672,42,10,0.6
+2023,"both, daily part without 2020",5672,43,21,0.7
+2023,"both, daily part without 2020",5672,44,10,0.4
+2023,"both, daily part without 2020",5672,45,21,0.4
+2023,"both, daily part without 2020",5672,46,42,0.7
+2023,"both, daily part without 2020",5672,47,10,0.2
+2023,"both, daily part without 2020",5672,48,21,0.4
+2023,"both, daily part without 2020",5672,49,63,0.7
+2023,"both, daily part without 2020",5672,50,21,0.6
+2023,"both, daily part without 2020",5672,51,10,0.6
+2023,"both, daily part without 2020",5672,52,21,0.6
+2023,"both, daily part without 2020",5672,53,21,0.8
+2023,"both, daily part without 2020",5672,54,21,0.7
+2023,"both, daily part without 2020",5672,55,21,0.8
+2023,"both, daily part without 2020",5672,56,21,0.8
+2023,"both, daily part without 2020",5672,57,21,0.6
+2023,"both, daily part without 2020",5672,58,21,0.5
+2023,"both, daily part without 2020",5672,59,21,0.7
+2023,"both, daily part without 2020",5672,60,63,0.7
+2023,"both, daily part without 2020",5673,1,5,0.8
+2023,"both, daily part without 2020",5673,2,42,0.95
+2023,"both, daily part without 2020",5673,3,21,0.8
+2023,"both, daily part without 2020",5673,4,5,0.8
+2023,"both, daily part without 2020",5673,5,21,0.7
+2023,"both, daily part without 2020",5673,6,42,0.7
+2023,"both, daily part without 2020",5673,7,10,0.7
+2023,"both, daily part without 2020",5673,8,21,0.6
+2023,"both, daily part without 2020",5673,9,42,0.9
+2023,"both, daily part without 2020",5673,10,21,0.7
+2023,"both, daily part without 2020",5673,11,126,0.95
+2023,"both, daily part without 2020",5673,12,10,0.4
+2023,"both, daily part without 2020",5673,13,10,0.6
+2023,"both, daily part without 2020",5673,14,42,0.7
+2023,"both, daily part without 2020",5673,15,21,0.7
+2023,"both, daily part without 2020",5673,16,21,0.6
+2023,"both, daily part without 2020",5673,17,21,0.4
+2023,"both, daily part without 2020",5673,18,63,0.5
+2023,"both, daily part without 2020",5673,19,10,0.2
+2023,"both, daily part without 2020",5673,20,21,0.5
+2023,"both, daily part without 2020",5673,21,42,0.5
+2023,"both, daily part without 2020",5673,22,63,0.7
+2023,"both, daily part without 2020",5673,23,42,0.8
+2023,"both, daily part without 2020",5673,24,21,0.2
+2023,"both, daily part without 2020",5673,25,21,0.4
+2023,"both, daily part without 2020",5673,26,21,0.4
+2023,"both, daily part without 2020",5673,27,10,0.2
+2023,"both, daily part without 2020",5673,28,21,0.5
+2023,"both, daily part without 2020",5673,29,21,0.7
+2023,"both, daily part without 2020",5673,30,10,0.7
+2023,"both, daily part without 2020",5673,31,21,0.7
+2023,"both, daily part without 2020",5673,32,10,0.6
+2023,"both, daily part without 2020",5673,33,21,0.7
+2023,"both, daily part without 2020",5673,34,10,0.6
+2023,"both, daily part without 2020",5673,35,21,0.6
+2023,"both, daily part without 2020",5673,36,21,0.7
+2023,"both, daily part without 2020",5673,37,21,0.7
+2023,"both, daily part without 2020",5673,38,21,0.5
+2023,"both, daily part without 2020",5673,39,21,0.5
+2023,"both, daily part without 2020",5673,40,21,0.4
+2023,"both, daily part without 2020",5673,41,42,0.6
+2023,"both, daily part without 2020",5673,42,21,0.6
+2023,"both, daily part without 2020",5673,43,21,0.7
+2023,"both, daily part without 2020",5673,44,10,0.4
+2023,"both, daily part without 2020",5673,45,21,0.5
+2023,"both, daily part without 2020",5673,46,42,0.7
+2023,"both, daily part without 2020",5673,47,10,0.2
+2023,"both, daily part without 2020",5673,48,21,0.4
+2023,"both, daily part without 2020",5673,49,63,0.7
+2023,"both, daily part without 2020",5673,50,21,0.6
+2023,"both, daily part without 2020",5673,51,10,0.6
+2023,"both, daily part without 2020",5673,52,42,0.6
+2023,"both, daily part without 2020",5673,53,21,0.8
+2023,"both, daily part without 2020",5673,54,10,0.7
+2023,"both, daily part without 2020",5673,55,21,0.8
+2023,"both, daily part without 2020",5673,56,21,0.8
+2023,"both, daily part without 2020",5673,57,10,0.6
+2023,"both, daily part without 2020",5673,58,21,0.6
+2023,"both, daily part without 2020",5673,59,21,0.8
+2023,"both, daily part without 2020",5673,60,10,0.5
+2023,"both, daily part without 2020",5674,1,5,0.8
+2023,"both, daily part without 2020",5674,2,42,0.95
+2023,"both, daily part without 2020",5674,3,42,0.9
+2023,"both, daily part without 2020",5674,4,5,0.8
+2023,"both, daily part without 2020",5674,5,21,0.7
+2023,"both, daily part without 2020",5674,6,42,0.7
+2023,"both, daily part without 2020",5674,7,10,0.7
+2023,"both, daily part without 2020",5674,8,21,0.6
+2023,"both, daily part without 2020",5674,9,21,0.85
+2023,"both, daily part without 2020",5674,10,21,0.7
+2023,"both, daily part without 2020",5674,11,42,0.7
+2023,"both, daily part without 2020",5674,12,10,0.4
+2023,"both, daily part without 2020",5674,13,10,0.5
+2023,"both, daily part without 2020",5674,14,42,0.6
+2023,"both, daily part without 2020",5674,15,21,0.7
+2023,"both, daily part without 2020",5674,16,21,0.6
+2023,"both, daily part without 2020",5674,17,21,0.5
+2023,"both, daily part without 2020",5674,18,10,0.2
+2023,"both, daily part without 2020",5674,19,10,0.2
+2023,"both, daily part without 2020",5674,20,21,0.4
+2023,"both, daily part without 2020",5674,21,42,0.5
+2023,"both, daily part without 2020",5674,22,63,0.7
+2023,"both, daily part without 2020",5674,23,42,0.8
+2023,"both, daily part without 2020",5674,24,21,0.5
+2023,"both, daily part without 2020",5674,25,10,0.4
+2023,"both, daily part without 2020",5674,26,42,0.4
+2023,"both, daily part without 2020",5674,27,10,0.4
+2023,"both, daily part without 2020",5674,28,21,0.5
+2023,"both, daily part without 2020",5674,29,21,0.7
+2023,"both, daily part without 2020",5674,30,5,0.6
+2023,"both, daily part without 2020",5674,31,10,0.7
+2023,"both, daily part without 2020",5674,32,10,0.6
+2023,"both, daily part without 2020",5674,33,10,0.7
+2023,"both, daily part without 2020",5674,34,10,0.6
+2023,"both, daily part without 2020",5674,35,21,0.6
+2023,"both, daily part without 2020",5674,36,21,0.7
+2023,"both, daily part without 2020",5674,37,21,0.7
+2023,"both, daily part without 2020",5674,38,21,0.5
+2023,"both, daily part without 2020",5674,39,21,0.6
+2023,"both, daily part without 2020",5674,40,21,0.4
+2023,"both, daily part without 2020",5674,41,42,0.5
+2023,"both, daily part without 2020",5674,42,10,0.6
+2023,"both, daily part without 2020",5674,43,21,0.8
+2023,"both, daily part without 2020",5674,44,10,0.2
+2023,"both, daily part without 2020",5674,45,21,0.4
+2023,"both, daily part without 2020",5674,46,42,0.6
+2023,"both, daily part without 2020",5674,47,10,0.2
+2023,"both, daily part without 2020",5674,48,21,0.4
+2023,"both, daily part without 2020",5674,49,42,0.5
+2023,"both, daily part without 2020",5674,50,21,0.6
+2023,"both, daily part without 2020",5674,51,10,0.6
+2023,"both, daily part without 2020",5674,52,21,0.6
+2023,"both, daily part without 2020",5674,53,21,0.8
+2023,"both, daily part without 2020",5674,54,10,0.7
+2023,"both, daily part without 2020",5674,55,21,0.8
+2023,"both, daily part without 2020",5674,56,21,0.8
+2023,"both, daily part without 2020",5674,57,21,0.7
+2023,"both, daily part without 2020",5674,58,21,0.5
+2023,"both, daily part without 2020",5674,59,21,0.7
+2023,"both, daily part without 2020",5674,60,126,0.85
+2023,"both, daily part without 2020",5675,1,5,0.8
+2023,"both, daily part without 2020",5675,2,42,0.95
+2023,"both, daily part without 2020",5675,3,63,0.95
+2023,"both, daily part without 2020",5675,4,5,0.8
+2023,"both, daily part without 2020",5675,5,21,0.7
+2023,"both, daily part without 2020",5675,6,42,0.6
+2023,"both, daily part without 2020",5675,7,10,0.7
+2023,"both, daily part without 2020",5675,8,21,0.6
+2023,"both, daily part without 2020",5675,9,21,0.85
+2023,"both, daily part without 2020",5675,10,21,0.7
+2023,"both, daily part without 2020",5675,11,63,0.7
+2023,"both, daily part without 2020",5675,12,10,0.2
+2023,"both, daily part without 2020",5675,13,10,0.4
+2023,"both, daily part without 2020",5675,14,42,0.6
+2023,"both, daily part without 2020",5675,15,21,0.7
+2023,"both, daily part without 2020",5675,16,21,0.6
+2023,"both, daily part without 2020",5675,17,21,0.5
+2023,"both, daily part without 2020",5675,18,42,0.5
+2023,"both, daily part without 2020",5675,19,5,0.2
+2023,"both, daily part without 2020",5675,20,21,0.4
+2023,"both, daily part without 2020",5675,21,21,0.5
+2023,"both, daily part without 2020",5675,22,63,0.8
+2023,"both, daily part without 2020",5675,23,63,0.85
+2023,"both, daily part without 2020",5675,24,21,0.5
+2023,"both, daily part without 2020",5675,25,5,0.4
+2023,"both, daily part without 2020",5675,26,63,0.5
+2023,"both, daily part without 2020",5675,27,10,0.4
+2023,"both, daily part without 2020",5675,28,21,0.5
+2023,"both, daily part without 2020",5675,29,21,0.7
+2023,"both, daily part without 2020",5675,30,10,0.6
+2023,"both, daily part without 2020",5675,31,10,0.6
+2023,"both, daily part without 2020",5675,32,10,0.6
+2023,"both, daily part without 2020",5675,33,21,0.7
+2023,"both, daily part without 2020",5675,34,10,0.6
+2023,"both, daily part without 2020",5675,35,21,0.6
+2023,"both, daily part without 2020",5675,36,21,0.7
+2023,"both, daily part without 2020",5675,37,21,0.7
+2023,"both, daily part without 2020",5675,38,21,0.5
+2023,"both, daily part without 2020",5675,39,21,0.6
+2023,"both, daily part without 2020",5675,40,21,0.4
+2023,"both, daily part without 2020",5675,41,42,0.6
+2023,"both, daily part without 2020",5675,42,10,0.6
+2023,"both, daily part without 2020",5675,43,21,0.8
+2023,"both, daily part without 2020",5675,44,10,0.4
+2023,"both, daily part without 2020",5675,45,21,0.4
+2023,"both, daily part without 2020",5675,46,42,0.7
+2023,"both, daily part without 2020",5675,47,10,0.2
+2023,"both, daily part without 2020",5675,48,21,0.4
+2023,"both, daily part without 2020",5675,49,63,0.5
+2023,"both, daily part without 2020",5675,50,21,0.6
+2023,"both, daily part without 2020",5675,51,10,0.6
+2023,"both, daily part without 2020",5675,52,42,0.7
+2023,"both, daily part without 2020",5675,53,21,0.8
+2023,"both, daily part without 2020",5675,54,10,0.7
+2023,"both, daily part without 2020",5675,55,21,0.8
+2023,"both, daily part without 2020",5675,56,21,0.8
+2023,"both, daily part without 2020",5675,57,10,0.6
+2023,"both, daily part without 2020",5675,58,42,0.7
+2023,"both, daily part without 2020",5675,59,21,0.8
+2023,"both, daily part without 2020",5675,60,126,0.9
+2023,"both, daily part without 2020",5676,1,5,0.8
+2023,"both, daily part without 2020",5676,2,42,0.95
+2023,"both, daily part without 2020",5676,3,21,0.85
+2023,"both, daily part without 2020",5676,4,5,0.8
+2023,"both, daily part without 2020",5676,5,21,0.7
+2023,"both, daily part without 2020",5676,6,42,0.6
+2023,"both, daily part without 2020",5676,7,5,0.7
+2023,"both, daily part without 2020",5676,8,21,0.6
+2023,"both, daily part without 2020",5676,9,21,0.85
+2023,"both, daily part without 2020",5676,10,21,0.7
+2023,"both, daily part without 2020",5676,11,63,0.8
+2023,"both, daily part without 2020",5676,12,21,0.5
+2023,"both, daily part without 2020",5676,13,10,0.5
+2023,"both, daily part without 2020",5676,14,42,0.6
+2023,"both, daily part without 2020",5676,15,21,0.6
+2023,"both, daily part without 2020",5676,16,21,0.6
+2023,"both, daily part without 2020",5676,17,21,0.6
+2023,"both, daily part without 2020",5676,18,42,0.4
+2023,"both, daily part without 2020",5676,19,10,0.2
+2023,"both, daily part without 2020",5676,20,21,0.4
+2023,"both, daily part without 2020",5676,21,21,0.5
+2023,"both, daily part without 2020",5676,22,63,0.7
+2023,"both, daily part without 2020",5676,23,42,0.8
+2023,"both, daily part without 2020",5676,24,21,0.4
+2023,"both, daily part without 2020",5676,25,21,0.4
+2023,"both, daily part without 2020",5676,26,42,0.5
+2023,"both, daily part without 2020",5676,27,5,0.4
+2023,"both, daily part without 2020",5676,28,21,0.5
+2023,"both, daily part without 2020",5676,29,21,0.7
+2023,"both, daily part without 2020",5676,30,10,0.7
+2023,"both, daily part without 2020",5676,31,21,0.7
+2023,"both, daily part without 2020",5676,32,10,0.6
+2023,"both, daily part without 2020",5676,33,10,0.7
+2023,"both, daily part without 2020",5676,34,10,0.6
+2023,"both, daily part without 2020",5676,35,21,0.7
+2023,"both, daily part without 2020",5676,36,21,0.7
+2023,"both, daily part without 2020",5676,37,21,0.7
+2023,"both, daily part without 2020",5676,38,21,0.6
+2023,"both, daily part without 2020",5676,39,21,0.5
+2023,"both, daily part without 2020",5676,40,21,0.4
+2023,"both, daily part without 2020",5676,41,63,0.6
+2023,"both, daily part without 2020",5676,42,10,0.6
+2023,"both, daily part without 2020",5676,43,21,0.7
+2023,"both, daily part without 2020",5676,44,10,0.4
+2023,"both, daily part without 2020",5676,45,21,0.5
+2023,"both, daily part without 2020",5676,46,42,0.7
+2023,"both, daily part without 2020",5676,47,10,0.2
+2023,"both, daily part without 2020",5676,48,21,0.5
+2023,"both, daily part without 2020",5676,49,42,0.6
+2023,"both, daily part without 2020",5676,50,21,0.6
+2023,"both, daily part without 2020",5676,51,10,0.6
+2023,"both, daily part without 2020",5676,52,21,0.6
+2023,"both, daily part without 2020",5676,53,21,0.8
+2023,"both, daily part without 2020",5676,54,10,0.7
+2023,"both, daily part without 2020",5676,55,21,0.8
+2023,"both, daily part without 2020",5676,56,21,0.8
+2023,"both, daily part without 2020",5676,57,21,0.7
+2023,"both, daily part without 2020",5676,58,21,0.6
+2023,"both, daily part without 2020",5676,59,21,0.7
+2023,"both, daily part without 2020",5676,60,10,0.5
+2023,"both, daily part without 2020",5677,1,5,0.8
+2023,"both, daily part without 2020",5677,2,42,0.95
+2023,"both, daily part without 2020",5677,3,42,0.85
+2023,"both, daily part without 2020",5677,4,5,0.8
+2023,"both, daily part without 2020",5677,5,21,0.7
+2023,"both, daily part without 2020",5677,6,42,0.6
+2023,"both, daily part without 2020",5677,7,10,0.7
+2023,"both, daily part without 2020",5677,8,21,0.6
+2023,"both, daily part without 2020",5677,9,42,0.9
+2023,"both, daily part without 2020",5677,10,21,0.7
+2023,"both, daily part without 2020",5677,11,42,0.7
+2023,"both, daily part without 2020",5677,12,10,0.2
+2023,"both, daily part without 2020",5677,13,10,0.5
+2023,"both, daily part without 2020",5677,14,42,0.6
+2023,"both, daily part without 2020",5677,15,21,0.6
+2023,"both, daily part without 2020",5677,16,21,0.6
+2023,"both, daily part without 2020",5677,17,21,0.4
+2023,"both, daily part without 2020",5677,18,42,0.4
+2023,"both, daily part without 2020",5677,19,5,0.2
+2023,"both, daily part without 2020",5677,20,21,0.4
+2023,"both, daily part without 2020",5677,21,21,0.5
+2023,"both, daily part without 2020",5677,22,126,0.95
+2023,"both, daily part without 2020",5677,23,63,0.8
+2023,"both, daily part without 2020",5677,24,21,0.2
+2023,"both, daily part without 2020",5677,25,5,0.2
+2023,"both, daily part without 2020",5677,26,42,0.5
+2023,"both, daily part without 2020",5677,27,5,0.2
+2023,"both, daily part without 2020",5677,28,21,0.5
+2023,"both, daily part without 2020",5677,29,21,0.7
+2023,"both, daily part without 2020",5677,30,5,0.6
+2023,"both, daily part without 2020",5677,31,10,0.7
+2023,"both, daily part without 2020",5677,32,10,0.6
+2023,"both, daily part without 2020",5677,33,10,0.7
+2023,"both, daily part without 2020",5677,34,10,0.6
+2023,"both, daily part without 2020",5677,35,21,0.7
+2023,"both, daily part without 2020",5677,36,21,0.6
+2023,"both, daily part without 2020",5677,37,21,0.6
+2023,"both, daily part without 2020",5677,38,21,0.6
+2023,"both, daily part without 2020",5677,39,21,0.6
+2023,"both, daily part without 2020",5677,40,21,0.4
+2023,"both, daily part without 2020",5677,41,42,0.5
+2023,"both, daily part without 2020",5677,42,10,0.6
+2023,"both, daily part without 2020",5677,43,21,0.8
+2023,"both, daily part without 2020",5677,44,10,0.4
+2023,"both, daily part without 2020",5677,45,21,0.4
+2023,"both, daily part without 2020",5677,46,63,0.7
+2023,"both, daily part without 2020",5677,47,10,0.2
+2023,"both, daily part without 2020",5677,48,21,0.5
+2023,"both, daily part without 2020",5677,49,63,0.7
+2023,"both, daily part without 2020",5677,50,21,0.6
+2023,"both, daily part without 2020",5677,51,10,0.6
+2023,"both, daily part without 2020",5677,52,42,0.6
+2023,"both, daily part without 2020",5677,53,21,0.8
+2023,"both, daily part without 2020",5677,54,21,0.7
+2023,"both, daily part without 2020",5677,55,21,0.8
+2023,"both, daily part without 2020",5677,56,21,0.8
+2023,"both, daily part without 2020",5677,57,10,0.6
+2023,"both, daily part without 2020",5677,58,21,0.6
+2023,"both, daily part without 2020",5677,59,21,0.8
+2023,"both, daily part without 2020",5677,60,63,0.7
+2023,"both, daily part without 2020",5678,1,5,0.8
+2023,"both, daily part without 2020",5678,2,42,0.95
+2023,"both, daily part without 2020",5678,3,21,0.85
+2023,"both, daily part without 2020",5678,4,5,0.8
+2023,"both, daily part without 2020",5678,5,21,0.7
+2023,"both, daily part without 2020",5678,6,42,0.6
+2023,"both, daily part without 2020",5678,7,5,0.7
+2023,"both, daily part without 2020",5678,8,21,0.6
+2023,"both, daily part without 2020",5678,9,21,0.85
+2023,"both, daily part without 2020",5678,10,21,0.7
+2023,"both, daily part without 2020",5678,11,63,0.8
+2023,"both, daily part without 2020",5678,12,10,0.4
+2023,"both, daily part without 2020",5678,13,10,0.5
+2023,"both, daily part without 2020",5678,14,63,0.7
+2023,"both, daily part without 2020",5678,15,21,0.7
+2023,"both, daily part without 2020",5678,16,21,0.6
+2023,"both, daily part without 2020",5678,17,21,0.5
+2023,"both, daily part without 2020",5678,18,42,0.4
+2023,"both, daily part without 2020",5678,19,5,0.2
+2023,"both, daily part without 2020",5678,20,21,0.4
+2023,"both, daily part without 2020",5678,21,42,0.5
+2023,"both, daily part without 2020",5678,22,126,0.9
+2023,"both, daily part without 2020",5678,23,42,0.8
+2023,"both, daily part without 2020",5678,24,21,0.4
+2023,"both, daily part without 2020",5678,25,10,0.4
+2023,"both, daily part without 2020",5678,26,42,0.4
+2023,"both, daily part without 2020",5678,27,5,0.2
+2023,"both, daily part without 2020",5678,28,21,0.5
+2023,"both, daily part without 2020",5678,29,21,0.7
+2023,"both, daily part without 2020",5678,30,5,0.6
+2023,"both, daily part without 2020",5678,31,21,0.7
+2023,"both, daily part without 2020",5678,32,10,0.5
+2023,"both, daily part without 2020",5678,33,21,0.7
+2023,"both, daily part without 2020",5678,34,10,0.6
+2023,"both, daily part without 2020",5678,35,21,0.7
+2023,"both, daily part without 2020",5678,36,21,0.7
+2023,"both, daily part without 2020",5678,37,21,0.7
+2023,"both, daily part without 2020",5678,38,21,0.5
+2023,"both, daily part without 2020",5678,39,21,0.6
+2023,"both, daily part without 2020",5678,40,21,0.4
+2023,"both, daily part without 2020",5678,41,42,0.6
+2023,"both, daily part without 2020",5678,42,21,0.6
+2023,"both, daily part without 2020",5678,43,21,0.8
+2023,"both, daily part without 2020",5678,44,21,0.4
+2023,"both, daily part without 2020",5678,45,21,0.4
+2023,"both, daily part without 2020",5678,46,42,0.7
+2023,"both, daily part without 2020",5678,47,10,0.2
+2023,"both, daily part without 2020",5678,48,21,0.5
+2023,"both, daily part without 2020",5678,49,63,0.6
+2023,"both, daily part without 2020",5678,50,21,0.6
+2023,"both, daily part without 2020",5678,51,10,0.6
+2023,"both, daily part without 2020",5678,52,21,0.6
+2023,"both, daily part without 2020",5678,53,21,0.8
+2023,"both, daily part without 2020",5678,54,10,0.7
+2023,"both, daily part without 2020",5678,55,21,0.8
+2023,"both, daily part without 2020",5678,56,21,0.8
+2023,"both, daily part without 2020",5678,57,10,0.6
+2023,"both, daily part without 2020",5678,58,21,0.5
+2023,"both, daily part without 2020",5678,59,10,0.7
+2023,"both, daily part without 2020",5678,60,63,0.7
+2023,"both, daily part without 2020",5679,1,10,0.8
+2023,"both, daily part without 2020",5679,2,42,0.95
+2023,"both, daily part without 2020",5679,3,21,0.8
+2023,"both, daily part without 2020",5679,4,5,0.8
+2023,"both, daily part without 2020",5679,5,21,0.7
+2023,"both, daily part without 2020",5679,6,42,0.7
+2023,"both, daily part without 2020",5679,7,10,0.7
+2023,"both, daily part without 2020",5679,8,21,0.6
+2023,"both, daily part without 2020",5679,9,21,0.85
+2023,"both, daily part without 2020",5679,10,21,0.7
+2023,"both, daily part without 2020",5679,11,63,0.8
+2023,"both, daily part without 2020",5679,12,10,0.4
+2023,"both, daily part without 2020",5679,13,10,0.5
+2023,"both, daily part without 2020",5679,14,42,0.6
+2023,"both, daily part without 2020",5679,15,21,0.7
+2023,"both, daily part without 2020",5679,16,21,0.6
+2023,"both, daily part without 2020",5679,17,21,0.5
+2023,"both, daily part without 2020",5679,18,63,0.4
+2023,"both, daily part without 2020",5679,19,21,0.2
+2023,"both, daily part without 2020",5679,20,21,0.4
+2023,"both, daily part without 2020",5679,21,42,0.6
+2023,"both, daily part without 2020",5679,22,63,0.8
+2023,"both, daily part without 2020",5679,23,42,0.8
+2023,"both, daily part without 2020",5679,24,21,0.5
+2023,"both, daily part without 2020",5679,25,5,0.2
+2023,"both, daily part without 2020",5679,26,42,0.5
+2023,"both, daily part without 2020",5679,27,10,0.4
+2023,"both, daily part without 2020",5679,28,21,0.5
+2023,"both, daily part without 2020",5679,29,21,0.7
+2023,"both, daily part without 2020",5679,30,10,0.6
+2023,"both, daily part without 2020",5679,31,10,0.7
+2023,"both, daily part without 2020",5679,32,10,0.6
+2023,"both, daily part without 2020",5679,33,10,0.7
+2023,"both, daily part without 2020",5679,34,10,0.6
+2023,"both, daily part without 2020",5679,35,21,0.6
+2023,"both, daily part without 2020",5679,36,21,0.7
+2023,"both, daily part without 2020",5679,37,21,0.6
+2023,"both, daily part without 2020",5679,38,21,0.5
+2023,"both, daily part without 2020",5679,39,21,0.5
+2023,"both, daily part without 2020",5679,40,21,0.4
+2023,"both, daily part without 2020",5679,41,42,0.6
+2023,"both, daily part without 2020",5679,42,10,0.6
+2023,"both, daily part without 2020",5679,43,21,0.7
+2023,"both, daily part without 2020",5679,44,10,0.4
+2023,"both, daily part without 2020",5679,45,21,0.4
+2023,"both, daily part without 2020",5679,46,126,0.9
+2023,"both, daily part without 2020",5679,47,10,0.2
+2023,"both, daily part without 2020",5679,48,21,0.4
+2023,"both, daily part without 2020",5679,49,63,0.6
+2023,"both, daily part without 2020",5679,50,21,0.6
+2023,"both, daily part without 2020",5679,51,10,0.5
+2023,"both, daily part without 2020",5679,52,21,0.6
+2023,"both, daily part without 2020",5679,53,21,0.8
+2023,"both, daily part without 2020",5679,54,10,0.7
+2023,"both, daily part without 2020",5679,55,21,0.8
+2023,"both, daily part without 2020",5679,56,10,0.8
+2023,"both, daily part without 2020",5679,57,21,0.6
+2023,"both, daily part without 2020",5679,58,21,0.6
+2023,"both, daily part without 2020",5679,59,21,0.7
+2023,"both, daily part without 2020",5679,60,10,0.6
