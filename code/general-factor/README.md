@@ -30,6 +30,10 @@ python reversal_table.py
 
 The script `signed_autocorrelation.jl` scores SPY, the 44-stock portfolio, the 491 stocks and the factor coordinates and stock residuals of the general factor model. It computes the correlation between the signed growth rates of consecutive days, a 95% band around zero that allows for changing volatility, and the variance ratio at 21 days. Each series is scored on all days, without 2020 and without February through April 2020. The estimates for every series are in [signed-autocorrelation.csv](results/signed-autocorrelation.csv).
 
+## Fitted settings for single assets
+
+Supplementary Table S31 gives the fitted reversal term, the settings chosen by the 100 searches and the GARCH estimates. To write the table from the saved fits, run `python fitted_settings_table.py` in `code/general-factor`. The script reads `replay-single-settings.csv`, `replay-search-counts.csv`, `garch-fit.csv` and `garch-t-fit.csv` in the `results` folder. The settings file stores the pull γ of the reversal term in the column `kappa`.
+
 ## Recall errors for imperfect recall
 
 Supplementary Table S2 compares recall errors of 0, 3, 5, 8 and 12 states for SPY, without the reversal term or jump episodes. Run these commands in `code/general-factor` with the data and dependencies under Study setup.
