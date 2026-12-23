@@ -30,6 +30,17 @@ python reversal_table.py
 
 The script `signed_autocorrelation.jl` scores SPY, the 44-stock portfolio, the 491 stocks and the factor coordinates and stock residuals of the general factor model. It computes the correlation between the signed growth rates of consecutive days, a 95% band around zero that allows for changing volatility, and the variance ratio at 21 days. Each series is scored on all days, without 2020 and without February through April 2020. The estimates for every series are in [signed-autocorrelation.csv](results/signed-autocorrelation.csv).
 
+## Recall errors for imperfect recall
+
+The second table of Appendix B compares recall errors of 0, 3, 5, 8 and 12 states for SPY, without the reversal term or jump episodes. Run these commands in `code/general-factor` with the data and dependencies under Study setup.
+
+~~~sh
+julia --project=. -t auto --startup-file=no recall_width.jl
+python recall_width_table.py
+~~~
+
+For each recall error, the script `recall_width.jl` runs one search for the buffer length and replay probability with seed 5660 and draws 100 paths with seeds 88001 through 88100. The chosen settings and scores are in [recall-width.csv](results/recall-width.csv).
+
 ## Replay searches for single assets and the 491-stock panel
 
 To refresh the summary, tables and figures from the saved results, run the four Python commands below in `code/general-factor` with the dependencies under Study setup. They read the compact replay files alongside the original generator results. The validation script also refits the two volatility benchmarks, and the plotting script refreshes other exhibits along with the two multi-asset figures.

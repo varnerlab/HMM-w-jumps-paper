@@ -1,28 +1,27 @@
 \subsection{The multi-asset extension with shared factors}\label{sec:method-sim}
 To generalize synthetic path generation beyond a single asset, we began with the single-index construction of our earlier study~\cite{sharpe1963,jumphmmv2}. On each simulated day the market generator draws one SPY growth rate for the entire panel. Each stock inherits a share of that movement through its fitted market loading $\beta_i$, together with its own intercept and a residual drawn from its historical market-regression residuals. A large market move can therefore affect every stock on the same day, even when the residuals are sampled independently. The difficulty arises when two companies respond to the same change in oil prices or to a disturbance confined to their industry. If SPY explains only part of that movement, independently resampling the residuals loses the rest of their shared variation. This is the reason for introducing additional common factors.
 
-The general factor model represents each stock's growth rate as the sum of market, economic, sector and stock-specific contributions~\cite{cheme5660factor,cheme5660ps6}. Let $G$ contain annualized daily log growth rates for $n$ stocks over $T$ trading days, with one stock per column. On day $t$, $g_m(t)$ denotes the market growth rate, $x_k(t)$ the movement in economic factor $k$, and $f_s(t)$ the movement in sector factor $s$. Each stock has its own intercept $\alpha_i$, market loading $\beta_i$, economic loadings $\eta_{ik}$ and sector loadings $\delta_{is}$. We fit the stock-specific generator directly to $u_i(t)$, the residual after accounting for these exposures. With $K$ economic series and $S$ sectors the decomposition takes the following form.
+The general factor model represents each stock's growth rate as the sum of market, economic, sector and stock-specific contributions~\cite{cheme5660factor,cheme5660ps6}. Let $G_{i,t}$ denote the annualized daily log growth rate of stock $i$ on trading day $t$, and let the matrix $\mathbf{G}$ with entries $\mathbf{G}_{ti}=G_{i,t}$ hold one trading day per row and one stock per column. On day $t$, $g_m(t)$ denotes the market growth rate, $x_k(t)$ the movement in economic factor $k$, and $f_s(t)$ the movement in sector factor $s$. Each stock has its own intercept $\alpha_i$, market loading $\beta_i$, economic loadings $\eta_{ik}$ and sector loadings $\zeta_{is}$. We fit the stock-specific generator directly to $u_i(t)$, the residual after accounting for these exposures. With $K$ economic series and $S$ sectors the decomposition is:
 \begin{equation}
-G_{ti}=\alpha_i+\beta_i g_m(t)+\sum_{k=1}^K\eta_{ik}x_k(t)
-       +\sum_{s=1}^S\delta_{is}f_s(t)+u_i(t).
+G_{i,t}=\alpha_i+\beta_i g_m(t)+\sum_{k=1}^K\eta_{ik}x_k(t)
+       +\sum_{s=1}^S\zeta_{is}f_s(t)+u_i(t).
 \label{eq:general}
 \end{equation}
 The sector to which a stock belongs determines which sector average it helps to construct. It does not restrict the stock to a single sector loading. A utility, for example, can respond to a common energy-sector movement after its exposures to the market and the price of crude oil have already been accounted for. The order of estimation gives this interpretation to the terms in Eq.~\eqref{eq:general}.
 
-\subsubsection{Identifying the factor model}
 We identified the model in three least-squares steps that distinguish the construction of each sector series from a stock's exposure to it (Algorithm~\ref{alg:identify-market}). First, for each stock we estimated the intercept and the loadings on the observed market and economic series using the dates on which that stock was present. The residual on a given day is the part of the stock's movement left unexplained by those series. Second, we used the cross-section of these residuals to estimate a common movement for each sector on that day. Regressing on the sector membership indicators without an intercept gives the mean residual of the available members of each sector, requiring at least one observed member per sector and day. Third, we regressed each stock's residual history on all the resulting sector series. This final time-series fit gives its sector loadings and leaves the residual to be modeled independently for that stock. We required full column rank for the regressions that estimated stock loadings.
 
 \begin{algorithm}[htbp]
 \caption{Identify the general factor model.}\label{alg:identify-market}
 \begin{algorithmic}[1]\small
-\REQUIRE Stock rates $G$ from each stock's entry through the end of training (dates $I_i$), market $g_m$ and economic series $x$ on all dates, sector labels, and settings for Algorithm~\ref{alg:identify-one}. Let $\epsilon_{\rm mach}$ denote machine precision.
-\STATE Form $X=[\mathbf{1},g_m,x]$. Set $B_{is}=1$ if stock $i$ belongs to sector $s$ and $B_{is}=0$ otherwise.
+\REQUIRE Stock growth rates $\mathbf{G}$ from each stock's entry through the end of training (dates $I_i$), market $g_m$ and economic series $x$ on all dates, sector labels, and settings for Algorithm~\ref{alg:identify-one}. Let $\epsilon_{\rm mach}$ denote machine precision.
+\STATE Form $X=[\mathbf{1},g_m,x]$. Set $L_{is}=1$ if stock $i$ belongs to sector $s$ and $L_{is}=0$ otherwise.
 \FOR{each stock $i$}
-    \STATE Regress $G_{I_i,i}$ on $X_{I_i,\cdot}$. Store the coefficients in $\Theta_{\cdot i}$ and the residuals in $E_{I_i,i}$.
+    \STATE Regress $\mathbf{G}_{I_i,i}$ on $X_{I_i,\cdot}$. Store the coefficients in $\Theta_{\cdot i}$ and the residuals in $E_{I_i,i}$.
 \ENDFOR
 \FOR{each date $t$}
-    \STATE Let $J_t=\{i:t\in I_i\}$ be the stocks observed on that date.
-    \STATE Regress $E_{t,J_t}^{\top}$ on $B_{J_t,\cdot}$ without an intercept. Store the sector means in row $t$ of $F$.
+    \STATE Let $\mathcal{A}_t=\{i:t\in I_i\}$ be the stocks observed on that date.
+    \STATE Regress $E_{t,\mathcal{A}_t}^{\top}$ on $L_{\mathcal{A}_t,\cdot}$ without an intercept. Store the sector means in row $t$ of $F$.
 \ENDFOR
 \FOR{each stock $i$}
     \STATE Regress $E_{I_i,i}$ on $F_{I_i,\cdot}$ without an intercept. Store the loadings in $D_{\cdot i}$ and residuals in $U_{I_i,i}$.
@@ -35,7 +34,7 @@ We identified the model in three least-squares steps that distinguish the constr
     \STATE Fit a factor generator to $Z_{\cdot j}$, or to its shocks, using Algorithm~\ref{alg:identify-one}. For the replay model, choose its buffer length and replay probability on the same series.
 \ENDFOR
 \FOR{each stock $i$}
-    \IF{$\|U_{I_i,i}\|_2\leq32\,\epsilon_{\rm mach}\|G_{I_i,i}\|_2$}
+    \IF{$\|U_{I_i,i}\|_2\leq32\,\epsilon_{\rm mach}\|\mathbf{G}_{I_i,i}\|_2$}
         \STATE Use a generator that emits zero for stock $i$'s residual.
     \ELSE
         \STATE Fit a residual generator to $U_{I_i,i}$, or to its shocks, as for a factor coordinate.
@@ -48,20 +47,19 @@ We identified the model in three least-squares steps that distinguish the constr
 The fitted factors can themselves move together. Drawing each independently in its original units would remove that source of dependence before any stock's loadings were applied. We therefore used a Cholesky factor $A$ of the historical covariance to express the centered factor series in coordinates $Z$ with mean zero and identity sample covariance. We fitted a single-series generator to each coordinate and used $A$ to mix the simulated paths back into factor units. Independent simulations of the coordinates impose a stronger assumption than the absence of linear correlation in training. In particular, if their simulated covariance is $V$, mixing gives $AVA^\top$, so reproducing the target $AA^\top$ requires identity coordinate covariance in the population and is subject to sampling variation on a finite path. Since the ordering determines which linear combinations receive their own heavy-tailed generators, we kept the market first, followed by the economic series and then the sectors in alphabetical order.
 
 \FloatBarrier
-\subsubsection{Simulating a joint market}
 To simulate a joint market we drew one set of factor paths for the entire panel and a separate residual path for each stock (Algorithm~\ref{alg:draw-market}). In the replay model every factor coordinate and every stock residual has its own buffer, with a length and replay probability chosen on that series, and its own reversal term. The factor coordinates share one pull $\gamma$ and decay $\rho$, and the stock residuals share another. Applying the stock-specific loadings to the same daily factor draws determines which movements the stocks share. Adding each intercept and residual gives the stock growth rates in Eq.~\eqref{eq:general}, which we compounded into prices by Eq.~\eqref{eq:single-asset}. Restricting the factor model to SPY sets both sums in Eq.~\eqref{eq:general} to zero and leaves a generator fitted to each stock's market-regression residual. Adding the sector or economic block alone identifies what that block contributes beyond SPY. We also compared the full construction with direct draws from generators fitted to the original factor series, so the loadings were held fixed while the source of contemporaneous factor dependence changed. For this comparison the simulation rule uses $Z=Y$, $\mu=0$ and $A=I$.
 
 \begin{algorithm}[htbp]
 \caption{Simulate growth rates and price paths for a joint market.}\label{alg:draw-market}
 \begin{algorithmic}[1]\small
-\REQUIRE Outputs of Algorithm~\ref{alg:identify-market}, $H$ trading days, positive initial stock prices $S_i(0)$, and time step $\Delta t$ in years.
+\REQUIRE Outputs of Algorithm~\ref{alg:identify-market}, $H$ trading days, positive initial stock prices $P^*_{i,0}$, and time step $\Delta t$ in years.
 \STATE Run Algorithm~\ref{alg:draw-one} independently for each factor coordinate over $H$ days, and for the replay model pass the path through its reversal term. Stack the paths as columns of $Z^*$ and form $Y^*=\mathbf{1}\mu^\top+Z^*A^\top$.
 \STATE Read the market, economic and sector columns from $Y^*$ in training order. Form $X^*=[\mathbf{1},g_m^*,x^*]$ and let $F^*$ hold the sector draws.
 \STATE For each stock $i$, simulate its stock-specific generator over $H$ days in the same way. Put the path in column $i$ of $U^*$, using zeros for a deterministic residual.
-\STATE Compute $G^*=X^*\Theta+F^*D+U^*$.
+\STATE Compute $\mathbf{G}^*=X^*\Theta+F^*D+U^*$.
 \FOR{$t=1,\dots,H$}
-\STATE For every stock $i$, set $S_i(t)=S_i(t-1)\exp(G^*_{ti}\Delta t)$.
+\STATE For every stock $i$, set $P^*_{i,t}=P^*_{i,t-1}\exp(\mathbf{G}^*_{ti}\Delta t)$.
 \ENDFOR
-\ENSURE Shared factor paths, stock growth rates $G^*$ and prices $S_i(0),\dots,S_i(H)$.
+\ENSURE Shared factor paths, stock growth rates $\mathbf{G}^*$ and prices $P^*_{i,0},\dots,P^*_{i,H}$.
 \end{algorithmic}
 \end{algorithm}

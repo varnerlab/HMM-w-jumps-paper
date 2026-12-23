@@ -39,10 +39,10 @@ def main_table(fixed):
                 "General", "Gaussian", "Student-$t$", "Vine", r"\shortstack{Historical\\blocks}")]
     measures = [("Within-sector correlation error","within_error",3),
                 ("Across-sector correlation error","across_error",3),
-                (r"Basket lag one, $g_t$","signed1",3), (r"Basket lag one, $|g_t|$","magnitude1",3),
-                (r"Basket ACF error, $g_t$","signed",3), (r"Basket ACF error, $|g_t|$","magnitude",3),
-                ("Basket excess kurtosis","excess_kurtosis",2), (r"Joint stock losses (\%)","joint",2),
-                (rf"{horizon}-day basket 5th pct. (\%)","q05",2), (r"Below training cutoff (\%)","below",2)]
+                (r"Portfolio lag one, $g_t$","signed1",3), (r"Portfolio lag one, $|g_t|$","magnitude1",3),
+                (r"Portfolio ACF error, $g_t$","signed",3), (r"Portfolio ACF error, $|g_t|$","magnitude",3),
+                ("Portfolio excess kurtosis","excess_kurtosis",2), (r"Joint stock losses (\%)","joint",2),
+                (rf"{horizon}-day portfolio 5th pct. (\%)","q05",2), (r"Below training cutoff (\%)","below",2)]
     for w in SPY_WINDOWS:
         rows.extend([r"\midrule",group(HEADINGS[w],9)])
         scores = fixed[fixed.window==w].groupby("model")
@@ -142,7 +142,7 @@ def rolling_table(blocks):
     rows = []
     for label,key,digits in [("Within-sector correlation error","within_error",3),
                              ("Across-sector correlation error","across_error",3),
-                             (rf"Fifth percentile of {horizon}-day basket log changes (\%)","q05",2)]:
+                             (rf"Fifth percentile of {horizon}-day portfolio log changes (\%)","q05",2)]:
         if rows:
             rows.append(r"\midrule")
         rows.append(group(label,6))

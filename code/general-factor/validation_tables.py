@@ -179,7 +179,7 @@ def spy_description():
 
 def spy_comparison(single, direct):
     models = [("Resample","Resamp."),("Gaussian iid","Gaussian"),("Laplace iid","Laplace"),
-              ("GARCH",r"\shortstack{GARCH\\Normal}"),("t-GARCH",r"\shortstack{GARCH\\Student-$t$}"),("GRU","GRU"),("Semi-Markov",r"\shortstack{Semi-\\Markov}"),
+              ("GARCH",r"\shortstack{GARCH\\Gaussian}"),("t-GARCH",r"\shortstack{GARCH\\Student-$t$}"),("GRU","GRU"),("Semi-Markov",r"\shortstack{Semi-\\Markov}"),
               ("Ordinary","HMM-NJ"),("Unconditional","HMM-WJ"),("Replay and reversal",r"\shortstack{HMM\\replay}")]
     replay = means(DATA, "single")
     periods = ["2016--2024 training (2,263 days)", "2025 (249 days)", "2026 through November 24 (225 days)"]
