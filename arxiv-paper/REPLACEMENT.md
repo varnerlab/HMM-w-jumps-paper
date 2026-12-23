@@ -16,7 +16,7 @@ The build synchronizes the submission text with the typeset abstract and enforce
 
 ## Comments
 
-91 pages, 6 figures, 8 tables, 4 algorithms, 2 supplementary figures and 43 supplementary tables. Adds a replay buffer and a reversal term to a hidden Markov model of daily equity growth rates and uses it as the daily generator of a general factor model for 491 stocks. Tests how buffer length changes the timing of large moves at a fixed long-run distribution of daily shocks, and which part of the buffer changes portfolio losses. Compares the replay model with Gaussian and Student-t GARCH on the stylized facts, the one-day distribution and 21-day losses, and compares 21-day portfolio losses retrospectively with Gaussian and Student-t GARCH and a three-state hidden Markov model, also with stocks chosen from earlier index lists. Builds on arXiv:2603.10202.
+95 pages, 6 figures, 8 tables, 4 algorithms, 2 supplementary figures and 45 supplementary tables. Adds a replay buffer and a reversal term to a hidden Markov model of daily equity growth rates and uses it as the daily generator of a general factor model for 491 stocks. Tests how buffer length changes the timing of large moves at a fixed long-run distribution of daily shocks, and which part of the buffer changes portfolio losses. Compares the replay model with Gaussian and Student-t GARCH on the stylized facts, the one-day distribution and 21-day losses, and compares 21-day portfolio losses retrospectively with Gaussian and Student-t GARCH and a three-state hidden Markov model, also with stocks chosen from earlier index lists. Compares SPY paths with resampled blocks of the training history. Builds on arXiv:2603.10202.
 
 ## Relation to arXiv:2603.10202
 

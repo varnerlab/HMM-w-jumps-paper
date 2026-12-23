@@ -4,7 +4,7 @@ The experiment fits SPY and 491 stock tickers in 11 sectors over their available
 
 ## Rebuilding the paper
 
-The saved results in `results`, `experiments/replay-review-2026-12-23/results` and `experiments/index-membership-2026-12-23/results` are enough to rebuild every table and every figure except the schematic (Figure 2). Run these commands in `code/general-factor` with the Python packages listed under Study setup. They read saved results only, apart from two scripts. The `validation_tables.py` script refits the SPY volatility benchmarks, and the `stress_uncertainty.py` script repeats a bootstrap with a fixed seed.
+The saved results in `results`, `experiments/replay-review-2026-12-23/results`, `experiments/index-membership-2026-12-23/results` and `experiments/peer-review-2026-12-23/results` are enough to rebuild every table and every figure except the schematic (Figure 2). Run these commands in `code/general-factor` with the Python packages listed under Study setup. They read saved results only, apart from two scripts. The `validation_tables.py` script refits the SPY volatility benchmarks, and the `stress_uncertainty.py` script repeats a bootstrap with a fixed seed.
 
 ~~~sh
 python generator_study_tables.py
@@ -66,6 +66,8 @@ We did not repeat the full set of simulations from an empty directory for this r
 The scripts in [experiments/replay-review-2026-12-23](experiments/replay-review-2026-12-23/README.md) test how the main results depend on single modeling choices. They supply the memory control of the 44-stock portfolio (Table 7), the one-day row of the buffer-length table (Table 3) and the tables and figure of Appendix G. They ran after the main comparison was complete and are exploratory.
 
 The scripts in [experiments/index-membership-2026-12-23](experiments/index-membership-2026-12-23/README.md) repeat the portfolio comparison with stocks chosen from the S&P 500 list published before each test year (Supplementary Table S43). The `additional_tables.py` script writes the table from the saved scores.
+
+The scripts in [experiments/peer-review-2026-12-23](experiments/peer-review-2026-12-23/README.md) compare the SPY paths with resampled blocks of the training history, measure skewness and the rise in volatility after losses, and vary the buffer length with the reversal term included (Supplementary Tables S44 and S45). The `additional_tables.py` script also writes these two tables.
 
 ## SPY buffer length and the daily return distribution
 

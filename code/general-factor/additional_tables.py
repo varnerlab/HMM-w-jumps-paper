@@ -1,7 +1,8 @@
 """Write the tables of the appendix on additional analyses.
 
 The results come from experiments/replay-review-2026-12-23/results, and those with earlier index lists from
-experiments/index-membership-2026-12-23/results.
+experiments/index-membership-2026-12-23/results. The comparison with block resampling and the buffer lengths with the
+reversal term come from experiments/peer-review-2026-12-23/results.
 
 Usage: python additional_tables.py [NAME ...]
 Without names the script writes every table. With names it writes only those tables, for example `reversal-parts`.
@@ -13,6 +14,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 NEW = HERE / "experiments/replay-review-2026-12-23/results"
 LISTS = HERE / "experiments/index-membership-2026-12-23/results"
+REVIEW = HERE / "experiments/peer-review-2026-12-23/results"
 TABLE = HERE.parents[1] / "arxiv-paper/sections/general-factor"
 YEARS = ["2021", "2022", "2023", "2024", "2025", "2026"]
 TEXT = {"fit": str, "window": str}
@@ -325,7 +327,38 @@ def index_lists():
     write("index-lists", "lrrrrrrrrrr", ["Generator", "Main", "Others", "Main", "Others", "Range", "Replay smaller", "Score", "Main", "Others", "Replay smaller"], lines, top)
 
 
-WRITERS = {"index-lists": index_lists, "reversal-settings": reversal_settings, "observed-resampling": observed_resampling, "simple-estimates": simple_estimates, "garch-starts": garch_starts, "spy-garch": spy_garch, "reversal-parts": reversal_parts, "refit-2026": refit_2026, "portfolio-changes": portfolio_changes,
+def spy_blocks():
+    """SPY paths of each model and blocks of consecutive training days, scored in every period."""
+    d = pd.read_csv(REVIEW / "spy-blocks.csv", dtype=TEXT)
+    names = {"HMM-NJ": "HMM-NJ", "Buffer": "Replay buffer", "Replay": "Replay model", "GARCH": "Gaussian GARCH", "t-GARCH": "Student-$t$ GARCH"}
+    periods = {"Training": "2016--2024 training (2,263 days)", "2025": "2025 (249 days)", "2026": "2026 through November 24 (225 days)"}
+    lines = []
+    for w, period in periods.items():
+        lines += [*([r"\midrule"] if lines else []), rf"\multicolumn{{12}}{{l}}{{\emph{{{period}}}}} \\"]
+        for r in d[d.window == w].itertuples():
+            observed = r.model == "Observed"
+            label = "Observed" if observed else f"Blocks of {r.block} days" if r.model == "Blocks" else names[r.model]
+            errors = ["---"] * 2 if observed else [f"{r.acf:.3f}", f"{r.signed_acf:.3f}"]
+            lines.append(row(label, *errors, f"{r.kurt:.1f}", f"{r.kurt_median:.1f}", "---" if observed else f"{r.ks:.3f}", f"{r.calm:.1f}", f"{r.equal_months:.1f}",
+                             f"{r.repeat:.1f}", f"{r.q05:.2f}", f"{round(r.skewness, 2) + 0:.2f}", f"{round(r.after_loss, 3) + 0:.3f}")) # adding zero removes the sign of -0.00
+    top = r" & \multicolumn{2}{c}{ACF error} & \multicolumn{2}{c}{Ex. kurt.} & & & & & & & \\" + "\n" + r"\cmidrule(lr){2-3}\cmidrule(lr){4-5}"
+    write("spy-blocks", "lrrrrrrrrrrr", ["Generator", "$|g_t|$", "$g_t$", "Mean", "Median", "KS", r"Calm (\%)", r"Equal (\%)", r"Repeat (\%)", "5th pct.", "Skew.", "After loss"], lines, top)
+
+
+def buffer_reversal():
+    """Large SPY moves at each buffer length when the replay model includes the reversal term."""
+    lines = []
+    for r in pd.read_csv(REVIEW / "buffer-length-reversal.csv").itertuples():
+        observed = r.buffer == 0
+        errors = ["---"] * 2 if observed else [f"{r.signed_acf:.3f}", f"{r.acf:.3f}"]
+        label = "SPY" if observed else f"Replay model, {r.buffer} day{'' if r.buffer == 1 else 's'}"
+        lines.append(row(label, f"{r.large:.2f}", f"{r.repeat:.1f}", f"{r.calm:.1f}", f"{r.equal_months:.1f}", f"{r.volatility:.1f}", f"{r.kurt:.2f}", *errors))
+        if observed:
+            lines.append(r"\midrule")
+    write("buffer-reversal", "lrrrrrrrr", ["Series", r"Large (\%)", r"Repeat (\%)", r"Calm (\%)", r"Equal (\%)", r"Vol. (\%)", "Ex. kurt.", "Signed", "Absolute"], lines)
+
+
+WRITERS = {"spy-blocks": spy_blocks, "buffer-reversal": buffer_reversal, "index-lists": index_lists, "reversal-settings": reversal_settings, "observed-resampling": observed_resampling, "simple-estimates": simple_estimates, "garch-starts": garch_starts, "spy-garch": spy_garch, "reversal-parts": reversal_parts, "refit-2026": refit_2026, "portfolio-changes": portfolio_changes,
            "rosters": rosters, "joint-cutoffs": joint_cutoffs, "spy-sensitivity": spy_sensitivity}
 
 if __name__ == "__main__":
