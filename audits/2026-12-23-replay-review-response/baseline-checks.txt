@@ -1,0 +1,355 @@
+Package sources checked 19 differences []
+
+Observed fifth percentiles of 21-day log changes (%)
+     Window  Days  Holdings  Portfolio       SPY
+0  Training  2263      2243   -5.86000  -6.26502
+1      2021   251       231   -2.06143  -2.15647
+2      2022   250       230   -9.68058 -10.76078
+3      2023   249       229   -5.40176  -4.24927
+4      2024   251       231   -3.26981  -3.47840
+5      2025   249       229   -5.19903  -7.57573
+6      2026   225       205   -5.00068  -5.10600
+
+Observed portfolio fifth percentiles before and after 1,000 date permutations
+     Window  Observed       P10   Median      P90
+0  Training  -5.86000  -8.43574 -7.47180 -6.74086
+1      2021  -2.06143  -5.74669 -3.65757 -2.23711
+2      2022  -9.68058 -12.98905 -9.85003 -7.78638
+3      2023  -5.40176  -6.56596 -4.58931 -3.09524
+4      2024  -3.26981  -5.32494 -3.61588 -2.37754
+5      2025  -5.19903  -8.65691 -6.08720 -4.33128
+6      2026  -5.00068  -5.73101 -3.96072 -2.71702
+Student-t GARCH with reversal, training portfolio mean, median, maximum, top ten share 13.198734666442393 5.16911007897079 1679.5924467978634 0.29948487962426196
+
+Training portfolio, market medians
+                     vr21  signed1  magnitude
+model    reversal                            
+No jumps False    0.91779 -0.05620    0.28677
+         True     0.83268 -0.07502    0.28625
+Observed False    0.90363 -0.10765    0.00000
+
+Replay by period and fit, means of search statistics
+                                 q05  absolute_error     lower    upper    vr21  volatility  magnitude  signed1
+reversal period                                                                                                
+False    2021               -5.63958         3.57815 -16.71055 -2.20024 0.87596    16.76535    0.16704 -0.01538
+         2022               -5.72539         3.95518 -15.67348 -2.28425 0.90744    16.44434    0.12000 -0.01401
+         2023               -7.52192         2.12015 -15.75469 -3.47917 0.90040    19.61704    0.12647 -0.01188
+         2024               -6.88472         3.61491 -16.77041 -3.05690 0.88942    19.28557    0.14052 -0.01547
+         2025               -7.17736         1.97833 -15.10017 -3.39018 0.93069    18.94494    0.09701 -0.01295
+         2025 (2016-24 fit) -5.93096         0.73192 -13.20054 -2.68022 0.91425    16.34489    0.09555 -0.01225
+         2026               -5.75857         0.75788 -12.55564 -2.44939 0.91125    16.23600    0.08416 -0.01399
+         Training           -6.97861         1.11861  -9.34240 -5.29016 0.95903    18.56332    0.09457 -0.01314
+True     2021               -4.67618         2.61475 -12.50071 -1.95625 0.65419    16.95202    0.16115 -0.14646
+         2022               -4.92305         4.75753 -13.04953 -2.08458 0.67286    17.17501    0.12666 -0.14308
+         2023               -6.85673         1.45497 -14.00160 -3.37051 0.68710    20.40259    0.10565 -0.11443
+         2024               -6.17013         2.90032 -13.43144 -2.84019 0.68554    19.50461    0.13719 -0.11707
+         2025               -6.48899         1.28996 -13.53090 -3.24268 0.73869    19.37442    0.09667 -0.10327
+         2025 (2016-24 fit) -4.98020         0.21883 -11.05489 -2.30129 0.74114    16.29597    0.09448 -0.09467
+         2026               -4.87843         0.12367 -10.79227 -2.23160 0.74172    16.15202    0.08535 -0.09316
+         Training           -6.06372         0.20372  -8.28626 -4.55230 0.75997    18.44213    0.08707 -0.09995
+
+Six-period averages and number inside the central 80% range
+                                 gap    miss    width  score80  inside80  magnitude  volatility  signed1    vr21
+name                                                                                                            
+GARCH                       -1.59232 2.81112  9.22156 11.94617   4.00000    0.09212    18.30452 -0.00298 0.92412
+GARCH + reversal            -0.50332 2.08177  7.10843  8.72496   3.00000    0.09260    18.47646 -0.13782 0.67707
+Imperfect recall + reversal -0.94217 2.43227  9.04130  9.19491   5.43000    0.11451    19.89165 -0.12762 0.68744
+No jumps                    -2.77027 3.59972  9.99632 13.49317   4.00000    0.08778    20.91936 -0.08478 0.83695
+No jumps + reversal         -2.24860 3.14943  8.87210 13.04885   4.00000    0.08760    20.73608 -0.08524 0.76290
+Original                    -2.84065 3.57689 10.39413 13.72119   4.00000    0.08773    21.09943 -0.08831 0.83526
+Original + reversal         -2.40807 3.30724  9.11600 13.16578   4.00000    0.08815    21.00966 -0.09109 0.75681
+Replay                      -1.34904 2.66744 12.61747 12.85422   5.03000    0.12253    17.88221 -0.01395 0.90252
+Replay + reversal           -0.56337 2.19020 10.26344 10.26563   5.94000    0.11878    18.26011 -0.11958 0.69668
+Replay and jumps + reversal -0.77187 2.29872 11.07524 11.26814   5.06000    0.11890    18.68681 -0.11927 0.69328
+Three-state HMM             -1.64854 3.09060 12.38079 12.38079   6.00000    0.08732    18.01142  0.00028 0.98036
+Three-state HMM + reversal  -0.91639 2.50795 11.34494 11.34494   6.00000    0.08786    18.35507 -0.12759 0.74882
+t-GARCH                     -0.69266 2.28899  8.99727  9.43961   4.00000    0.08826    16.04867 -0.00300 0.93480
+t-GARCH + reversal           0.18356 1.88775  7.11280  8.88445   5.00000    0.08822    16.34479 -0.12822 0.68782
+
+Signed errors in log percentage points (positive means too mild)
+window                          2021    2022     2023     2024     2025     2026
+name                                                                            
+Original                    -5.33789 2.20870 -3.64587 -4.91552 -3.44657 -1.90676
+No jumps                    -5.69381 2.48836 -3.58954 -4.85309 -3.15497 -1.81856
+Replay                      -3.57815 3.95518 -2.12015 -3.61491 -1.97833 -0.75788
+Replay + reversal           -2.61475 4.75753 -1.45497 -2.90032 -1.28996  0.12225
+GARCH + reversal            -2.90707 4.71853 -0.84645 -2.42962 -1.57212  0.01681
+t-GARCH + reversal          -1.78279 5.55250 -0.27989 -2.08239 -0.96751  0.66143
+Three-state HMM + reversal  -2.54351 4.77468 -1.79812 -3.49432 -1.81547 -0.62157
+Imperfect recall + reversal -2.81411 4.47030 -1.54008 -3.45055 -1.94851 -0.37007
+
+Fraction of simulated fifth percentiles below the 2022 observation
+name
+Original                      0.31900
+No jumps                      0.30100
+Replay                        0.24228
+Replay + reversal             0.18222
+GARCH + reversal              0.08600
+t-GARCH + reversal            0.08000
+Three-state HMM + reversal    0.17200
+Imperfect recall + reversal   0.14377
+
+Average miss after omitting the named year
+                               2021    2022    2023    2024    2025    2026
+name                                                                       
+Original                    3.22468 3.85052 3.56309 3.30916 3.60295 3.91091
+No jumps                    3.18090 3.82199 3.60176 3.34905 3.68867 3.95595
+Replay                      2.48529 2.40989 2.77689 2.47794 2.80526 3.04935
+Replay + reversal           2.10529 1.67674 2.33725 2.04818 2.37025 2.60351
+GARCH + reversal            1.91671 1.55441 2.32883 2.01220 2.18370 2.49476
+t-GARCH + reversal          1.90874 1.15480 2.20932 1.84882 2.07180 2.13302
+Three-state HMM + reversal  2.50083 2.05460 2.64991 2.31067 2.64644 2.88522
+Imperfect recall + reversal 2.35590 2.02466 2.61071 2.22861 2.52902 2.84471
+Searches with a smaller miss than replay plus reversal GARCH + reversal 94
+Searches with a smaller miss than replay plus reversal t-GARCH + reversal 100
+Searches with a smaller miss than replay plus reversal Replay and jumps + reversal 3
+Searches with a smaller miss than replay plus reversal Imperfect recall + reversal 0
+
+Observed magnitudes and dependence
+        volatility  signed1    vr21
+window                             
+2021      13.33988 -0.08771 0.48328
+2022      21.90285  0.02303 0.94449
+2023      13.84495  0.04682 1.09465
+2024      11.07148  0.10326 0.69300
+2025      16.60860 -0.10260 0.62775
+2026      11.85320 -0.12634 1.05750
+Five-year historical block miss 2.7465445432264035
+Five-year replay miss 2.6035071134948042
+
+Historical annual median control
+        observed  median of annual percentiles    miss
+window                                                
+2021    -2.06143                      -3.31946 1.25803
+2022    -9.68058                      -3.31946 6.36111
+2023    -5.40176                      -7.58092 2.17915
+2024    -3.26981                      -5.40176 2.13195
+2025    -5.19903                      -5.40176 0.20273
+2026    -5.00068                      -3.31946 1.68122
+Six-period mean absolute error of annual median control 2.3023671671991277
+
+Resampled observed targets, replay miss minus comparator miss
+   Block          Comparator     2.5%   Median    97.5%
+0     10            Original -1.51203 -1.38509 -1.14689
+1     10    GARCH + reversal -0.04839  0.10758  0.17106
+2     10  t-GARCH + reversal -0.02427  0.30221  0.48194
+3     20            Original -1.67789 -1.38654 -1.04009
+4     20    GARCH + reversal -0.04837  0.10758  0.20225
+5     20  t-GARCH + reversal -0.02445  0.30221  0.48194
+6     40            Original -1.94611 -1.38657 -1.08122
+7     40    GARCH + reversal -0.03652  0.10693  0.20099
+8     40  t-GARCH + reversal -0.02427  0.30221  0.48194
+Observed transitions, occupied cells, min/median/max row counts 2262 1978 [ 7. 23. 40.]
+State probability total variation at p = 0 versus 0.8 0.059652884807467575
+p, fraction outside source bin before shift, daily chance of |log change| > 2% 0 0.15343632293704257 0.060308768018145685
+scale multiplier, annualized volatility (%), stationary excess kurtosis 1 17.95249386531545 13.220723628204574
+scale multiplier, annualized volatility (%), stationary excess kurtosis 0.7745966692414834 17.6160478399841 9.272206003300653
+p, fraction outside source bin before shift, daily chance of |log change| > 2% 0.8 0.15272292976137292 0.0637426290802012
+scale multiplier, annualized volatility (%), stationary excess kurtosis 1 18.37264559269284 12.691104882478987
+scale multiplier, annualized volatility (%), stationary excess kurtosis 0.7745966692414834 18.029623316446816 8.973531558782181
+
+SPY separate simulation batch, first search only
+                                           acf  signed   excess      q05    vr21     lag5
+window   model                                                                           
+2025     GARCH                         0.09718 0.08169  1.19346 -4.43298 0.89046  0.15837
+         GARCH and reversal            0.08975 0.08033  1.48224 -4.19184 0.65403  0.15577
+         Imperfect recall and reversal 0.09894 0.08499  9.84760 -5.65292 0.72252  0.23099
+         Observed                      0.00000 0.00000 20.38721 -7.57573 0.69429  0.21056
+         Ordinary                      0.12578 0.07456  9.95086 -6.58419 0.88227 -0.01430
+         Replay                        0.10530 0.08061  4.29297 -5.11924 0.83286  0.23620
+         Replay and reversal           0.09853 0.08166  5.72190 -4.50868 0.68572  0.21036
+         Replay, reversal and jumps    0.10238 0.08383  4.78186 -4.35347 0.71549  0.24087
+         t-GARCH                       0.09533 0.08486  4.20074 -4.71068 0.92965  0.19305
+         t-GARCH and reversal          0.09092 0.08328  4.57337 -3.95522 0.71370  0.18048
+2026     GARCH                         0.09295 0.09032  1.28900 -4.42392 0.93700  0.15524
+         GARCH and reversal            0.09775 0.09533  1.28037 -4.04059 0.69533  0.16385
+         Imperfect recall and reversal 0.12493 0.09424  7.03442 -4.69267 0.66603  0.19875
+         Observed                      0.00000 0.00000  4.26764 -5.10600 0.82504  0.03454
+         Ordinary                      0.08918 0.09024  8.96119 -6.17256 0.84197  0.00708
+         Replay                        0.13875 0.09737  4.15562 -5.59765 0.84508  0.23403
+         Replay and reversal           0.12926 0.09764  3.49623 -4.55922 0.72139  0.20791
+         Replay, reversal and jumps    0.14044 0.09657  4.23892 -4.06018 0.65380  0.22717
+         t-GARCH                       0.11428 0.09684  4.37172 -3.62134 0.87165  0.19035
+         t-GARCH and reversal          0.11052 0.09364  3.84411 -3.33148 0.68786  0.20334
+Training GARCH                         0.08642 0.06158  4.84515 -5.69017 0.95454  0.26617
+         GARCH and reversal            0.08987 0.05920  5.20496 -4.89966 0.72928  0.25971
+         Imperfect recall and reversal 0.05252 0.05754  8.86871 -6.10120 0.72181  0.27874
+         Observed                      0.00000 0.00000 11.81910 -6.26502 0.84614  0.37084
+         Ordinary                      0.25669 0.05720 12.45584 -7.31837 0.89130 -0.00058
+         Replay                        0.05901 0.06323  9.78605 -6.73614 0.96021  0.32575
+         Replay and reversal           0.05491 0.05886  9.20522 -5.77712 0.73330  0.32862
+         Replay, reversal and jumps    0.06195 0.05967  9.50612 -5.91819 0.73215  0.35712
+         t-GARCH                       0.07061 0.06641 21.52556 -5.90656 0.94501  0.32699
+         t-GARCH and reversal          0.07137 0.06288 21.58771 -5.00361 0.71134  0.32594
+
+Training SPY excess kurtosis in the modal replay fit and Table 3 GARCH paths
+                        mean   median  median_absolute_error  maximum
+model                                                                
+GARCH                6.48638  2.97723                9.15208 74.98459
+Replay and reversal  9.20522  8.08699                3.93705 58.35008
+t-GARCH             20.48231 14.18725                5.55103 94.51117
+
+Counts of low-dispersion months per training path, first search
+                                median     p05      p95  at_most_one
+model                                                               
+GARCH                          0.00000 0.00000  1.00000           97
+GARCH and reversal             0.00000 0.00000  2.00000           94
+Imperfect recall and reversal  7.00000 3.95000 13.05000            0
+Observed                       1.00000 1.00000  1.00000            1
+Ordinary                       0.00000 0.00000  0.00000          100
+Replay                        16.00000 8.95000 25.05000            0
+Replay and reversal           14.00000 8.00000 22.00000            0
+Replay, reversal and jumps    14.50000 9.95000 22.05000            0
+t-GARCH                        0.00000 0.00000  1.00000          100
+t-GARCH and reversal           0.00000 0.00000  1.00000          100
+
+Distinct training estimates across replay searches
+statistic
+acf             2
+acf10           2
+acf90           2
+equal_months    2
+ks              2
+kurt            2
+magnitude1      2
+magnitude5      2
+q05             2
+signed1         2
+signed_acf      2
+vr21            2
+w1              2
+
+Search counts by mean excess kurtosis
+value
+9.205224     99
+14.972132     1
+
+SPY search averages
+window           2025     2026  Training
+statistic                               
+acf           0.09849  0.12891   0.05548
+acf10         0.07240  0.07870   0.03492
+acf90         0.19440  0.26973   0.10188
+equal_months 15.44091 13.32200  13.55393
+ks            0.13058  0.12442   0.04725
+kurt          5.71316  3.52263   9.26289
+magnitude1    0.25750  0.24883   0.37565
+magnitude5    0.20915  0.20667   0.32709
+q05          -4.51490 -4.55602  -5.77744
+signed1      -0.09397 -0.07918  -0.11516
+signed_acf    0.08165  0.09760   0.05885
+vr21          0.68754  0.72171   0.73328
+w1            0.65674  0.54924   0.26802
+
+SPY buffer only, search averages
+window           2025     2026  Training
+statistic                               
+acf           0.10530  0.13875   0.05901
+acf10         0.07508  0.07987   0.03595
+acf90         0.19919  0.30791   0.11341
+equal_months 15.18182 16.10000  15.11215
+ks            0.13655  0.14222   0.04905
+kurt          4.29297  4.15562   9.78605
+magnitude1    0.27680  0.26012   0.35647
+magnitude5    0.23620  0.23403   0.32575
+q05          -5.11924 -5.59765  -6.73614
+signed1      -0.01099 -0.01963  -0.01063
+signed_acf    0.08061  0.09737   0.06323
+vr21          0.83286  0.84508   0.96021
+w1            0.67640  0.59193   0.27465
+
+General factor model with replay, search averages
+window                    2025     2026  Training
+statistic                                        
+across                 0.31840  0.25281   0.30333
+average_across         0.12165  0.19098   0.02907
+average_error          0.12261  0.19094   0.03012
+average_within         0.13037  0.19063   0.03861
+joint                  1.05382  0.92559   1.18655
+ks                     0.09209  0.10227   0.04349
+ks90                   0.12695  0.15600   0.06419
+pair_error             0.15792  0.18414   0.06829
+pair_error10           0.12872  0.14733   0.04069
+pair_error90           0.26700  0.31089   0.10268
+ratio                  1.02700  0.73266   0.97617
+ratio10                0.54702  0.35819   0.92081
+ratio90                1.58692  1.50400   1.02955
+real_estate_utilities      NaN      NaN   0.43480
+stock_acf              0.06412  0.04616   0.10420
+stock_kurt             1.86204  1.77691   4.11432
+volatility            17.83810 15.14688  17.73794
+within                 0.44794  0.39264   0.43091
+
+Observed panel diagnostics
+          panel_joint  stock_magnitude1  stock_kurt
+window                                             
+Training      1.34576           0.23123    11.59657
+2025          1.12380           0.12183     6.59825
+2026          0.54534           0.04275     2.19845
+Ordinary observed first lag inside and last outside 56 99
+Ordinary center first lag inside and last outside 3 2
+Replay and reversal observed first lag inside and last outside 56 99
+Replay and reversal center first lag inside and last outside 73 75
+
+SPY episode controls, Table S8
+                 kept  drawn  least_forced
+window   states                           
+2025     40       100   1127             1
+         60       100   1127             1
+         100      100   1127             1
+         200      100   1127             1
+Training 40       100    179            33
+         60       100    179            33
+         100      100    179            33
+         200      100    179            33
+
+Tables 3 and S10 episode batches
+                        drawn  retained  with_episode     acf
+window   model                                               
+2025     Episode         1053       100           100 0.19680
+         Unconditional    100       100             7 0.12317
+2026     Episode         1141       100           100 0.26754
+         Unconditional    100       100             7 0.08930
+Training Episode          173       100           100 0.12050
+         Unconditional    100       100            62 0.15392
+
+Figure 4 sector medians and median gains in percentage points
+                        market_r2  economic_r2     gain
+sector                                                 
+Communication Services   29.03175     29.59976  0.52413
+Consumer Discretionary   31.25617     32.17117  0.85489
+Consumer Staples         17.49580     17.82615  0.94615
+Energy                   25.65379     36.24338 10.40710
+Financials               42.32979     44.85951  1.45084
+Health Care              26.51285     27.14607  0.52180
+Industrials              38.84297     39.75868  0.67796
+Information Technology   41.30161     41.36422  0.39613
+Materials                33.71914     36.20896  1.76749
+Real Estate              30.90913     32.77441  2.15655
+Utilities                21.13368     23.41216  1.71663
+Figure 3 values outside the axis limits [-28.7521572]
+SPY window, observations, excess kurtosis, lag 1, magnitude lag 5 2025 249 20.387207732646452 -0.14455976637501644 0.21055743455574213
+SPY window, observations, excess kurtosis, lag 1, magnitude lag 5 2026 225 4.267636636809585 -0.09154194419444919 0.034541709428737584
+SPY window, observations, excess kurtosis, lag 1, magnitude lag 5 Training 2263 11.819101965380572 -0.11686780476626765 0.3708404723493202
+
+Table S29 pooled rates (%)
+                  large   repeat     calm
+model    buffer                          
+GARCH    0      6.84344 68.39125 21.77944
+Observed 0      6.31905 62.93706 38.31776
+Replay   5      6.32731 84.13906 41.69065
+         10     6.38966 75.45926 37.57009
+         21     6.33027 63.49544 29.67944
+         42     6.48979 53.00621 21.13551
+         63     6.37079 47.06823 16.91682
+         126    6.37941 39.97418 12.21121
+t-GARCH  0      8.06195 74.21741 38.38224
+garch-fit persistence, implied annualized unconditional volatility (%) 0.9728541128205324 18.448989430765042
+garch-t-fit persistence, implied annualized unconditional volatility (%) 0.9999072591520816 218.3654746497252
+
+SPY sensitivity to targeting both sample mean and variance, no reversal
+     Model  Targeted  Persistence     ACF   Mean k  Median k    Max k  Median vol (%)
+0    GARCH     False      0.97285 0.09024  6.48638   2.97723 74.98459        17.68647
+1    GARCH      True      0.97046 0.09839  5.54348   2.56715 67.29005        17.02859
+2  t-GARCH     False      0.99991 0.06118 20.48231  14.18725 94.51117        20.54004
+3  t-GARCH      True      0.98500 0.07570 14.50098   9.37462 80.21585        15.73364
