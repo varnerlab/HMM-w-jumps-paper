@@ -2,6 +2,7 @@
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from replay_results import means
 
 NAVY, ORANGE, BLUE, PANEL = "#0b1f5c", "#e08a3c", "#82abc4", "#f2f2f2"
 OLD, TEAL = "#6b7280", "#12736c"  # teal marks the replay model in every figure
@@ -18,6 +19,7 @@ def style(ax):
 
 
 def plot_factor_comparison(data, output):
+    replay = means(data, "spec")
     fits = pd.read_csv(data / "explained-variance.csv").merge(
         pd.read_csv(data / "factor-fits.csv")[["ticker", "full_r2"]], on="ticker", validate="one_to_one")
     assert len(fits) == 491
@@ -56,6 +58,9 @@ def plot_factor_comparison(data, output):
         for generator, label, color, shift in [("original", "Original JumpHMM (jumps on)", OLD, -.16), ("replay", "Replay model (no jumps)", TEAL, .16)]:
             summary = []
             for file, model, _ in models:
+                if generator == "replay":
+                    summary.append(replay.loc[(window, model), ["pair_error10", "pair_error", "pair_error90"]].to_numpy())
+                    continue
                 markets = pd.read_csv(data / f"specs-{generator}-{file}-markets.csv", dtype={"window": str})
                 sample = markets[(markets["window"] == window) & (markets["model"] == model)]
                 assert len(sample) == sample["seed"].nunique() == 40

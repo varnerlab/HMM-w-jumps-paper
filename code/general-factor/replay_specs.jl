@@ -5,14 +5,17 @@ include("replay_common.jl")
 const GENERATOR = ARGS[1]
 const SPECIFICATION = ARGS[2]
 
-function specification(p)
+"""Select the regression, mixing and generator options for one specification."""
+function specification(p, name=SPECIFICATION, method=GENERATOR)
+
+    # The two direct specifications with sectors use the original factor coordinates.
     options = Dict("Market" => (; cholesky_step=false), "Sector raw" => (; sector=p.labels, cholesky_step=false),
         "Sectors" => (; sector=p.labels), "Economic" => (; economic_factors=p.x),
         "Unmixed" => (; sector=p.labels, economic_factors=p.x, cholesky_step=false),
         "General" => (; sector=p.labels, economic_factors=p.x))
     generators = Dict("original" => (;), "replay" => REPLAY_KEYS, "imperfect" => merge(REPLAY_KEYS, (hmm_options=(N_recall=IMPERFECT_RECALL,),)))
-    generator = generators[GENERATOR]
-    return merge((growth_rates=p.G, market_growth_rates=p.market), options[SPECIFICATION], generator)
+    generator = generators[method]
+    return merge((growth_rates=p.G, market_growth_rates=p.market), options[name], generator)
 end
 
 # Resample the observed regression residuals around the simulated SPY path.
@@ -85,11 +88,17 @@ function score_specification(p, f)
     end
 end
 
-BLAS.set_num_threads(1)
-p = panel(save_roster=false)
-model = JumpHMM.build(MyGeneralFactorModel, specification(p))
-if GENERATOR != "original"
-    # The replay model is scored without jump episodes. generator_study.jl scores it with them.
-    model = with_episodes(model, 0.0, 100.0)
+# Allow the seed study to reuse the specification and resampling functions.
+if abspath(PROGRAM_FILE) == @__FILE__
+
+    # Fit the requested generator and specification.
+    BLAS.set_num_threads(1)
+    p = panel(save_roster=false)
+    model = JumpHMM.build(MyGeneralFactorModel, specification(p))
+
+    # The generator comparison scores replay with jump episodes separately.
+    if GENERATOR != "original"
+        model = with_episodes(model, 0.0, 100.0)
+    end
+    score_specification(p, model)
 end
-score_specification(p, model)

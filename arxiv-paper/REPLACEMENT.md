@@ -16,7 +16,7 @@ The build synchronizes the submission text with the typeset abstract and enforce
 
 ## Comments
 
-65 pages, 6 figures, 6 tables, 26 supplementary tables and 4 algorithms. Adds a replay buffer and a reversal term to a hidden Markov model of daily equity growth rates and uses it as the daily generator of a general factor model for 491 stocks. Compares 21-day portfolio losses with Gaussian and Student-t GARCH and a three-state hidden Markov model. Builds on arXiv:2603.10202.
+66 pages, 6 figures, 6 tables, 27 supplementary tables and 4 algorithms. Adds a replay buffer and a reversal term to a hidden Markov model of daily equity growth rates and uses it as the daily generator of a general factor model for 491 stocks. Tests how buffer length changes the timing of large moves at a fixed daily shock distribution. Compares 21-day portfolio losses with Gaussian and Student-t GARCH and a three-state hidden Markov model. Builds on arXiv:2603.10202.
 
 ## Relation to arXiv:2603.10202
 

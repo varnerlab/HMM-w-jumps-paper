@@ -2,15 +2,14 @@
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from replay_results import heatmaps
 
 
 def plot_stock_correlations(data_dir, output):
     stocks = pd.read_csv(data_dir / "universe.csv").sort_values(["sector", "ticker"])
-    # The simulated correlations come from the replay model, averaged over 40 markets for each pair.
-    pairs = pd.read_csv(data_dir / "observed-stock-correlations.csv.gz").rename(columns={"correlation": "observed"})
-    for key, specification in [("direct", "Unmixed"), ("general", "General")]:
-        simulated = pd.read_csv(data_dir / f"specs-replay-{specification}-pairs.csv.gz").rename(columns={"correlation": key})
-        pairs = pairs.merge(simulated, on=["first", "second"], validate="one_to_one")
+    # Each simulated pair is averaged over 40 markets first, then over searches.
+    observed = pd.read_csv(data_dir / "observed-stock-correlations.csv.gz").rename(columns={"correlation": "observed"})
+    pairs = observed.merge(heatmaps(data_dir), on=["first", "second"], validate="one_to_one")
     tickers = pd.Index(stocks.ticker)
     i = tickers.get_indexer(pairs["first"])
     j = tickers.get_indexer(pairs["second"])

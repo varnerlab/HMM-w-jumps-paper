@@ -1,0 +1,1201 @@
+base,ticker,model,n,p,recall
+5660,SPY,Replay,10,0.8,0
+5660,SPY,Replay and reversal,10,0.8,0
+5660,SPY,Imperfect recall and reversal,10,0.9,8
+5660,NVDA,Replay,21,0.7,0
+5660,NVDA,Replay and reversal,21,0.7,0
+5660,NVDA,Imperfect recall and reversal,21,0.8,8
+5660,JNJ,Replay,5,0.7,0
+5660,JNJ,Replay and reversal,5,0.7,0
+5660,JNJ,Imperfect recall and reversal,5,0.8,8
+5660,JPM,Replay,10,0.8,0
+5660,JPM,Replay and reversal,21,0.8,0
+5660,JPM,Imperfect recall and reversal,10,0.9,8
+5661,SPY,Replay,10,0.8,0
+5661,SPY,Replay and reversal,10,0.8,0
+5661,SPY,Imperfect recall and reversal,10,0.9,8
+5661,NVDA,Replay,21,0.7,0
+5661,NVDA,Replay and reversal,21,0.7,0
+5661,NVDA,Imperfect recall and reversal,21,0.8,8
+5661,JNJ,Replay,5,0.7,0
+5661,JNJ,Replay and reversal,10,0.7,0
+5661,JNJ,Imperfect recall and reversal,5,0.8,8
+5661,JPM,Replay,10,0.8,0
+5661,JPM,Replay and reversal,21,0.8,0
+5661,JPM,Imperfect recall and reversal,10,0.9,8
+5662,SPY,Replay,10,0.8,0
+5662,SPY,Replay and reversal,10,0.8,0
+5662,SPY,Imperfect recall and reversal,10,0.9,8
+5662,NVDA,Replay,21,0.7,0
+5662,NVDA,Replay and reversal,21,0.7,0
+5662,NVDA,Imperfect recall and reversal,10,0.8,8
+5662,JNJ,Replay,5,0.7,0
+5662,JNJ,Replay and reversal,5,0.7,0
+5662,JNJ,Imperfect recall and reversal,5,0.8,8
+5662,JPM,Replay,10,0.8,0
+5662,JPM,Replay and reversal,21,0.8,0
+5662,JPM,Imperfect recall and reversal,10,0.9,8
+5663,SPY,Replay,10,0.8,0
+5663,SPY,Replay and reversal,10,0.8,0
+5663,SPY,Imperfect recall and reversal,10,0.9,8
+5663,NVDA,Replay,21,0.7,0
+5663,NVDA,Replay and reversal,21,0.7,0
+5663,NVDA,Imperfect recall and reversal,21,0.8,8
+5663,JNJ,Replay,5,0.7,0
+5663,JNJ,Replay and reversal,5,0.7,0
+5663,JNJ,Imperfect recall and reversal,5,0.8,8
+5663,JPM,Replay,21,0.8,0
+5663,JPM,Replay and reversal,10,0.8,0
+5663,JPM,Imperfect recall and reversal,10,0.9,8
+5664,SPY,Replay,10,0.8,0
+5664,SPY,Replay and reversal,10,0.8,0
+5664,SPY,Imperfect recall and reversal,10,0.9,8
+5664,NVDA,Replay,21,0.7,0
+5664,NVDA,Replay and reversal,21,0.7,0
+5664,NVDA,Imperfect recall and reversal,21,0.8,8
+5664,JNJ,Replay,5,0.7,0
+5664,JNJ,Replay and reversal,5,0.7,0
+5664,JNJ,Imperfect recall and reversal,5,0.8,8
+5664,JPM,Replay,10,0.8,0
+5664,JPM,Replay and reversal,10,0.8,0
+5664,JPM,Imperfect recall and reversal,10,0.9,8
+5665,SPY,Replay,10,0.8,0
+5665,SPY,Replay and reversal,10,0.8,0
+5665,SPY,Imperfect recall and reversal,10,0.9,8
+5665,NVDA,Replay,21,0.7,0
+5665,NVDA,Replay and reversal,21,0.7,0
+5665,NVDA,Imperfect recall and reversal,21,0.8,8
+5665,JNJ,Replay,5,0.7,0
+5665,JNJ,Replay and reversal,10,0.6,0
+5665,JNJ,Imperfect recall and reversal,5,0.8,8
+5665,JPM,Replay,10,0.8,0
+5665,JPM,Replay and reversal,21,0.8,0
+5665,JPM,Imperfect recall and reversal,10,0.9,8
+5666,SPY,Replay,10,0.8,0
+5666,SPY,Replay and reversal,10,0.8,0
+5666,SPY,Imperfect recall and reversal,10,0.9,8
+5666,NVDA,Replay,21,0.7,0
+5666,NVDA,Replay and reversal,21,0.7,0
+5666,NVDA,Imperfect recall and reversal,21,0.8,8
+5666,JNJ,Replay,5,0.7,0
+5666,JNJ,Replay and reversal,5,0.7,0
+5666,JNJ,Imperfect recall and reversal,5,0.8,8
+5666,JPM,Replay,21,0.8,0
+5666,JPM,Replay and reversal,10,0.8,0
+5666,JPM,Imperfect recall and reversal,10,0.9,8
+5667,SPY,Replay,10,0.8,0
+5667,SPY,Replay and reversal,10,0.8,0
+5667,SPY,Imperfect recall and reversal,10,0.9,8
+5667,NVDA,Replay,21,0.7,0
+5667,NVDA,Replay and reversal,21,0.7,0
+5667,NVDA,Imperfect recall and reversal,21,0.8,8
+5667,JNJ,Replay,5,0.7,0
+5667,JNJ,Replay and reversal,5,0.7,0
+5667,JNJ,Imperfect recall and reversal,5,0.8,8
+5667,JPM,Replay,10,0.8,0
+5667,JPM,Replay and reversal,10,0.8,0
+5667,JPM,Imperfect recall and reversal,10,0.9,8
+5668,SPY,Replay,10,0.8,0
+5668,SPY,Replay and reversal,10,0.8,0
+5668,SPY,Imperfect recall and reversal,10,0.9,8
+5668,NVDA,Replay,21,0.7,0
+5668,NVDA,Replay and reversal,21,0.7,0
+5668,NVDA,Imperfect recall and reversal,21,0.8,8
+5668,JNJ,Replay,5,0.7,0
+5668,JNJ,Replay and reversal,5,0.7,0
+5668,JNJ,Imperfect recall and reversal,5,0.8,8
+5668,JPM,Replay,21,0.8,0
+5668,JPM,Replay and reversal,10,0.8,0
+5668,JPM,Imperfect recall and reversal,10,0.9,8
+5669,SPY,Replay,10,0.8,0
+5669,SPY,Replay and reversal,10,0.8,0
+5669,SPY,Imperfect recall and reversal,10,0.9,8
+5669,NVDA,Replay,21,0.7,0
+5669,NVDA,Replay and reversal,21,0.7,0
+5669,NVDA,Imperfect recall and reversal,21,0.8,8
+5669,JNJ,Replay,5,0.7,0
+5669,JNJ,Replay and reversal,10,0.6,0
+5669,JNJ,Imperfect recall and reversal,5,0.8,8
+5669,JPM,Replay,21,0.8,0
+5669,JPM,Replay and reversal,10,0.8,0
+5669,JPM,Imperfect recall and reversal,10,0.9,8
+5670,SPY,Replay,10,0.8,0
+5670,SPY,Replay and reversal,10,0.8,0
+5670,SPY,Imperfect recall and reversal,10,0.9,8
+5670,NVDA,Replay,21,0.7,0
+5670,NVDA,Replay and reversal,21,0.7,0
+5670,NVDA,Imperfect recall and reversal,21,0.8,8
+5670,JNJ,Replay,5,0.7,0
+5670,JNJ,Replay and reversal,5,0.7,0
+5670,JNJ,Imperfect recall and reversal,5,0.8,8
+5670,JPM,Replay,10,0.8,0
+5670,JPM,Replay and reversal,21,0.8,0
+5670,JPM,Imperfect recall and reversal,10,0.9,8
+5671,SPY,Replay,10,0.8,0
+5671,SPY,Replay and reversal,10,0.8,0
+5671,SPY,Imperfect recall and reversal,10,0.9,8
+5671,NVDA,Replay,21,0.7,0
+5671,NVDA,Replay and reversal,21,0.7,0
+5671,NVDA,Imperfect recall and reversal,21,0.8,8
+5671,JNJ,Replay,5,0.7,0
+5671,JNJ,Replay and reversal,5,0.7,0
+5671,JNJ,Imperfect recall and reversal,5,0.8,8
+5671,JPM,Replay,10,0.8,0
+5671,JPM,Replay and reversal,10,0.8,0
+5671,JPM,Imperfect recall and reversal,10,0.9,8
+5672,SPY,Replay,10,0.8,0
+5672,SPY,Replay and reversal,10,0.8,0
+5672,SPY,Imperfect recall and reversal,10,0.9,8
+5672,NVDA,Replay,21,0.7,0
+5672,NVDA,Replay and reversal,21,0.7,0
+5672,NVDA,Imperfect recall and reversal,21,0.8,8
+5672,JNJ,Replay,10,0.7,0
+5672,JNJ,Replay and reversal,5,0.7,0
+5672,JNJ,Imperfect recall and reversal,5,0.8,8
+5672,JPM,Replay,10,0.8,0
+5672,JPM,Replay and reversal,21,0.8,0
+5672,JPM,Imperfect recall and reversal,10,0.9,8
+5673,SPY,Replay,10,0.8,0
+5673,SPY,Replay and reversal,10,0.8,0
+5673,SPY,Imperfect recall and reversal,10,0.9,8
+5673,NVDA,Replay,21,0.7,0
+5673,NVDA,Replay and reversal,21,0.7,0
+5673,NVDA,Imperfect recall and reversal,21,0.8,8
+5673,JNJ,Replay,5,0.7,0
+5673,JNJ,Replay and reversal,5,0.7,0
+5673,JNJ,Imperfect recall and reversal,5,0.8,8
+5673,JPM,Replay,10,0.8,0
+5673,JPM,Replay and reversal,10,0.8,0
+5673,JPM,Imperfect recall and reversal,10,0.9,8
+5674,SPY,Replay,10,0.8,0
+5674,SPY,Replay and reversal,10,0.8,0
+5674,SPY,Imperfect recall and reversal,10,0.9,8
+5674,NVDA,Replay,21,0.7,0
+5674,NVDA,Replay and reversal,21,0.7,0
+5674,NVDA,Imperfect recall and reversal,21,0.8,8
+5674,JNJ,Replay,5,0.7,0
+5674,JNJ,Replay and reversal,10,0.6,0
+5674,JNJ,Imperfect recall and reversal,5,0.8,8
+5674,JPM,Replay,10,0.8,0
+5674,JPM,Replay and reversal,10,0.8,0
+5674,JPM,Imperfect recall and reversal,10,0.9,8
+5675,SPY,Replay,10,0.8,0
+5675,SPY,Replay and reversal,10,0.8,0
+5675,SPY,Imperfect recall and reversal,10,0.9,8
+5675,NVDA,Replay,21,0.7,0
+5675,NVDA,Replay and reversal,21,0.7,0
+5675,NVDA,Imperfect recall and reversal,21,0.8,8
+5675,JNJ,Replay,5,0.7,0
+5675,JNJ,Replay and reversal,5,0.7,0
+5675,JNJ,Imperfect recall and reversal,5,0.8,8
+5675,JPM,Replay,10,0.8,0
+5675,JPM,Replay and reversal,21,0.8,0
+5675,JPM,Imperfect recall and reversal,10,0.9,8
+5676,SPY,Replay,10,0.8,0
+5676,SPY,Replay and reversal,10,0.8,0
+5676,SPY,Imperfect recall and reversal,10,0.9,8
+5676,NVDA,Replay,21,0.7,0
+5676,NVDA,Replay and reversal,21,0.7,0
+5676,NVDA,Imperfect recall and reversal,21,0.8,8
+5676,JNJ,Replay,5,0.7,0
+5676,JNJ,Replay and reversal,10,0.7,0
+5676,JNJ,Imperfect recall and reversal,5,0.8,8
+5676,JPM,Replay,10,0.8,0
+5676,JPM,Replay and reversal,10,0.8,0
+5676,JPM,Imperfect recall and reversal,10,0.9,8
+5677,SPY,Replay,10,0.8,0
+5677,SPY,Replay and reversal,10,0.8,0
+5677,SPY,Imperfect recall and reversal,10,0.9,8
+5677,NVDA,Replay,21,0.6,0
+5677,NVDA,Replay and reversal,21,0.7,0
+5677,NVDA,Imperfect recall and reversal,21,0.8,8
+5677,JNJ,Replay,5,0.7,0
+5677,JNJ,Replay and reversal,10,0.6,0
+5677,JNJ,Imperfect recall and reversal,5,0.8,8
+5677,JPM,Replay,21,0.8,0
+5677,JPM,Replay and reversal,10,0.8,0
+5677,JPM,Imperfect recall and reversal,10,0.9,8
+5678,SPY,Replay,10,0.8,0
+5678,SPY,Replay and reversal,10,0.8,0
+5678,SPY,Imperfect recall and reversal,10,0.9,8
+5678,NVDA,Replay,21,0.7,0
+5678,NVDA,Replay and reversal,21,0.7,0
+5678,NVDA,Imperfect recall and reversal,21,0.8,8
+5678,JNJ,Replay,5,0.7,0
+5678,JNJ,Replay and reversal,5,0.7,0
+5678,JNJ,Imperfect recall and reversal,5,0.8,8
+5678,JPM,Replay,10,0.8,0
+5678,JPM,Replay and reversal,10,0.8,0
+5678,JPM,Imperfect recall and reversal,10,0.9,8
+5679,SPY,Replay,10,0.8,0
+5679,SPY,Replay and reversal,10,0.8,0
+5679,SPY,Imperfect recall and reversal,10,0.9,8
+5679,NVDA,Replay,21,0.7,0
+5679,NVDA,Replay and reversal,21,0.7,0
+5679,NVDA,Imperfect recall and reversal,21,0.8,8
+5679,JNJ,Replay,10,0.6,0
+5679,JNJ,Replay and reversal,5,0.7,0
+5679,JNJ,Imperfect recall and reversal,5,0.8,8
+5679,JPM,Replay,10,0.8,0
+5679,JPM,Replay and reversal,10,0.8,0
+5679,JPM,Imperfect recall and reversal,10,0.9,8
+5680,SPY,Replay,10,0.8,0
+5680,SPY,Replay and reversal,10,0.8,0
+5680,SPY,Imperfect recall and reversal,10,0.9,8
+5680,NVDA,Replay,21,0.7,0
+5680,NVDA,Replay and reversal,21,0.7,0
+5680,NVDA,Imperfect recall and reversal,21,0.8,8
+5680,JNJ,Replay,5,0.7,0
+5680,JNJ,Replay and reversal,5,0.7,0
+5680,JNJ,Imperfect recall and reversal,5,0.8,8
+5680,JPM,Replay,21,0.8,0
+5680,JPM,Replay and reversal,10,0.7,0
+5680,JPM,Imperfect recall and reversal,10,0.9,8
+5681,SPY,Replay,10,0.8,0
+5681,SPY,Replay and reversal,10,0.8,0
+5681,SPY,Imperfect recall and reversal,10,0.9,8
+5681,NVDA,Replay,21,0.7,0
+5681,NVDA,Replay and reversal,21,0.7,0
+5681,NVDA,Imperfect recall and reversal,21,0.8,8
+5681,JNJ,Replay,5,0.7,0
+5681,JNJ,Replay and reversal,10,0.7,0
+5681,JNJ,Imperfect recall and reversal,5,0.8,8
+5681,JPM,Replay,10,0.8,0
+5681,JPM,Replay and reversal,10,0.8,0
+5681,JPM,Imperfect recall and reversal,10,0.9,8
+5682,SPY,Replay,10,0.8,0
+5682,SPY,Replay and reversal,10,0.8,0
+5682,SPY,Imperfect recall and reversal,5,0.9,8
+5682,NVDA,Replay,21,0.7,0
+5682,NVDA,Replay and reversal,21,0.7,0
+5682,NVDA,Imperfect recall and reversal,21,0.8,8
+5682,JNJ,Replay,5,0.7,0
+5682,JNJ,Replay and reversal,5,0.7,0
+5682,JNJ,Imperfect recall and reversal,5,0.8,8
+5682,JPM,Replay,10,0.8,0
+5682,JPM,Replay and reversal,10,0.8,0
+5682,JPM,Imperfect recall and reversal,10,0.9,8
+5683,SPY,Replay,10,0.8,0
+5683,SPY,Replay and reversal,10,0.8,0
+5683,SPY,Imperfect recall and reversal,10,0.9,8
+5683,NVDA,Replay,21,0.7,0
+5683,NVDA,Replay and reversal,21,0.7,0
+5683,NVDA,Imperfect recall and reversal,21,0.8,8
+5683,JNJ,Replay,5,0.7,0
+5683,JNJ,Replay and reversal,5,0.7,0
+5683,JNJ,Imperfect recall and reversal,5,0.8,8
+5683,JPM,Replay,21,0.8,0
+5683,JPM,Replay and reversal,21,0.8,0
+5683,JPM,Imperfect recall and reversal,10,0.9,8
+5684,SPY,Replay,10,0.8,0
+5684,SPY,Replay and reversal,10,0.8,0
+5684,SPY,Imperfect recall and reversal,10,0.9,8
+5684,NVDA,Replay,21,0.7,0
+5684,NVDA,Replay and reversal,21,0.7,0
+5684,NVDA,Imperfect recall and reversal,21,0.8,8
+5684,JNJ,Replay,5,0.7,0
+5684,JNJ,Replay and reversal,10,0.7,0
+5684,JNJ,Imperfect recall and reversal,5,0.8,8
+5684,JPM,Replay,21,0.8,0
+5684,JPM,Replay and reversal,10,0.8,0
+5684,JPM,Imperfect recall and reversal,10,0.9,8
+5685,SPY,Replay,10,0.8,0
+5685,SPY,Replay and reversal,10,0.8,0
+5685,SPY,Imperfect recall and reversal,10,0.9,8
+5685,NVDA,Replay,21,0.7,0
+5685,NVDA,Replay and reversal,21,0.7,0
+5685,NVDA,Imperfect recall and reversal,21,0.8,8
+5685,JNJ,Replay,5,0.7,0
+5685,JNJ,Replay and reversal,5,0.7,0
+5685,JNJ,Imperfect recall and reversal,5,0.8,8
+5685,JPM,Replay,21,0.8,0
+5685,JPM,Replay and reversal,21,0.8,0
+5685,JPM,Imperfect recall and reversal,10,0.9,8
+5686,SPY,Replay,10,0.8,0
+5686,SPY,Replay and reversal,10,0.8,0
+5686,SPY,Imperfect recall and reversal,10,0.9,8
+5686,NVDA,Replay,21,0.7,0
+5686,NVDA,Replay and reversal,21,0.7,0
+5686,NVDA,Imperfect recall and reversal,21,0.8,8
+5686,JNJ,Replay,5,0.7,0
+5686,JNJ,Replay and reversal,5,0.7,0
+5686,JNJ,Imperfect recall and reversal,5,0.8,8
+5686,JPM,Replay,10,0.8,0
+5686,JPM,Replay and reversal,21,0.8,0
+5686,JPM,Imperfect recall and reversal,10,0.9,8
+5687,SPY,Replay,10,0.8,0
+5687,SPY,Replay and reversal,10,0.8,0
+5687,SPY,Imperfect recall and reversal,10,0.9,8
+5687,NVDA,Replay,21,0.7,0
+5687,NVDA,Replay and reversal,21,0.7,0
+5687,NVDA,Imperfect recall and reversal,21,0.8,8
+5687,JNJ,Replay,5,0.7,0
+5687,JNJ,Replay and reversal,10,0.7,0
+5687,JNJ,Imperfect recall and reversal,5,0.8,8
+5687,JPM,Replay,10,0.8,0
+5687,JPM,Replay and reversal,21,0.8,0
+5687,JPM,Imperfect recall and reversal,10,0.9,8
+5688,SPY,Replay,10,0.8,0
+5688,SPY,Replay and reversal,10,0.8,0
+5688,SPY,Imperfect recall and reversal,10,0.9,8
+5688,NVDA,Replay,21,0.7,0
+5688,NVDA,Replay and reversal,21,0.7,0
+5688,NVDA,Imperfect recall and reversal,21,0.8,8
+5688,JNJ,Replay,5,0.7,0
+5688,JNJ,Replay and reversal,5,0.7,0
+5688,JNJ,Imperfect recall and reversal,5,0.8,8
+5688,JPM,Replay,21,0.8,0
+5688,JPM,Replay and reversal,21,0.8,0
+5688,JPM,Imperfect recall and reversal,10,0.9,8
+5689,SPY,Replay,10,0.8,0
+5689,SPY,Replay and reversal,10,0.8,0
+5689,SPY,Imperfect recall and reversal,10,0.9,8
+5689,NVDA,Replay,21,0.6,0
+5689,NVDA,Replay and reversal,21,0.7,0
+5689,NVDA,Imperfect recall and reversal,21,0.8,8
+5689,JNJ,Replay,5,0.7,0
+5689,JNJ,Replay and reversal,5,0.7,0
+5689,JNJ,Imperfect recall and reversal,5,0.8,8
+5689,JPM,Replay,10,0.8,0
+5689,JPM,Replay and reversal,10,0.8,0
+5689,JPM,Imperfect recall and reversal,10,0.9,8
+5690,SPY,Replay,10,0.8,0
+5690,SPY,Replay and reversal,10,0.8,0
+5690,SPY,Imperfect recall and reversal,10,0.9,8
+5690,NVDA,Replay,21,0.7,0
+5690,NVDA,Replay and reversal,21,0.7,0
+5690,NVDA,Imperfect recall and reversal,21,0.8,8
+5690,JNJ,Replay,5,0.7,0
+5690,JNJ,Replay and reversal,10,0.7,0
+5690,JNJ,Imperfect recall and reversal,5,0.8,8
+5690,JPM,Replay,10,0.8,0
+5690,JPM,Replay and reversal,10,0.8,0
+5690,JPM,Imperfect recall and reversal,10,0.9,8
+5691,SPY,Replay,10,0.8,0
+5691,SPY,Replay and reversal,10,0.8,0
+5691,SPY,Imperfect recall and reversal,10,0.9,8
+5691,NVDA,Replay,21,0.6,0
+5691,NVDA,Replay and reversal,21,0.7,0
+5691,NVDA,Imperfect recall and reversal,21,0.8,8
+5691,JNJ,Replay,5,0.7,0
+5691,JNJ,Replay and reversal,5,0.7,0
+5691,JNJ,Imperfect recall and reversal,5,0.8,8
+5691,JPM,Replay,10,0.8,0
+5691,JPM,Replay and reversal,10,0.8,0
+5691,JPM,Imperfect recall and reversal,10,0.9,8
+5692,SPY,Replay,10,0.8,0
+5692,SPY,Replay and reversal,10,0.8,0
+5692,SPY,Imperfect recall and reversal,10,0.9,8
+5692,NVDA,Replay,21,0.7,0
+5692,NVDA,Replay and reversal,21,0.7,0
+5692,NVDA,Imperfect recall and reversal,21,0.8,8
+5692,JNJ,Replay,5,0.7,0
+5692,JNJ,Replay and reversal,5,0.7,0
+5692,JNJ,Imperfect recall and reversal,5,0.8,8
+5692,JPM,Replay,10,0.8,0
+5692,JPM,Replay and reversal,10,0.8,0
+5692,JPM,Imperfect recall and reversal,10,0.9,8
+5693,SPY,Replay,10,0.8,0
+5693,SPY,Replay and reversal,10,0.8,0
+5693,SPY,Imperfect recall and reversal,10,0.9,8
+5693,NVDA,Replay,21,0.7,0
+5693,NVDA,Replay and reversal,21,0.7,0
+5693,NVDA,Imperfect recall and reversal,21,0.8,8
+5693,JNJ,Replay,5,0.7,0
+5693,JNJ,Replay and reversal,5,0.7,0
+5693,JNJ,Imperfect recall and reversal,5,0.8,8
+5693,JPM,Replay,10,0.8,0
+5693,JPM,Replay and reversal,21,0.8,0
+5693,JPM,Imperfect recall and reversal,10,0.9,8
+5694,SPY,Replay,10,0.8,0
+5694,SPY,Replay and reversal,10,0.8,0
+5694,SPY,Imperfect recall and reversal,10,0.9,8
+5694,NVDA,Replay,21,0.7,0
+5694,NVDA,Replay and reversal,21,0.7,0
+5694,NVDA,Imperfect recall and reversal,21,0.8,8
+5694,JNJ,Replay,5,0.7,0
+5694,JNJ,Replay and reversal,5,0.7,0
+5694,JNJ,Imperfect recall and reversal,5,0.8,8
+5694,JPM,Replay,10,0.8,0
+5694,JPM,Replay and reversal,21,0.8,0
+5694,JPM,Imperfect recall and reversal,10,0.9,8
+5695,SPY,Replay,10,0.8,0
+5695,SPY,Replay and reversal,10,0.8,0
+5695,SPY,Imperfect recall and reversal,10,0.9,8
+5695,NVDA,Replay,21,0.7,0
+5695,NVDA,Replay and reversal,21,0.7,0
+5695,NVDA,Imperfect recall and reversal,10,0.8,8
+5695,JNJ,Replay,5,0.7,0
+5695,JNJ,Replay and reversal,5,0.7,0
+5695,JNJ,Imperfect recall and reversal,5,0.8,8
+5695,JPM,Replay,10,0.8,0
+5695,JPM,Replay and reversal,21,0.8,0
+5695,JPM,Imperfect recall and reversal,10,0.9,8
+5696,SPY,Replay,10,0.8,0
+5696,SPY,Replay and reversal,10,0.8,0
+5696,SPY,Imperfect recall and reversal,10,0.9,8
+5696,NVDA,Replay,21,0.7,0
+5696,NVDA,Replay and reversal,21,0.7,0
+5696,NVDA,Imperfect recall and reversal,21,0.8,8
+5696,JNJ,Replay,5,0.7,0
+5696,JNJ,Replay and reversal,5,0.7,0
+5696,JNJ,Imperfect recall and reversal,5,0.8,8
+5696,JPM,Replay,10,0.8,0
+5696,JPM,Replay and reversal,21,0.8,0
+5696,JPM,Imperfect recall and reversal,10,0.9,8
+5697,SPY,Replay,10,0.8,0
+5697,SPY,Replay and reversal,10,0.8,0
+5697,SPY,Imperfect recall and reversal,10,0.9,8
+5697,NVDA,Replay,21,0.7,0
+5697,NVDA,Replay and reversal,21,0.7,0
+5697,NVDA,Imperfect recall and reversal,21,0.8,8
+5697,JNJ,Replay,5,0.7,0
+5697,JNJ,Replay and reversal,5,0.7,0
+5697,JNJ,Imperfect recall and reversal,5,0.8,8
+5697,JPM,Replay,21,0.8,0
+5697,JPM,Replay and reversal,21,0.8,0
+5697,JPM,Imperfect recall and reversal,10,0.9,8
+5698,SPY,Replay,10,0.8,0
+5698,SPY,Replay and reversal,10,0.8,0
+5698,SPY,Imperfect recall and reversal,10,0.9,8
+5698,NVDA,Replay,21,0.7,0
+5698,NVDA,Replay and reversal,21,0.7,0
+5698,NVDA,Imperfect recall and reversal,21,0.8,8
+5698,JNJ,Replay,10,0.7,0
+5698,JNJ,Replay and reversal,5,0.7,0
+5698,JNJ,Imperfect recall and reversal,5,0.8,8
+5698,JPM,Replay,10,0.8,0
+5698,JPM,Replay and reversal,21,0.8,0
+5698,JPM,Imperfect recall and reversal,10,0.9,8
+5699,SPY,Replay,10,0.8,0
+5699,SPY,Replay and reversal,10,0.8,0
+5699,SPY,Imperfect recall and reversal,10,0.9,8
+5699,NVDA,Replay,21,0.7,0
+5699,NVDA,Replay and reversal,21,0.7,0
+5699,NVDA,Imperfect recall and reversal,21,0.8,8
+5699,JNJ,Replay,5,0.7,0
+5699,JNJ,Replay and reversal,10,0.6,0
+5699,JNJ,Imperfect recall and reversal,5,0.8,8
+5699,JPM,Replay,10,0.8,0
+5699,JPM,Replay and reversal,21,0.8,0
+5699,JPM,Imperfect recall and reversal,10,0.9,8
+5700,SPY,Replay,10,0.8,0
+5700,SPY,Replay and reversal,10,0.8,0
+5700,SPY,Imperfect recall and reversal,10,0.9,8
+5700,NVDA,Replay,21,0.7,0
+5700,NVDA,Replay and reversal,21,0.7,0
+5700,NVDA,Imperfect recall and reversal,21,0.8,8
+5700,JNJ,Replay,10,0.7,0
+5700,JNJ,Replay and reversal,5,0.7,0
+5700,JNJ,Imperfect recall and reversal,5,0.8,8
+5700,JPM,Replay,21,0.8,0
+5700,JPM,Replay and reversal,21,0.8,0
+5700,JPM,Imperfect recall and reversal,10,0.9,8
+5701,SPY,Replay,10,0.8,0
+5701,SPY,Replay and reversal,10,0.8,0
+5701,SPY,Imperfect recall and reversal,10,0.9,8
+5701,NVDA,Replay,21,0.6,0
+5701,NVDA,Replay and reversal,21,0.7,0
+5701,NVDA,Imperfect recall and reversal,21,0.8,8
+5701,JNJ,Replay,5,0.7,0
+5701,JNJ,Replay and reversal,10,0.7,0
+5701,JNJ,Imperfect recall and reversal,5,0.8,8
+5701,JPM,Replay,10,0.8,0
+5701,JPM,Replay and reversal,21,0.8,0
+5701,JPM,Imperfect recall and reversal,10,0.9,8
+5702,SPY,Replay,10,0.8,0
+5702,SPY,Replay and reversal,10,0.8,0
+5702,SPY,Imperfect recall and reversal,10,0.9,8
+5702,NVDA,Replay,21,0.7,0
+5702,NVDA,Replay and reversal,21,0.7,0
+5702,NVDA,Imperfect recall and reversal,21,0.8,8
+5702,JNJ,Replay,5,0.7,0
+5702,JNJ,Replay and reversal,5,0.7,0
+5702,JNJ,Imperfect recall and reversal,5,0.8,8
+5702,JPM,Replay,10,0.8,0
+5702,JPM,Replay and reversal,21,0.8,0
+5702,JPM,Imperfect recall and reversal,10,0.9,8
+5703,SPY,Replay,10,0.8,0
+5703,SPY,Replay and reversal,10,0.8,0
+5703,SPY,Imperfect recall and reversal,10,0.9,8
+5703,NVDA,Replay,21,0.7,0
+5703,NVDA,Replay and reversal,21,0.7,0
+5703,NVDA,Imperfect recall and reversal,21,0.8,8
+5703,JNJ,Replay,5,0.7,0
+5703,JNJ,Replay and reversal,10,0.7,0
+5703,JNJ,Imperfect recall and reversal,5,0.8,8
+5703,JPM,Replay,10,0.8,0
+5703,JPM,Replay and reversal,21,0.8,0
+5703,JPM,Imperfect recall and reversal,10,0.9,8
+5704,SPY,Replay,10,0.8,0
+5704,SPY,Replay and reversal,21,0.8,0
+5704,SPY,Imperfect recall and reversal,10,0.9,8
+5704,NVDA,Replay,21,0.6,0
+5704,NVDA,Replay and reversal,21,0.7,0
+5704,NVDA,Imperfect recall and reversal,21,0.8,8
+5704,JNJ,Replay,5,0.7,0
+5704,JNJ,Replay and reversal,5,0.7,0
+5704,JNJ,Imperfect recall and reversal,5,0.8,8
+5704,JPM,Replay,10,0.8,0
+5704,JPM,Replay and reversal,21,0.8,0
+5704,JPM,Imperfect recall and reversal,10,0.9,8
+5705,SPY,Replay,10,0.8,0
+5705,SPY,Replay and reversal,10,0.8,0
+5705,SPY,Imperfect recall and reversal,10,0.9,8
+5705,NVDA,Replay,21,0.7,0
+5705,NVDA,Replay and reversal,21,0.7,0
+5705,NVDA,Imperfect recall and reversal,10,0.8,8
+5705,JNJ,Replay,5,0.7,0
+5705,JNJ,Replay and reversal,10,0.7,0
+5705,JNJ,Imperfect recall and reversal,5,0.8,8
+5705,JPM,Replay,21,0.8,0
+5705,JPM,Replay and reversal,10,0.8,0
+5705,JPM,Imperfect recall and reversal,10,0.9,8
+5706,SPY,Replay,10,0.8,0
+5706,SPY,Replay and reversal,10,0.8,0
+5706,SPY,Imperfect recall and reversal,10,0.9,8
+5706,NVDA,Replay,21,0.7,0
+5706,NVDA,Replay and reversal,21,0.7,0
+5706,NVDA,Imperfect recall and reversal,21,0.8,8
+5706,JNJ,Replay,5,0.7,0
+5706,JNJ,Replay and reversal,5,0.7,0
+5706,JNJ,Imperfect recall and reversal,5,0.8,8
+5706,JPM,Replay,21,0.8,0
+5706,JPM,Replay and reversal,21,0.8,0
+5706,JPM,Imperfect recall and reversal,10,0.9,8
+5707,SPY,Replay,10,0.8,0
+5707,SPY,Replay and reversal,10,0.8,0
+5707,SPY,Imperfect recall and reversal,10,0.9,8
+5707,NVDA,Replay,21,0.7,0
+5707,NVDA,Replay and reversal,21,0.7,0
+5707,NVDA,Imperfect recall and reversal,21,0.8,8
+5707,JNJ,Replay,5,0.7,0
+5707,JNJ,Replay and reversal,10,0.7,0
+5707,JNJ,Imperfect recall and reversal,5,0.8,8
+5707,JPM,Replay,21,0.8,0
+5707,JPM,Replay and reversal,21,0.8,0
+5707,JPM,Imperfect recall and reversal,10,0.9,8
+5708,SPY,Replay,10,0.8,0
+5708,SPY,Replay and reversal,10,0.8,0
+5708,SPY,Imperfect recall and reversal,10,0.9,8
+5708,NVDA,Replay,21,0.7,0
+5708,NVDA,Replay and reversal,21,0.7,0
+5708,NVDA,Imperfect recall and reversal,21,0.8,8
+5708,JNJ,Replay,5,0.7,0
+5708,JNJ,Replay and reversal,10,0.7,0
+5708,JNJ,Imperfect recall and reversal,5,0.8,8
+5708,JPM,Replay,21,0.8,0
+5708,JPM,Replay and reversal,21,0.8,0
+5708,JPM,Imperfect recall and reversal,10,0.9,8
+5709,SPY,Replay,10,0.8,0
+5709,SPY,Replay and reversal,10,0.8,0
+5709,SPY,Imperfect recall and reversal,10,0.9,8
+5709,NVDA,Replay,21,0.7,0
+5709,NVDA,Replay and reversal,21,0.7,0
+5709,NVDA,Imperfect recall and reversal,21,0.8,8
+5709,JNJ,Replay,5,0.7,0
+5709,JNJ,Replay and reversal,10,0.6,0
+5709,JNJ,Imperfect recall and reversal,5,0.8,8
+5709,JPM,Replay,21,0.8,0
+5709,JPM,Replay and reversal,10,0.8,0
+5709,JPM,Imperfect recall and reversal,10,0.9,8
+5710,SPY,Replay,10,0.8,0
+5710,SPY,Replay and reversal,10,0.8,0
+5710,SPY,Imperfect recall and reversal,10,0.9,8
+5710,NVDA,Replay,21,0.7,0
+5710,NVDA,Replay and reversal,21,0.7,0
+5710,NVDA,Imperfect recall and reversal,21,0.8,8
+5710,JNJ,Replay,5,0.7,0
+5710,JNJ,Replay and reversal,5,0.7,0
+5710,JNJ,Imperfect recall and reversal,5,0.8,8
+5710,JPM,Replay,21,0.8,0
+5710,JPM,Replay and reversal,21,0.8,0
+5710,JPM,Imperfect recall and reversal,10,0.9,8
+5711,SPY,Replay,10,0.8,0
+5711,SPY,Replay and reversal,10,0.8,0
+5711,SPY,Imperfect recall and reversal,10,0.9,8
+5711,NVDA,Replay,21,0.7,0
+5711,NVDA,Replay and reversal,21,0.7,0
+5711,NVDA,Imperfect recall and reversal,21,0.8,8
+5711,JNJ,Replay,5,0.7,0
+5711,JNJ,Replay and reversal,5,0.7,0
+5711,JNJ,Imperfect recall and reversal,5,0.8,8
+5711,JPM,Replay,21,0.8,0
+5711,JPM,Replay and reversal,10,0.8,0
+5711,JPM,Imperfect recall and reversal,10,0.9,8
+5712,SPY,Replay,10,0.8,0
+5712,SPY,Replay and reversal,10,0.8,0
+5712,SPY,Imperfect recall and reversal,10,0.9,8
+5712,NVDA,Replay,21,0.7,0
+5712,NVDA,Replay and reversal,21,0.7,0
+5712,NVDA,Imperfect recall and reversal,21,0.8,8
+5712,JNJ,Replay,5,0.7,0
+5712,JNJ,Replay and reversal,10,0.7,0
+5712,JNJ,Imperfect recall and reversal,5,0.8,8
+5712,JPM,Replay,21,0.8,0
+5712,JPM,Replay and reversal,21,0.8,0
+5712,JPM,Imperfect recall and reversal,10,0.9,8
+5713,SPY,Replay,10,0.8,0
+5713,SPY,Replay and reversal,10,0.8,0
+5713,SPY,Imperfect recall and reversal,10,0.9,8
+5713,NVDA,Replay,21,0.7,0
+5713,NVDA,Replay and reversal,21,0.7,0
+5713,NVDA,Imperfect recall and reversal,21,0.8,8
+5713,JNJ,Replay,10,0.6,0
+5713,JNJ,Replay and reversal,10,0.6,0
+5713,JNJ,Imperfect recall and reversal,5,0.85,8
+5713,JPM,Replay,10,0.8,0
+5713,JPM,Replay and reversal,21,0.8,0
+5713,JPM,Imperfect recall and reversal,10,0.9,8
+5714,SPY,Replay,10,0.8,0
+5714,SPY,Replay and reversal,10,0.8,0
+5714,SPY,Imperfect recall and reversal,10,0.9,8
+5714,NVDA,Replay,21,0.7,0
+5714,NVDA,Replay and reversal,21,0.7,0
+5714,NVDA,Imperfect recall and reversal,21,0.8,8
+5714,JNJ,Replay,5,0.7,0
+5714,JNJ,Replay and reversal,10,0.7,0
+5714,JNJ,Imperfect recall and reversal,5,0.8,8
+5714,JPM,Replay,10,0.8,0
+5714,JPM,Replay and reversal,10,0.8,0
+5714,JPM,Imperfect recall and reversal,10,0.9,8
+5715,SPY,Replay,10,0.8,0
+5715,SPY,Replay and reversal,10,0.8,0
+5715,SPY,Imperfect recall and reversal,10,0.9,8
+5715,NVDA,Replay,21,0.7,0
+5715,NVDA,Replay and reversal,21,0.7,0
+5715,NVDA,Imperfect recall and reversal,21,0.8,8
+5715,JNJ,Replay,5,0.7,0
+5715,JNJ,Replay and reversal,10,0.7,0
+5715,JNJ,Imperfect recall and reversal,5,0.8,8
+5715,JPM,Replay,21,0.8,0
+5715,JPM,Replay and reversal,21,0.7,0
+5715,JPM,Imperfect recall and reversal,10,0.9,8
+5716,SPY,Replay,10,0.8,0
+5716,SPY,Replay and reversal,10,0.8,0
+5716,SPY,Imperfect recall and reversal,10,0.9,8
+5716,NVDA,Replay,21,0.7,0
+5716,NVDA,Replay and reversal,21,0.6,0
+5716,NVDA,Imperfect recall and reversal,21,0.8,8
+5716,JNJ,Replay,10,0.7,0
+5716,JNJ,Replay and reversal,5,0.7,0
+5716,JNJ,Imperfect recall and reversal,5,0.8,8
+5716,JPM,Replay,10,0.8,0
+5716,JPM,Replay and reversal,21,0.7,0
+5716,JPM,Imperfect recall and reversal,10,0.9,8
+5717,SPY,Replay,10,0.8,0
+5717,SPY,Replay and reversal,10,0.8,0
+5717,SPY,Imperfect recall and reversal,10,0.9,8
+5717,NVDA,Replay,21,0.7,0
+5717,NVDA,Replay and reversal,21,0.7,0
+5717,NVDA,Imperfect recall and reversal,21,0.8,8
+5717,JNJ,Replay,10,0.6,0
+5717,JNJ,Replay and reversal,5,0.7,0
+5717,JNJ,Imperfect recall and reversal,5,0.8,8
+5717,JPM,Replay,21,0.8,0
+5717,JPM,Replay and reversal,21,0.8,0
+5717,JPM,Imperfect recall and reversal,10,0.9,8
+5718,SPY,Replay,10,0.8,0
+5718,SPY,Replay and reversal,10,0.8,0
+5718,SPY,Imperfect recall and reversal,10,0.9,8
+5718,NVDA,Replay,21,0.7,0
+5718,NVDA,Replay and reversal,21,0.7,0
+5718,NVDA,Imperfect recall and reversal,21,0.8,8
+5718,JNJ,Replay,5,0.7,0
+5718,JNJ,Replay and reversal,5,0.7,0
+5718,JNJ,Imperfect recall and reversal,5,0.8,8
+5718,JPM,Replay,10,0.8,0
+5718,JPM,Replay and reversal,21,0.8,0
+5718,JPM,Imperfect recall and reversal,10,0.9,8
+5719,SPY,Replay,10,0.8,0
+5719,SPY,Replay and reversal,10,0.8,0
+5719,SPY,Imperfect recall and reversal,10,0.9,8
+5719,NVDA,Replay,21,0.7,0
+5719,NVDA,Replay and reversal,21,0.7,0
+5719,NVDA,Imperfect recall and reversal,21,0.8,8
+5719,JNJ,Replay,5,0.7,0
+5719,JNJ,Replay and reversal,10,0.6,0
+5719,JNJ,Imperfect recall and reversal,5,0.8,8
+5719,JPM,Replay,10,0.8,0
+5719,JPM,Replay and reversal,21,0.8,0
+5719,JPM,Imperfect recall and reversal,10,0.9,8
+5720,SPY,Replay,10,0.8,0
+5720,SPY,Replay and reversal,10,0.8,0
+5720,SPY,Imperfect recall and reversal,10,0.9,8
+5720,NVDA,Replay,21,0.7,0
+5720,NVDA,Replay and reversal,21,0.7,0
+5720,NVDA,Imperfect recall and reversal,21,0.8,8
+5720,JNJ,Replay,5,0.7,0
+5720,JNJ,Replay and reversal,5,0.7,0
+5720,JNJ,Imperfect recall and reversal,5,0.8,8
+5720,JPM,Replay,10,0.8,0
+5720,JPM,Replay and reversal,21,0.8,0
+5720,JPM,Imperfect recall and reversal,10,0.9,8
+5721,SPY,Replay,10,0.8,0
+5721,SPY,Replay and reversal,10,0.8,0
+5721,SPY,Imperfect recall and reversal,10,0.9,8
+5721,NVDA,Replay,21,0.7,0
+5721,NVDA,Replay and reversal,21,0.7,0
+5721,NVDA,Imperfect recall and reversal,21,0.8,8
+5721,JNJ,Replay,5,0.7,0
+5721,JNJ,Replay and reversal,5,0.7,0
+5721,JNJ,Imperfect recall and reversal,5,0.8,8
+5721,JPM,Replay,21,0.8,0
+5721,JPM,Replay and reversal,21,0.8,0
+5721,JPM,Imperfect recall and reversal,10,0.9,8
+5722,SPY,Replay,10,0.8,0
+5722,SPY,Replay and reversal,10,0.8,0
+5722,SPY,Imperfect recall and reversal,10,0.9,8
+5722,NVDA,Replay,21,0.7,0
+5722,NVDA,Replay and reversal,21,0.7,0
+5722,NVDA,Imperfect recall and reversal,21,0.8,8
+5722,JNJ,Replay,5,0.7,0
+5722,JNJ,Replay and reversal,5,0.7,0
+5722,JNJ,Imperfect recall and reversal,5,0.8,8
+5722,JPM,Replay,10,0.8,0
+5722,JPM,Replay and reversal,10,0.8,0
+5722,JPM,Imperfect recall and reversal,10,0.9,8
+5723,SPY,Replay,10,0.8,0
+5723,SPY,Replay and reversal,10,0.8,0
+5723,SPY,Imperfect recall and reversal,10,0.9,8
+5723,NVDA,Replay,21,0.7,0
+5723,NVDA,Replay and reversal,21,0.7,0
+5723,NVDA,Imperfect recall and reversal,21,0.8,8
+5723,JNJ,Replay,5,0.7,0
+5723,JNJ,Replay and reversal,5,0.7,0
+5723,JNJ,Imperfect recall and reversal,5,0.8,8
+5723,JPM,Replay,10,0.8,0
+5723,JPM,Replay and reversal,21,0.8,0
+5723,JPM,Imperfect recall and reversal,10,0.9,8
+5724,SPY,Replay,10,0.8,0
+5724,SPY,Replay and reversal,10,0.8,0
+5724,SPY,Imperfect recall and reversal,10,0.9,8
+5724,NVDA,Replay,21,0.7,0
+5724,NVDA,Replay and reversal,21,0.7,0
+5724,NVDA,Imperfect recall and reversal,21,0.8,8
+5724,JNJ,Replay,5,0.7,0
+5724,JNJ,Replay and reversal,5,0.7,0
+5724,JNJ,Imperfect recall and reversal,5,0.8,8
+5724,JPM,Replay,21,0.8,0
+5724,JPM,Replay and reversal,10,0.8,0
+5724,JPM,Imperfect recall and reversal,10,0.9,8
+5725,SPY,Replay,10,0.8,0
+5725,SPY,Replay and reversal,10,0.8,0
+5725,SPY,Imperfect recall and reversal,10,0.9,8
+5725,NVDA,Replay,21,0.7,0
+5725,NVDA,Replay and reversal,21,0.7,0
+5725,NVDA,Imperfect recall and reversal,21,0.8,8
+5725,JNJ,Replay,5,0.7,0
+5725,JNJ,Replay and reversal,5,0.7,0
+5725,JNJ,Imperfect recall and reversal,5,0.8,8
+5725,JPM,Replay,10,0.8,0
+5725,JPM,Replay and reversal,10,0.8,0
+5725,JPM,Imperfect recall and reversal,10,0.9,8
+5726,SPY,Replay,10,0.8,0
+5726,SPY,Replay and reversal,10,0.8,0
+5726,SPY,Imperfect recall and reversal,10,0.9,8
+5726,NVDA,Replay,21,0.7,0
+5726,NVDA,Replay and reversal,21,0.7,0
+5726,NVDA,Imperfect recall and reversal,21,0.8,8
+5726,JNJ,Replay,10,0.6,0
+5726,JNJ,Replay and reversal,10,0.7,0
+5726,JNJ,Imperfect recall and reversal,5,0.8,8
+5726,JPM,Replay,21,0.8,0
+5726,JPM,Replay and reversal,10,0.7,0
+5726,JPM,Imperfect recall and reversal,10,0.9,8
+5727,SPY,Replay,10,0.8,0
+5727,SPY,Replay and reversal,10,0.8,0
+5727,SPY,Imperfect recall and reversal,10,0.9,8
+5727,NVDA,Replay,21,0.7,0
+5727,NVDA,Replay and reversal,21,0.7,0
+5727,NVDA,Imperfect recall and reversal,21,0.8,8
+5727,JNJ,Replay,5,0.6,0
+5727,JNJ,Replay and reversal,10,0.7,0
+5727,JNJ,Imperfect recall and reversal,5,0.8,8
+5727,JPM,Replay,10,0.8,0
+5727,JPM,Replay and reversal,21,0.8,0
+5727,JPM,Imperfect recall and reversal,10,0.9,8
+5728,SPY,Replay,10,0.8,0
+5728,SPY,Replay and reversal,10,0.8,0
+5728,SPY,Imperfect recall and reversal,10,0.9,8
+5728,NVDA,Replay,21,0.7,0
+5728,NVDA,Replay and reversal,21,0.7,0
+5728,NVDA,Imperfect recall and reversal,21,0.8,8
+5728,JNJ,Replay,10,0.7,0
+5728,JNJ,Replay and reversal,10,0.6,0
+5728,JNJ,Imperfect recall and reversal,5,0.8,8
+5728,JPM,Replay,10,0.8,0
+5728,JPM,Replay and reversal,21,0.8,0
+5728,JPM,Imperfect recall and reversal,10,0.9,8
+5729,SPY,Replay,10,0.8,0
+5729,SPY,Replay and reversal,10,0.8,0
+5729,SPY,Imperfect recall and reversal,10,0.9,8
+5729,NVDA,Replay,21,0.7,0
+5729,NVDA,Replay and reversal,21,0.7,0
+5729,NVDA,Imperfect recall and reversal,21,0.8,8
+5729,JNJ,Replay,5,0.7,0
+5729,JNJ,Replay and reversal,5,0.7,0
+5729,JNJ,Imperfect recall and reversal,5,0.8,8
+5729,JPM,Replay,21,0.8,0
+5729,JPM,Replay and reversal,21,0.8,0
+5729,JPM,Imperfect recall and reversal,10,0.9,8
+5730,SPY,Replay,10,0.8,0
+5730,SPY,Replay and reversal,10,0.8,0
+5730,SPY,Imperfect recall and reversal,10,0.9,8
+5730,NVDA,Replay,21,0.7,0
+5730,NVDA,Replay and reversal,21,0.7,0
+5730,NVDA,Imperfect recall and reversal,21,0.8,8
+5730,JNJ,Replay,5,0.7,0
+5730,JNJ,Replay and reversal,5,0.7,0
+5730,JNJ,Imperfect recall and reversal,5,0.8,8
+5730,JPM,Replay,10,0.8,0
+5730,JPM,Replay and reversal,21,0.8,0
+5730,JPM,Imperfect recall and reversal,10,0.9,8
+5731,SPY,Replay,10,0.8,0
+5731,SPY,Replay and reversal,10,0.8,0
+5731,SPY,Imperfect recall and reversal,10,0.9,8
+5731,NVDA,Replay,21,0.7,0
+5731,NVDA,Replay and reversal,21,0.7,0
+5731,NVDA,Imperfect recall and reversal,21,0.8,8
+5731,JNJ,Replay,5,0.7,0
+5731,JNJ,Replay and reversal,5,0.7,0
+5731,JNJ,Imperfect recall and reversal,5,0.8,8
+5731,JPM,Replay,10,0.8,0
+5731,JPM,Replay and reversal,10,0.8,0
+5731,JPM,Imperfect recall and reversal,10,0.9,8
+5732,SPY,Replay,10,0.8,0
+5732,SPY,Replay and reversal,10,0.8,0
+5732,SPY,Imperfect recall and reversal,10,0.9,8
+5732,NVDA,Replay,21,0.7,0
+5732,NVDA,Replay and reversal,21,0.7,0
+5732,NVDA,Imperfect recall and reversal,21,0.8,8
+5732,JNJ,Replay,10,0.6,0
+5732,JNJ,Replay and reversal,5,0.7,0
+5732,JNJ,Imperfect recall and reversal,5,0.8,8
+5732,JPM,Replay,21,0.8,0
+5732,JPM,Replay and reversal,10,0.8,0
+5732,JPM,Imperfect recall and reversal,10,0.9,8
+5733,SPY,Replay,10,0.8,0
+5733,SPY,Replay and reversal,10,0.8,0
+5733,SPY,Imperfect recall and reversal,10,0.9,8
+5733,NVDA,Replay,21,0.7,0
+5733,NVDA,Replay and reversal,21,0.7,0
+5733,NVDA,Imperfect recall and reversal,21,0.8,8
+5733,JNJ,Replay,10,0.7,0
+5733,JNJ,Replay and reversal,5,0.7,0
+5733,JNJ,Imperfect recall and reversal,5,0.8,8
+5733,JPM,Replay,10,0.8,0
+5733,JPM,Replay and reversal,10,0.8,0
+5733,JPM,Imperfect recall and reversal,10,0.9,8
+5734,SPY,Replay,10,0.8,0
+5734,SPY,Replay and reversal,10,0.8,0
+5734,SPY,Imperfect recall and reversal,10,0.9,8
+5734,NVDA,Replay,21,0.7,0
+5734,NVDA,Replay and reversal,21,0.7,0
+5734,NVDA,Imperfect recall and reversal,21,0.8,8
+5734,JNJ,Replay,5,0.7,0
+5734,JNJ,Replay and reversal,5,0.7,0
+5734,JNJ,Imperfect recall and reversal,5,0.8,8
+5734,JPM,Replay,10,0.8,0
+5734,JPM,Replay and reversal,10,0.8,0
+5734,JPM,Imperfect recall and reversal,10,0.9,8
+5735,SPY,Replay,10,0.8,0
+5735,SPY,Replay and reversal,10,0.8,0
+5735,SPY,Imperfect recall and reversal,10,0.9,8
+5735,NVDA,Replay,21,0.7,0
+5735,NVDA,Replay and reversal,21,0.7,0
+5735,NVDA,Imperfect recall and reversal,21,0.7,8
+5735,JNJ,Replay,5,0.7,0
+5735,JNJ,Replay and reversal,10,0.7,0
+5735,JNJ,Imperfect recall and reversal,5,0.8,8
+5735,JPM,Replay,10,0.8,0
+5735,JPM,Replay and reversal,10,0.8,0
+5735,JPM,Imperfect recall and reversal,10,0.9,8
+5736,SPY,Replay,10,0.8,0
+5736,SPY,Replay and reversal,10,0.8,0
+5736,SPY,Imperfect recall and reversal,10,0.9,8
+5736,NVDA,Replay,21,0.7,0
+5736,NVDA,Replay and reversal,21,0.7,0
+5736,NVDA,Imperfect recall and reversal,21,0.8,8
+5736,JNJ,Replay,5,0.7,0
+5736,JNJ,Replay and reversal,5,0.7,0
+5736,JNJ,Imperfect recall and reversal,5,0.8,8
+5736,JPM,Replay,10,0.8,0
+5736,JPM,Replay and reversal,21,0.8,0
+5736,JPM,Imperfect recall and reversal,10,0.9,8
+5737,SPY,Replay,10,0.8,0
+5737,SPY,Replay and reversal,10,0.8,0
+5737,SPY,Imperfect recall and reversal,10,0.9,8
+5737,NVDA,Replay,21,0.7,0
+5737,NVDA,Replay and reversal,21,0.7,0
+5737,NVDA,Imperfect recall and reversal,21,0.8,8
+5737,JNJ,Replay,5,0.7,0
+5737,JNJ,Replay and reversal,5,0.7,0
+5737,JNJ,Imperfect recall and reversal,5,0.8,8
+5737,JPM,Replay,10,0.8,0
+5737,JPM,Replay and reversal,10,0.8,0
+5737,JPM,Imperfect recall and reversal,10,0.9,8
+5738,SPY,Replay,10,0.8,0
+5738,SPY,Replay and reversal,10,0.8,0
+5738,SPY,Imperfect recall and reversal,10,0.9,8
+5738,NVDA,Replay,21,0.7,0
+5738,NVDA,Replay and reversal,21,0.7,0
+5738,NVDA,Imperfect recall and reversal,21,0.8,8
+5738,JNJ,Replay,5,0.7,0
+5738,JNJ,Replay and reversal,10,0.7,0
+5738,JNJ,Imperfect recall and reversal,5,0.8,8
+5738,JPM,Replay,10,0.8,0
+5738,JPM,Replay and reversal,21,0.8,0
+5738,JPM,Imperfect recall and reversal,10,0.9,8
+5739,SPY,Replay,10,0.8,0
+5739,SPY,Replay and reversal,10,0.8,0
+5739,SPY,Imperfect recall and reversal,10,0.9,8
+5739,NVDA,Replay,21,0.7,0
+5739,NVDA,Replay and reversal,21,0.7,0
+5739,NVDA,Imperfect recall and reversal,21,0.8,8
+5739,JNJ,Replay,5,0.7,0
+5739,JNJ,Replay and reversal,5,0.7,0
+5739,JNJ,Imperfect recall and reversal,5,0.8,8
+5739,JPM,Replay,10,0.8,0
+5739,JPM,Replay and reversal,21,0.8,0
+5739,JPM,Imperfect recall and reversal,10,0.9,8
+5740,SPY,Replay,10,0.8,0
+5740,SPY,Replay and reversal,10,0.8,0
+5740,SPY,Imperfect recall and reversal,10,0.9,8
+5740,NVDA,Replay,21,0.7,0
+5740,NVDA,Replay and reversal,21,0.7,0
+5740,NVDA,Imperfect recall and reversal,21,0.8,8
+5740,JNJ,Replay,5,0.7,0
+5740,JNJ,Replay and reversal,10,0.7,0
+5740,JNJ,Imperfect recall and reversal,5,0.8,8
+5740,JPM,Replay,10,0.8,0
+5740,JPM,Replay and reversal,21,0.8,0
+5740,JPM,Imperfect recall and reversal,10,0.9,8
+5741,SPY,Replay,10,0.8,0
+5741,SPY,Replay and reversal,10,0.8,0
+5741,SPY,Imperfect recall and reversal,10,0.9,8
+5741,NVDA,Replay,21,0.7,0
+5741,NVDA,Replay and reversal,21,0.7,0
+5741,NVDA,Imperfect recall and reversal,21,0.8,8
+5741,JNJ,Replay,5,0.7,0
+5741,JNJ,Replay and reversal,10,0.7,0
+5741,JNJ,Imperfect recall and reversal,5,0.8,8
+5741,JPM,Replay,21,0.8,0
+5741,JPM,Replay and reversal,10,0.8,0
+5741,JPM,Imperfect recall and reversal,10,0.9,8
+5742,SPY,Replay,10,0.8,0
+5742,SPY,Replay and reversal,10,0.8,0
+5742,SPY,Imperfect recall and reversal,10,0.9,8
+5742,NVDA,Replay,21,0.7,0
+5742,NVDA,Replay and reversal,21,0.7,0
+5742,NVDA,Imperfect recall and reversal,21,0.8,8
+5742,JNJ,Replay,5,0.7,0
+5742,JNJ,Replay and reversal,5,0.7,0
+5742,JNJ,Imperfect recall and reversal,5,0.8,8
+5742,JPM,Replay,10,0.7,0
+5742,JPM,Replay and reversal,10,0.8,0
+5742,JPM,Imperfect recall and reversal,10,0.9,8
+5743,SPY,Replay,10,0.8,0
+5743,SPY,Replay and reversal,10,0.8,0
+5743,SPY,Imperfect recall and reversal,10,0.9,8
+5743,NVDA,Replay,21,0.7,0
+5743,NVDA,Replay and reversal,21,0.7,0
+5743,NVDA,Imperfect recall and reversal,21,0.8,8
+5743,JNJ,Replay,5,0.7,0
+5743,JNJ,Replay and reversal,5,0.7,0
+5743,JNJ,Imperfect recall and reversal,5,0.8,8
+5743,JPM,Replay,10,0.8,0
+5743,JPM,Replay and reversal,21,0.8,0
+5743,JPM,Imperfect recall and reversal,10,0.9,8
+5744,SPY,Replay,10,0.8,0
+5744,SPY,Replay and reversal,10,0.8,0
+5744,SPY,Imperfect recall and reversal,10,0.9,8
+5744,NVDA,Replay,21,0.7,0
+5744,NVDA,Replay and reversal,21,0.7,0
+5744,NVDA,Imperfect recall and reversal,21,0.8,8
+5744,JNJ,Replay,5,0.7,0
+5744,JNJ,Replay and reversal,5,0.7,0
+5744,JNJ,Imperfect recall and reversal,5,0.8,8
+5744,JPM,Replay,10,0.8,0
+5744,JPM,Replay and reversal,10,0.8,0
+5744,JPM,Imperfect recall and reversal,10,0.9,8
+5745,SPY,Replay,10,0.8,0
+5745,SPY,Replay and reversal,10,0.8,0
+5745,SPY,Imperfect recall and reversal,10,0.9,8
+5745,NVDA,Replay,21,0.7,0
+5745,NVDA,Replay and reversal,21,0.7,0
+5745,NVDA,Imperfect recall and reversal,21,0.8,8
+5745,JNJ,Replay,5,0.7,0
+5745,JNJ,Replay and reversal,10,0.7,0
+5745,JNJ,Imperfect recall and reversal,5,0.8,8
+5745,JPM,Replay,10,0.8,0
+5745,JPM,Replay and reversal,10,0.8,0
+5745,JPM,Imperfect recall and reversal,10,0.85,8
+5746,SPY,Replay,10,0.8,0
+5746,SPY,Replay and reversal,10,0.8,0
+5746,SPY,Imperfect recall and reversal,10,0.9,8
+5746,NVDA,Replay,21,0.7,0
+5746,NVDA,Replay and reversal,21,0.7,0
+5746,NVDA,Imperfect recall and reversal,21,0.8,8
+5746,JNJ,Replay,10,0.6,0
+5746,JNJ,Replay and reversal,5,0.7,0
+5746,JNJ,Imperfect recall and reversal,5,0.8,8
+5746,JPM,Replay,10,0.8,0
+5746,JPM,Replay and reversal,21,0.8,0
+5746,JPM,Imperfect recall and reversal,10,0.85,8
+5747,SPY,Replay,10,0.8,0
+5747,SPY,Replay and reversal,10,0.8,0
+5747,SPY,Imperfect recall and reversal,10,0.9,8
+5747,NVDA,Replay,21,0.7,0
+5747,NVDA,Replay and reversal,21,0.7,0
+5747,NVDA,Imperfect recall and reversal,21,0.8,8
+5747,JNJ,Replay,10,0.6,0
+5747,JNJ,Replay and reversal,5,0.7,0
+5747,JNJ,Imperfect recall and reversal,5,0.8,8
+5747,JPM,Replay,21,0.8,0
+5747,JPM,Replay and reversal,10,0.8,0
+5747,JPM,Imperfect recall and reversal,10,0.9,8
+5748,SPY,Replay,10,0.8,0
+5748,SPY,Replay and reversal,10,0.8,0
+5748,SPY,Imperfect recall and reversal,10,0.9,8
+5748,NVDA,Replay,10,0.7,0
+5748,NVDA,Replay and reversal,21,0.7,0
+5748,NVDA,Imperfect recall and reversal,21,0.8,8
+5748,JNJ,Replay,5,0.7,0
+5748,JNJ,Replay and reversal,5,0.7,0
+5748,JNJ,Imperfect recall and reversal,5,0.8,8
+5748,JPM,Replay,10,0.7,0
+5748,JPM,Replay and reversal,21,0.8,0
+5748,JPM,Imperfect recall and reversal,10,0.9,8
+5749,SPY,Replay,10,0.8,0
+5749,SPY,Replay and reversal,10,0.8,0
+5749,SPY,Imperfect recall and reversal,10,0.9,8
+5749,NVDA,Replay,21,0.7,0
+5749,NVDA,Replay and reversal,21,0.7,0
+5749,NVDA,Imperfect recall and reversal,21,0.8,8
+5749,JNJ,Replay,5,0.7,0
+5749,JNJ,Replay and reversal,5,0.7,0
+5749,JNJ,Imperfect recall and reversal,5,0.8,8
+5749,JPM,Replay,10,0.8,0
+5749,JPM,Replay and reversal,10,0.8,0
+5749,JPM,Imperfect recall and reversal,10,0.9,8
+5750,SPY,Replay,10,0.8,0
+5750,SPY,Replay and reversal,10,0.8,0
+5750,SPY,Imperfect recall and reversal,10,0.9,8
+5750,NVDA,Replay,21,0.7,0
+5750,NVDA,Replay and reversal,21,0.7,0
+5750,NVDA,Imperfect recall and reversal,21,0.8,8
+5750,JNJ,Replay,5,0.7,0
+5750,JNJ,Replay and reversal,5,0.7,0
+5750,JNJ,Imperfect recall and reversal,5,0.8,8
+5750,JPM,Replay,10,0.8,0
+5750,JPM,Replay and reversal,21,0.8,0
+5750,JPM,Imperfect recall and reversal,10,0.9,8
+5751,SPY,Replay,10,0.8,0
+5751,SPY,Replay and reversal,10,0.8,0
+5751,SPY,Imperfect recall and reversal,10,0.9,8
+5751,NVDA,Replay,21,0.7,0
+5751,NVDA,Replay and reversal,21,0.7,0
+5751,NVDA,Imperfect recall and reversal,21,0.8,8
+5751,JNJ,Replay,5,0.7,0
+5751,JNJ,Replay and reversal,5,0.7,0
+5751,JNJ,Imperfect recall and reversal,5,0.8,8
+5751,JPM,Replay,10,0.8,0
+5751,JPM,Replay and reversal,21,0.8,0
+5751,JPM,Imperfect recall and reversal,10,0.9,8
+5752,SPY,Replay,10,0.8,0
+5752,SPY,Replay and reversal,10,0.8,0
+5752,SPY,Imperfect recall and reversal,10,0.9,8
+5752,NVDA,Replay,21,0.7,0
+5752,NVDA,Replay and reversal,21,0.7,0
+5752,NVDA,Imperfect recall and reversal,21,0.8,8
+5752,JNJ,Replay,5,0.7,0
+5752,JNJ,Replay and reversal,5,0.7,0
+5752,JNJ,Imperfect recall and reversal,5,0.8,8
+5752,JPM,Replay,10,0.8,0
+5752,JPM,Replay and reversal,10,0.8,0
+5752,JPM,Imperfect recall and reversal,10,0.9,8
+5753,SPY,Replay,10,0.8,0
+5753,SPY,Replay and reversal,10,0.8,0
+5753,SPY,Imperfect recall and reversal,10,0.9,8
+5753,NVDA,Replay,21,0.7,0
+5753,NVDA,Replay and reversal,21,0.7,0
+5753,NVDA,Imperfect recall and reversal,21,0.8,8
+5753,JNJ,Replay,5,0.7,0
+5753,JNJ,Replay and reversal,5,0.7,0
+5753,JNJ,Imperfect recall and reversal,5,0.8,8
+5753,JPM,Replay,21,0.8,0
+5753,JPM,Replay and reversal,10,0.8,0
+5753,JPM,Imperfect recall and reversal,10,0.9,8
+5754,SPY,Replay,10,0.8,0
+5754,SPY,Replay and reversal,10,0.8,0
+5754,SPY,Imperfect recall and reversal,10,0.9,8
+5754,NVDA,Replay,21,0.7,0
+5754,NVDA,Replay and reversal,21,0.7,0
+5754,NVDA,Imperfect recall and reversal,21,0.8,8
+5754,JNJ,Replay,5,0.7,0
+5754,JNJ,Replay and reversal,5,0.7,0
+5754,JNJ,Imperfect recall and reversal,5,0.8,8
+5754,JPM,Replay,21,0.8,0
+5754,JPM,Replay and reversal,10,0.8,0
+5754,JPM,Imperfect recall and reversal,10,0.9,8
+5755,SPY,Replay,10,0.8,0
+5755,SPY,Replay and reversal,10,0.8,0
+5755,SPY,Imperfect recall and reversal,10,0.9,8
+5755,NVDA,Replay,21,0.7,0
+5755,NVDA,Replay and reversal,21,0.7,0
+5755,NVDA,Imperfect recall and reversal,21,0.8,8
+5755,JNJ,Replay,5,0.7,0
+5755,JNJ,Replay and reversal,10,0.7,0
+5755,JNJ,Imperfect recall and reversal,5,0.8,8
+5755,JPM,Replay,10,0.8,0
+5755,JPM,Replay and reversal,21,0.8,0
+5755,JPM,Imperfect recall and reversal,10,0.9,8
+5756,SPY,Replay,10,0.8,0
+5756,SPY,Replay and reversal,10,0.8,0
+5756,SPY,Imperfect recall and reversal,10,0.9,8
+5756,NVDA,Replay,21,0.7,0
+5756,NVDA,Replay and reversal,21,0.7,0
+5756,NVDA,Imperfect recall and reversal,21,0.8,8
+5756,JNJ,Replay,5,0.7,0
+5756,JNJ,Replay and reversal,5,0.7,0
+5756,JNJ,Imperfect recall and reversal,5,0.8,8
+5756,JPM,Replay,10,0.8,0
+5756,JPM,Replay and reversal,21,0.8,0
+5756,JPM,Imperfect recall and reversal,10,0.9,8
+5757,SPY,Replay,10,0.8,0
+5757,SPY,Replay and reversal,10,0.8,0
+5757,SPY,Imperfect recall and reversal,10,0.9,8
+5757,NVDA,Replay,21,0.7,0
+5757,NVDA,Replay and reversal,21,0.7,0
+5757,NVDA,Imperfect recall and reversal,21,0.8,8
+5757,JNJ,Replay,5,0.7,0
+5757,JNJ,Replay and reversal,10,0.7,0
+5757,JNJ,Imperfect recall and reversal,5,0.8,8
+5757,JPM,Replay,21,0.8,0
+5757,JPM,Replay and reversal,21,0.8,0
+5757,JPM,Imperfect recall and reversal,10,0.9,8
+5758,SPY,Replay,10,0.8,0
+5758,SPY,Replay and reversal,10,0.8,0
+5758,SPY,Imperfect recall and reversal,10,0.9,8
+5758,NVDA,Replay,21,0.7,0
+5758,NVDA,Replay and reversal,21,0.6,0
+5758,NVDA,Imperfect recall and reversal,21,0.8,8
+5758,JNJ,Replay,5,0.7,0
+5758,JNJ,Replay and reversal,5,0.7,0
+5758,JNJ,Imperfect recall and reversal,5,0.8,8
+5758,JPM,Replay,10,0.8,0
+5758,JPM,Replay and reversal,21,0.8,0
+5758,JPM,Imperfect recall and reversal,10,0.9,8
+5759,SPY,Replay,10,0.8,0
+5759,SPY,Replay and reversal,10,0.8,0
+5759,SPY,Imperfect recall and reversal,10,0.9,8
+5759,NVDA,Replay,21,0.7,0
+5759,NVDA,Replay and reversal,21,0.7,0
+5759,NVDA,Imperfect recall and reversal,21,0.8,8
+5759,JNJ,Replay,5,0.7,0
+5759,JNJ,Replay and reversal,5,0.7,0
+5759,JNJ,Imperfect recall and reversal,5,0.8,8
+5759,JPM,Replay,10,0.8,0
+5759,JPM,Replay and reversal,21,0.8,0
+5759,JPM,Imperfect recall and reversal,10,0.9,8

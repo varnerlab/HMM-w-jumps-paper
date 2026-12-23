@@ -7,7 +7,9 @@ const TICKERS = ["SPY", "NVDA", "JNJ", "JPM"]
 const FIRST_SEED = 88001
 const CURVE_LAGS = 100
 const DENSITY_EDGES = -30:1:30
-const MONTH_LEVELS = exp.(range(log(3), log(100); length=60))
+
+# Include the exact calm-month cutoff so Figure 3 counts the same blocks as the text.
+const MONTH_LEVELS = sort!(push!(exp.(range(log(3), log(100); length=60)), 10.0))
 
 function single_series(p)
     later, later_spy = panel_2026(p.tickers)
@@ -75,10 +77,12 @@ end
 curve(g) = StatsBase.autocor(g, 1:CURVE_LAGS)
 bin_density(g) = [count(x -> DENSITY_EDGES[j] <= x < DENSITY_EDGES[j+1], g) / length(g) for j in 1:length(DENSITY_EDGES)-1]
 
-# Share of 21-day blocks whose annualized volatility (percent) lies at or below each level.
+# Share of 21-day blocks with annualized volatility below each level.
 function month_shares(g)
-    volatility = [100 * std(view(g, t:t+20)) / sqrt(252) for t in 1:21:length(g)-20]
-    return [mean(volatility .<= level) for level in MONTH_LEVELS]
+
+    # Use consecutive complete blocks, starting at the first daily growth rate.
+    volatility = [100 * std(view(g, t:t+20)) / sqrt(252) for t in 1:21:length(g)-20] # annual rate to annualized percent volatility
+    return [mean(volatility .< level) for level in MONTH_LEVELS]
 end
 
 function add_bands!(table, model, x, observed, simulated)
@@ -103,15 +107,22 @@ function simulate_single(data, fits, garch)
             push!(settings, (; ticker, model=name, m.N_buffer, m.p_replay, m.N_recall, a=f.reversal.a, kappa=f.reversal.κ, rho=f.reversal.ρ))
         end
         rates = garch[garch.series .== k, :]
-        for (window, g) in zip(("Training", "2025", "2026"), periods)
+
+        # Give each evaluation period its own seeds while pairing models within a period.
+        for (period, (window, g)) in enumerate(zip(("Training", "2025", "2026"), periods))
+            first_seed = FIRST_SEED + (period - 1) * SINGLE_ASSET_PATHS # one block per period
             ref = score_reference(g)
             push!(rows, (; ticker, window, model="Observed", seed=0, score_single(g, ref)...))
             draws = Vector{Any}(undef, SINGLE_ASSET_PATHS)
+
+            # Use the same path number for every generator in the comparison.
             Threads.@threads for r in 1:SINGLE_ASSET_PATHS
-                draws[r] = draw_single(f, rates, length(g), FIRST_SEED + r - 1)
+                draws[r] = draw_single(f, rates, length(g), first_seed + r - 1) # path 1 uses first_seed
             end
+
+            # Record the actual seed of each simulated path alongside its scores.
             for r in 1:SINGLE_ASSET_PATHS, (model, x) in draws[r]
-                push!(rows, (; ticker, window, model, seed=FIRST_SEED+r-1, score_single(x, ref)...))
+                push!(rows, (; ticker, window, model, seed=first_seed+r-1, score_single(x, ref)...))
             end
             if ticker == "SPY" && window == "Training"
                 for j in eachindex(draws[1])

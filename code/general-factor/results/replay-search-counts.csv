@@ -1,0 +1,32 @@
+ticker,model,n,p,count
+JNJ,Imperfect recall and reversal,5,0.8,99
+JNJ,Imperfect recall and reversal,5,0.85,1
+JNJ,Replay,5,0.7,86
+JNJ,Replay,10,0.6,7
+JNJ,Replay,10,0.7,6
+JNJ,Replay,5,0.6,1
+JNJ,Replay and reversal,5,0.7,68
+JNJ,Replay and reversal,10,0.7,23
+JNJ,Replay and reversal,10,0.6,9
+JPM,Imperfect recall and reversal,10,0.9,98
+JPM,Imperfect recall and reversal,10,0.85,2
+JPM,Replay,10,0.8,66
+JPM,Replay,21,0.8,32
+JPM,Replay,10,0.7,2
+JPM,Replay and reversal,21,0.8,54
+JPM,Replay and reversal,10,0.8,42
+JPM,Replay and reversal,10,0.7,2
+JPM,Replay and reversal,21,0.7,2
+NVDA,Imperfect recall and reversal,21,0.8,96
+NVDA,Imperfect recall and reversal,10,0.8,3
+NVDA,Imperfect recall and reversal,21,0.7,1
+NVDA,Replay,21,0.7,94
+NVDA,Replay,21,0.6,5
+NVDA,Replay,10,0.7,1
+NVDA,Replay and reversal,21,0.7,98
+NVDA,Replay and reversal,21,0.6,2
+SPY,Imperfect recall and reversal,10,0.9,99
+SPY,Imperfect recall and reversal,5,0.9,1
+SPY,Replay,10,0.8,100
+SPY,Replay and reversal,10,0.8,99
+SPY,Replay and reversal,21,0.8,1

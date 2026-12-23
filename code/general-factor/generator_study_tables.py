@@ -1,9 +1,10 @@
 """Write the manuscript table that compares the daily generators inside the general factor model.
-Run after generator_study.jl and continuous_study.jl. The medians and misses match generator_study_summary.py."""
+Collect panel and single-asset checkpoints with replay_results.py WORK before writing the nonportfolio tables."""
+import argparse
 from pathlib import Path
-import numpy as np
 import pandas as pd
-from generator_study_summary import portfolio, YEARS
+from generator_study_summary import portfolio, portfolio_rows, panel_rows, half_year_rows, REPLAY, YEARS
+from replay_results import means, SINGLE, WINDOWS
 
 TABLE = Path(__file__).resolve().parents[2] / "arxiv-paper" / "sections" / "general-factor"
 # Each entry is the model name in the results files, whether it has the reversal term, and its label in the table.
@@ -21,25 +22,15 @@ def row(*cells):
     return " & ".join(str(c) for c in cells) + r" \\"
 
 
-def generator_cells(frame, observed, model, reversal, equal_months=False):
-    d = frame[(frame.model == model) & (frame.reversal == reversal)]
-    # A fresh generator for each row, so a row has the same range in every table it appears in.
-    rng = np.random.default_rng(11)
-    draws = {y: d[d.period == y].q05.to_numpy() for y in YEARS}
-    assert all(len(x) == 1000 for x in draws.values())
-    medians = [np.median(draws[y]) for y in YEARS]
-    miss = np.mean([abs(m - observed[y]) for m, y in zip(medians, YEARS)])
-    # Resample the markets of each year to see how much the average miss depends on the particular 1,000 markets.
-    repeats = [np.mean([abs(np.median(rng.choice(x, len(x))) - observed[y]) for y, x in draws.items()]) for _ in range(400)]
-    low, high = np.quantile(repeats, [.025, .975])
-    inside = sum(np.quantile(x, .1) <= observed[y] <= np.quantile(x, .9) for y, x in draws.items())
-    training = d[d.period == "Training"]
-    return [*(f"{m:.2f}" for m in medians), f"{miss:.2f}", f"{low:.2f}--{high:.2f}", f"{inside}",
-            f"{training.q05.median():.2f}", f"{training.magnitude.median():.3f}", f"{training.excess_kurtosis.mean():.1f}",
-            *([f"{100 * training.equal_months.mean():.1f}"] if equal_months else [])]
+def generator_cells(rows, model, reversal, equal_months=False):
+    d = rows.loc[(model, reversal)]
+    inside = f"{d.inside:.1f}" if (model, reversal) in REPLAY else f"{d.inside:.0f}"
+    return [*(f"{d[y]:.2f}" for y in YEARS), f"{d.miss:.2f}", f"{d.low:.2f}--{d.high:.2f}", inside,
+            f"{d.training:.2f}", f"{d.magnitude:.3f}", f"{d['kurtosis']:.1f}",
+            *([f"{d.equal:.1f}"] if equal_months else [])]
 
 
-def write(name, generators, frame, equal_months=False):
+def write(name, generators, frame, rows, equal_months=False):
     observed = frame[frame.model == "Observed"].groupby("period").q05.first()
     training = frame[(frame.model == "Observed") & (frame.period == "Training")].iloc[0]
     main = name == "generator-portfolio"
@@ -59,7 +50,7 @@ def write(name, generators, frame, equal_months=False):
         if reversal != previous and main:
             lines += [r"\midrule", rf"\multicolumn{{{len(headers)}}}{{l}}{{\emph{{{'With' if reversal else 'Without'} the reversal term}}}} \\"]
             previous = reversal
-        lines.append(row(label, *([JUMPS.get(model, "---")] if main else []), *generator_cells(frame, observed, model, reversal, equal_months)))
+        lines.append(row(label, *([JUMPS.get(model, "---")] if main else []), *generator_cells(rows, model, reversal, equal_months)))
     lines.append(r"\bottomrule\end{tabular}")
     (TABLE / f"{name}-rows.tex").write_text("\n".join(lines) + "\n")
 
@@ -86,6 +77,7 @@ def write_single():
 
     SPY is left out because the ten-generator table compares its generators with a separate set of GARCH draws.
     """
+    replay = means(DATA, "single")
     paths = pd.read_csv(DATA / "replay-single-paths.csv", dtype={"window": str})
     lines = []
     for ticker in ["NVDA", "JNJ", "JPM"]:
@@ -94,6 +86,10 @@ def write_single():
             observed = d[d.model == "Observed"].iloc[0]
             cells = [f"{ticker}, {label}", f"{observed['kurt']:.1f}", f"{observed.q05:.2f}"]
             for model, _ in SINGLE_MODELS:
+                if model in SINGLE:
+                    values = replay.loc[ticker, window, model]
+                    cells += [f"{values.acf:.3f}", f"{values['kurt']:.1f}", f"{values.q05:.2f}"]
+                    continue
                 m = d[d.model == model]
                 assert len(m) == 100
                 cells += [f"{m.acf.median():.3f}", f"{m['kurt'].mean():.1f}", f"{m.q05.median():.2f}"]
@@ -114,6 +110,7 @@ SPY_MODELS = [("Observed", "Observed"), ("Ordinary", "HMM-NJ"), ("Replay", "Repl
 
 def write_spy_replay():
     """Signed and absolute autocorrelations, tail weight, 21-day losses and equal-sized months of SPY paths."""
+    replay = means(DATA, "single")
     paths = pd.read_csv(DATA / "replay-single-paths.csv", dtype={"window": str})
     lines = []
     for window, label in [("Training", "2016--2024"), ("2025", "2025"), ("2026", "2026 through November 24")]:
@@ -121,6 +118,11 @@ def write_spy_replay():
             lines.append(r"\midrule")
         lines.append(rf"\multicolumn{{8}}{{l}}{{\emph{{{label}}}}} \\")
         for model, name in SPY_MODELS:
+            if model in SINGLE:
+                values = replay.loc["SPY", window, model]
+                lines.append(row(name, f"{values.signed1:.3f}", f"{values.magnitude1:.3f}", f"{values.magnitude5:.3f}",
+                                 f"{values.acf:.3f}", f"{values['kurt']:.2f}", f"{values.q05:.2f}", f"{values.equal_months:.1f}"))
+                continue
             d = paths[(paths.ticker == "SPY") & (paths.window == window) & (paths.model == model)]
             assert len(d) == (1 if model == "Observed" else 100)
             error = "---" if model == "Observed" else f"{d.acf.median():.3f}"
@@ -132,21 +134,19 @@ def write_spy_replay():
 
 def write_panel():
     """Stock-pair errors, joint losses and half-year correlations for each generator in the general model."""
-    panel = pd.read_csv(DATA / "generator-study-panel.csv", dtype={"window": str})
-    blocks = pd.read_csv(DATA / "correlation-blocks.csv")
-    observed = blocks[blocks.model == "Observed"].iloc[0]
-    joint = panel[panel.model == "Observed"].set_index("window").panel_joint
+    panel = panel_rows(DATA)
+    blocks = half_year_rows(DATA)
+    observed = blocks.loc["Observed", False]
+    joint = panel.xs(("Observed", False), level=("model", "reversal")).panel_joint
     lines = [row("Observed", "---", "---", "---", f"{joint['Training']:.2f}", f"{joint['2026']:.2f}", f"{observed.spread:.3f}", "---",
                  f"{observed.lowest:.3f}", f"{observed.highest:.3f}", f"{observed.with_volatility:.2f}")]
     for model, reversal, label in PANEL_GENERATORS:
-        p = panel[(panel.model == model) & (panel.reversal == reversal)]
-        b = blocks[(blocks.model == model) & (blocks.reversal == reversal)]
-        assert len(b) == 40 and all(len(p[p.window == w]) == 40 for w in ("Training", "2025", "2026"))
-        error = p.groupby("window").pair_error.median()
-        share = p.groupby("window").panel_joint.median()
+        p = panel.xs((model, reversal), level=("model", "reversal"))
+        b = blocks.loc[model, reversal]
+        error, share = p.pair_error, p.panel_joint
         lines.append(row(label, f"{error['Training']:.3f}", f"{error['2025']:.3f}", f"{error['2026']:.3f}", f"{share['Training']:.2f}",
-                         f"{share['2026']:.2f}", f"{b.spread.median():.3f}", f"{b.spread.quantile(.1):.3f}--{b.spread.quantile(.9):.3f}",
-                         f"{b.lowest.median():.3f}", f"{b.highest.median():.3f}", f"{b.with_volatility.median():.2f}"))
+                         f"{share['2026']:.2f}", f"{b.spread:.3f}", f"{b.spread10:.3f}--{b.spread90:.3f}",
+                         f"{b.lowest:.3f}", f"{b.highest:.3f}", f"{b.with_volatility:.2f}"))
     headers = ["Generator", "Training", "2025", "2026", "Training", "2026", "Spread", "10th--90th", "Lowest", "Highest", "With vol."]
     tabular("generator-panel", headers, lines)
     top = (r" & \multicolumn{3}{c}{Pair error} & \multicolumn{2}{c}{Joint losses (\%)} & \multicolumn{5}{c}{Half-year mean correlation, training} \\" + "\n"
@@ -159,16 +159,17 @@ def write_specifications():
     """Pair error and error of the average correlation matrix for each specification with the two JumpHMM generators."""
     files = {"Single index": "Market", "Market": "Market", "Sector raw": "Sector-raw", "Sectors": "Sectors", "Economic": "Economic",
              "Unmixed": "Unmixed", "General": "General"}
+    replay = means(DATA, "spec")
     lines = []
     for model, label in SPECIFICATIONS:
-        cells = [label]
-        for generator in ("original", "replay"):
-            markets = pd.read_csv(DATA / f"specs-{generator}-{files[model]}-markets.csv", dtype={"window": str})
-            averages = pd.read_csv(DATA / f"specs-{generator}-{files[model]}-averages.csv", dtype={"window": str})
-            m = markets[markets.model == model]
-            a = averages[averages.model == model].set_index("window").average_error
-            assert len(m) == 120
-            cells += [f"{m[m.window == w].pair_error.median():.3f}" for w in ("Training", "2025", "2026")] + [f"{a['Training']:.3f}"]
+        markets = pd.read_csv(DATA / f"specs-original-{files[model]}-markets.csv", dtype={"window": str})
+        averages = pd.read_csv(DATA / f"specs-original-{files[model]}-averages.csv", dtype={"window": str})
+        m = markets[markets.model == model]
+        a = averages[averages.model == model].set_index("window").average_error
+        assert len(m) == 120
+        cells = [label, *(f"{m[m.window == w].pair_error.median():.3f}" for w in WINDOWS), f"{a['Training']:.3f}"]
+        cells += [f"{replay.loc[(w, model), 'pair_error']:.3f}" for w in WINDOWS]
+        cells.append(f"{replay.loc[('Training', model), 'average_error']:.3f}")
         lines.append(row(*cells))
     headers = ["Specification", *["Training", "2025", "2026", "Average"] * 2]
     tabular("specs-generators", headers, lines)
@@ -178,10 +179,15 @@ def write_specifications():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--portfolio-only", action="store_true", help="write only the generator and recall portfolio tables")
+    args = parser.parse_args()
     results = portfolio()
-    write("generator-portfolio", GENERATORS, results)
-    write("recall-portfolio", SUPPLEMENT, results, equal_months=True)
-    write_single()
-    write_spy_replay()
-    write_panel()
-    write_specifications()
+    rows, _ = portfolio_rows(results)
+    write("generator-portfolio", GENERATORS, results, rows)
+    write("recall-portfolio", SUPPLEMENT, results, rows, equal_months=True)
+    if not args.portfolio_only:
+        write_single()
+        write_spy_replay()
+        write_panel()
+        write_specifications()

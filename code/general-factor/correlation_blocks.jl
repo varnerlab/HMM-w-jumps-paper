@@ -1,6 +1,5 @@
 # How much does the average stock-pair correlation change from one half-year to the next?
 # Uses the 2016-2024 fits saved by generator_study.jl and the stocks with complete histories.
-include("generator_study.jl")
 
 const BLOCK_DAYS = 126
 
@@ -28,6 +27,12 @@ function block_study(p, models)
     CSV.write(joinpath(OUT, "correlation-blocks.csv"), DataFrame([observed; reduce(vcat, results)]))
 end
 
-BLAS.set_num_threads(1)
-p = panel(save_roster=false)
-block_study(p, fit_models(study_window(p, "fixed").data))
+# Allow the seed study to reuse block_statistics without running the original study.
+if abspath(PROGRAM_FILE) == @__FILE__
+
+    # Load the original fits and compare all generators.
+    include("generator_study.jl")
+    BLAS.set_num_threads(1)
+    p = panel(save_roster=false)
+    block_study(p, fit_models(study_window(p, "fixed").data))
+end

@@ -60,8 +60,10 @@ def plot_replay(data, output):
         axes[3].set(xscale="log", xlim=(4, 80), ylim=(0, 1.55), yticks=[0, .5, 1])
         axes[3].set_xticks([5, 10, 20, 40], ["5", "10", "20", "40"])
         axes[3].minorticks_off()
-        ten = [np.interp(10, m.x, m[c]) for c in ("observed", "center")]
-        add_key(axes[3], "Below 10%", f"{ten[0]:.0%}", f"{ten[1]:.0%}", color)
+        ten = m.loc[m.x == 10, ["observed", "center"]]
+        if len(ten) != 1:
+            raise ValueError("Rerun replay_single.jl simulate to count blocks at exactly 10%")
+        add_key(axes[3], "Below 10%", f"{ten.observed.item():.1%}", f"{ten.center.item():.1%}", color)
 
         # The row name sits in the left margin, so it never meets the legend.
         box = axes[0].get_position()
