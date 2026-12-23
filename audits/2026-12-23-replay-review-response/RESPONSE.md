@@ -1,6 +1,6 @@
 # Response to the review of the replay-buffer manuscript
 
-23 December 2026. The [review](../2026-12-23-replay-review/REVIEW.md) examined the 69-page draft. The revised [manuscript](../../arxiv-paper/Paper_v1.pdf) has 90 pages, and the page numbers in this response refer to the revised PDF. The revision is commit `276ae32`, and nothing has been submitted to arXiv or a journal.
+23 December 2026. The [review](../2026-12-23-replay-review/REVIEW.md) examined the 69-page draft. The [manuscript](../../arxiv-paper/Paper_v1.pdf) had 90 pages at commit `276ae32`, and the page numbers in this response refer to the PDF of that commit. The revision is commit `276ae32`, and nothing has been submitted to arXiv or a journal.
 
 "Existing evidence" means results that were already saved in `code/general-factor/results`. "New" means an analysis run for this revision. The new analyses are exploratory, and their scripts, commands, seeds and results are in [experiments/replay-review-2026-12-23](../../code/general-factor/experiments/replay-review-2026-12-23/README.md). A "miss" is the average over the six later periods of the absolute difference between the median simulated and the observed fifth percentile of 21-day portfolio log changes, in percentage points.
 
@@ -81,14 +81,15 @@
 
 ## 08 Say which outcomes shaped the model
 
-**Status: accepted. Two tests need data that we do not have.**
+**Status: accepted. One test needs data from a future period.**
 
 - **Selection disclosed before the scores.** Methods lists what earlier work fixed, what training chose and what the later periods influenced (p. 12). The abstract says that we had seen the later periods before we settled on the model.
 - **The sixth period.** Methods explains how 2026 differs from the other five (p. 13).
 - **Rolling fit for 2026, new.** Table S36 (p. 85) uses a common 453-stock roster and a 2021–2025 fit. The replay median for 2026 is −4.77%, against −4.88% in the main comparison and −5.00% observed.
 - **Two 2025 fits.** The medians of −6.49% and −4.98% are reported (p. 85).
 - **Survivorship.** Methods and Discussion say that the roster could not have been chosen on the earlier dates (pp. 5 and 22–23).
-- **Open:** a test on a period that begins after the model is fixed, and a portfolio built from point-in-time index membership. The second needs historical constituent data that are not in the practicum files. The paper makes no claim that depends on either test.
+- **Index membership, added after `276ae32`.** Supplementary Table S43 repeats the portfolio comparison with stocks chosen from the index list published before each test year. The mean observed fifth percentile deepens from −5.10% to −5.40%. The replay model misses by 2.20, against 2.56 and 2.47 for Gaussian and Student-*t* GARCH with a constant mean, and 2.23 and 2.15 with the reversal term. The scripts and results are in [experiments/index-membership-2026-12-23](../../code/general-factor/experiments/index-membership-2026-12-23/README.md).
+- **Open:** a test on a period that begins after the model is fixed. The paper makes no claim that depends on this test.
 
 ## 09 Test what the reversal term buys
 
@@ -178,5 +179,4 @@
 
 1. The title (section 02).
 2. A test on a period that begins after the model and its settings are fixed (section 08).
-3. A portfolio from point-in-time index membership (section 08).
-4. A full repeat of the simulations from an empty directory (section 16).
+3. A full repeat of the simulations from an empty directory (section 16).

@@ -1,4 +1,7 @@
-"""Write the tables of the appendix on additional analyses from experiments/replay-review-2026-12-23/results.
+"""Write the tables of the appendix on additional analyses.
+
+The results come from experiments/replay-review-2026-12-23/results, and those with earlier index lists from
+experiments/index-membership-2026-12-23/results.
 
 Usage: python additional_tables.py [NAME ...]
 Without names the script writes every table. With names it writes only those tables, for example `reversal-parts`.
@@ -9,6 +12,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 NEW = HERE / "experiments/replay-review-2026-12-23/results"
+LISTS = HERE / "experiments/index-membership-2026-12-23/results"
 TABLE = HERE.parents[1] / "arxiv-paper/sections/general-factor"
 YEARS = ["2021", "2022", "2023", "2024", "2025", "2026"]
 TEXT = {"fit": str, "window": str}
@@ -292,7 +296,36 @@ def simple_estimates():
     write("simple-estimates", "lrrrrrrrr", ["Estimate", *YEARS, "Miss", "Miss, 2021--2025"], lines)
 
 
-WRITERS = {"reversal-settings": reversal_settings, "observed-resampling": observed_resampling, "simple-estimates": simple_estimates, "garch-starts": garch_starts, "spy-garch": spy_garch, "reversal-parts": reversal_parts, "refit-2026": refit_2026, "portfolio-changes": portfolio_changes,
+def index_lists():
+    """Observed losses and misses when the stocks come from index lists published before each test year."""
+    d = pd.read_csv(LISTS / "scores.csv", dtype={"test_year": str})
+    q = d[d.model == "Observed"].pivot(index=["list", "portfolio"], columns="test_year", values="q05")
+    lines = []
+    for name, label in [("paper", "November 2026"), ("yearly", "Before each year"), ("november", "November 2021")]:
+        x = q.loc[name]
+        x = x.assign(six=x[YEARS].mean(axis=1, skipna=False), five=x[YEARS[1:]].mean(axis=1))
+        for kind, values in [("main", x.loc[0]), ("median of 20 others", x.loc[1:20].median(skipna=False))]:
+            lines.append(row(f"{label}, {kind}", *["---" if pd.isna(v) else f"{v:.2f}" for v in values]))
+        if name != "november":
+            lines.append(r"\midrule")
+    write("index-lists-observed", "lrrrrrrrr", ["Index list and portfolio", *YEARS, "Mean", "Mean, 2022--2026"], lines)
+
+    m = pd.read_csv(LISTS / "summary.csv").set_index(["list", "years", "reversal", "model"])
+    lines, previous = [], None
+    for model, reversal, label in [("Original JumpHMM", False, "Original JumpHMM"), *ROSTER_MODELS[:4], ("Original JumpHMM", True, "Original JumpHMM"), *ROSTER_MODELS[4:]]:
+        if reversal != previous:
+            lines += [*([r"\midrule"] if lines else []), rf"\multicolumn{{11}}{{l}}{{\emph{{{'With' if reversal else 'Without'} the reversal term}}}} \\"]
+            previous = reversal
+        paper, yearly, november = (m.loc[(name, years, reversal, model)] for name, years in [("paper", "2021-2026"), ("yearly", "2021-2026"), ("november", "2022-2026")])
+        wins = lambda x: "---" if (model, reversal) == ("Replay", True) else x.replay_smaller_others
+        lines.append(row(label, f"{paper.miss:.2f}", f"{paper.other_median:.2f}", f"{yearly.miss:.2f}", f"{yearly.other_median:.2f}", f"{yearly.other_low:.2f}--{yearly.other_high:.2f}",
+                         wins(yearly), f"{yearly.score:.2f}", f"{november.miss:.2f}", f"{november.other_median:.2f}", wins(november)))
+    top = (r" & \multicolumn{2}{c}{November 2026 list} & \multicolumn{5}{c}{Lists from before each year} & \multicolumn{3}{c}{November 2021 list, 2022--2026} \\"
+           + "\n" + r"\cmidrule(lr){2-3}\cmidrule(lr){4-8}\cmidrule(lr){9-11}")
+    write("index-lists", "lrrrrrrrrrr", ["Generator", "Main", "Others", "Main", "Others", "Range", "Replay smaller", "Score", "Main", "Others", "Replay smaller"], lines, top)
+
+
+WRITERS = {"index-lists": index_lists, "reversal-settings": reversal_settings, "observed-resampling": observed_resampling, "simple-estimates": simple_estimates, "garch-starts": garch_starts, "spy-garch": spy_garch, "reversal-parts": reversal_parts, "refit-2026": refit_2026, "portfolio-changes": portfolio_changes,
            "rosters": rosters, "joint-cutoffs": joint_cutoffs, "spy-sensitivity": spy_sensitivity}
 
 if __name__ == "__main__":

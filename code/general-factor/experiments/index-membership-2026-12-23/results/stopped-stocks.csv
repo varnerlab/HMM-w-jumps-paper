@@ -1,0 +1,36 @@
+ticker,last_close,portfolios,in_main_portfolio,reason,source,treatment
+TIF,2021-01-06,2,False,acquired by LVMH,Wikipedia table of index changes,money moves to the other holdings
+CXO,2021-01-15,1,False,acquired by ConocoPhillips,Wikipedia table of index changes,money moves to the other holdings
+FLIR,2021-05-13,2,False,acquired by Teledyne Technologies,Wikipedia table of index changes,money moves to the other holdings
+LB,2021-08-02,1,False,"renamed Bath & Body Works after the Victoria's Secret spin-off, and Alpaca ends the series under the old symbol",price file,money moves to the other holdings
+MXIM,2021-08-25,2,False,acquired by Analog Devices,Wikipedia table of index changes,money moves to the other holdings
+KSU,2021-12-13,1,False,acquired by Canadian Pacific,Wikipedia table of index changes,money moves to the other holdings
+INFO,2022-02-25,2,False,acquired by S&P Global,Wikipedia table of index changes,money moves to the other holdings
+PBCT,2022-04-01,4,False,acquired by M&T Bank,Wikipedia table of index changes,money moves to the other holdings
+DISCA,2022-04-08,10,False,merged into Warner Bros. Discovery,Wikipedia table of index changes,money moves to the other holdings
+DISCK,2022-04-08,6,False,merged into Warner Bros. Discovery,Wikipedia table of index changes,money moves to the other holdings
+NLSN,2022-10-11,6,False,acquired by an investor group,Wikipedia table of index changes,money moves to the other holdings
+TWTR,2022-10-27,6,False,acquired by Elon Musk,Wikipedia table of index changes,money moves to the other holdings
+SBNY,2023-03-10,2,False,placed in receivership by the FDIC,Wikipedia table of index changes,worth zero
+FRC,2023-04-28,2,True,placed in receivership by the FDIC,Wikipedia table of index changes,worth zero
+ATVI,2023-10-12,8,False,acquired by Microsoft,Wikipedia table of index changes,money moves to the other holdings
+PXD,2024-05-02,6,False,acquired by ExxonMobil,Wikipedia table of index changes,money moves to the other holdings
+MRO,2024-11-21,6,False,acquired by ConocoPhillips,Wikipedia table of index changes,money moves to the other holdings
+DFS,2025-05-16,3,False,acquired by Capital One,Wikipedia table of index changes,money moves to the other holdings
+JNPR,2025-07-01,3,False,acquired by Hewlett Packard Enterprise,Wikipedia table of index changes,money moves to the other holdings
+ANSS,2025-07-16,2,True,acquired by Synopsys,Wikipedia table of index changes,money moves to the other holdings
+HES,2025-07-17,2,False,acquired by Chevron,Wikipedia table of index changes,money moves to the other holdings
+VIAC,2025-08-06,2,False,merged with Skydance as Paramount Global,company or press announcement,money moves to the other holdings
+PARA,2025-08-06,5,False,merged with Skydance,company or press announcement,money moves to the other holdings
+WBA,2025-08-27,2,False,acquired by Sycamore Partners,Wikipedia table of index changes,money moves to the other holdings
+IPG,2025-11-26,6,False,acquired by Omnicom,Wikipedia table of index changes,money moves to the other holdings
+K,2025-12-10,1,False,acquired by Mars,Wikipedia table of index changes,money moves to the other holdings
+CMA,2026-01-30,2,False,acquired by Fifth Third,company or press announcement,money moves to the other holdings
+DAY,2026-02-03,1,False,acquired by Thoma Bravo,Wikipedia table of index changes,money moves to the other holdings
+CDAY,2026-02-03,1,False,acquired by Thoma Bravo as Dayforce,Wikipedia table of index changes,money moves to the other holdings
+HOLX,2026-04-06,3,False,acquired by Blackstone and TPG,Wikipedia table of index changes,money moves to the other holdings
+SEE,2026-04-08,5,False,acquired by CD&R,company or press announcement,money moves to the other holdings
+CTRA,2026-05-06,14,False,acquired by Devon Energy,Wikipedia table of index changes,money moves to the other holdings
+EA,2026-08-04,18,True,"acquired by PIF, Silver Lake and Affinity Partners",company or press announcement,money moves to the other holdings
+AVB,2026-08-14,2,False,merged with Equity Residential,company or press announcement,money moves to the other holdings
+QRVO,2026-10-02,1,False,merged with Skyworks,company or press announcement,money moves to the other holdings

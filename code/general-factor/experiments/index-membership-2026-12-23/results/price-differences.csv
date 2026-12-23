@@ -1,0 +1,166 @@
+ticker,date,alpaca_log_change,older_log_change,explanation
+AMCR,2026-01-02,0.0084,1.6178,the older file joins two downloads with different split adjustments
+APH,2026-01-02,0.0333,-0.6599,the older file joins two downloads with different split adjustments
+APTV,2026-04-01,0.0541,-0.1119,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+BDX,2026-02-10,0.052,-0.189,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+BF.B,2016-08-19,0.0116,-0.6817,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+BF.B,2018-03-01,-0.0082,-0.2315,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+BKNG,2026-01-02,-0.0061,-3.2249,the older file joins two downloads with different split adjustments
+BLL,2017-05-17,-0.0105,-0.7037,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+BWA,2023-07-05,-0.0168,-0.145,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+CAG,2016-11-10,-0.0819,-0.3327,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+CB,2016-01-15,-0.0149,-0.1514,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+CCL,2020-03-12,-0.1628,-0.3736,the two sources recorded different closing prices for one day
+CCL,2020-03-13,-0.0504,0.1607,the two sources recorded different closing prices for one day
+CHD,2016-08-11,-0.0073,0.6823,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+CHD,2016-09-02,0.0018,-0.6912,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+CTRA,2019-07-26,-0.1284,0.0161,the older file holds another security under this symbol
+CTRA,2019-09-24,-0.0097,-0.1198,the older file holds another security under this symbol
+CTRA,2019-10-01,0.0008,-0.1039,the older file holds another security under this symbol
+CTRA,2019-11-14,-0.003,-0.665,the older file holds another security under this symbol
+CTRA,2019-12-02,0.0042,-0.0976,the older file holds another security under this symbol
+CTRA,2020-02-04,0.0177,0.1539,the older file holds another security under this symbol
+CTRA,2020-02-10,0.0,-0.1227,the older file holds another security under this symbol
+CTRA,2020-02-26,0.0036,-0.0964,the older file holds another security under this symbol
+CTRA,2020-03-05,-0.0009,-0.1217,the older file holds another security under this symbol
+CTRA,2020-03-06,0.0927,-0.0768,the older file holds another security under this symbol
+CTRA,2020-03-09,0.0312,-0.1301,the older file holds another security under this symbol
+CTRA,2020-03-12,-0.0107,-0.2007,the older file holds another security under this symbol
+CTRA,2020-03-13,0.1355,0.4986,the older file holds another security under this symbol
+CTRA,2020-03-16,-0.0713,-0.2135,the older file holds another security under this symbol
+CTRA,2020-03-18,-0.0311,-0.2565,the older file holds another security under this symbol
+CTRA,2020-03-20,-0.1247,0.0209,the older file holds another security under this symbol
+CTRA,2020-03-23,-0.054,-0.2063,the older file holds another security under this symbol
+CTRA,2020-03-24,0.1451,-0.2697,the older file holds another security under this symbol
+CTRA,2020-03-25,0.0065,0.2326,the older file holds another security under this symbol
+CTRA,2020-03-30,0.0749,-0.079,the older file holds another security under this symbol
+CTRA,2020-04-01,-0.0322,0.0856,the older file holds another security under this symbol
+CTRA,2020-04-02,0.0032,0.1108,the older file holds another security under this symbol
+CTRA,2020-04-03,0.0383,-0.1069,the older file holds another security under this symbol
+CTRA,2020-04-07,0.0058,-0.1256,the older file holds another security under this symbol
+CTRA,2020-04-08,0.0432,0.346,the older file holds another security under this symbol
+CTRA,2020-04-09,-0.0168,0.1081,the older file holds another security under this symbol
+CTRA,2020-04-16,-0.0345,-0.1607,the older file holds another security under this symbol
+CTRA,2020-04-28,-0.0262,0.144,the older file holds another security under this symbol
+CTRA,2020-04-30,0.0402,-0.0634,the older file holds another security under this symbol
+CTRA,2020-05-08,0.0263,0.1301,the older file holds another security under this symbol
+CTRA,2020-05-11,-0.0581,0.1257,the older file holds another security under this symbol
+CTRA,2020-05-12,-0.0187,-0.1776,the older file holds another security under this symbol
+CTRA,2020-05-18,0.0123,0.1201,the older file holds another security under this symbol
+CTRA,2020-05-27,0.0432,0.1514,the older file holds another security under this symbol
+CTRA,2020-05-29,0.0264,-0.1452,the older file holds another security under this symbol
+CTRA,2020-06-04,-0.0184,0.1018,the older file holds another security under this symbol
+CTRA,2020-06-05,0.0216,0.2369,the older file holds another security under this symbol
+CTRA,2020-06-10,-0.0797,-0.2227,the older file holds another security under this symbol
+CTRA,2020-06-11,-0.0052,-0.1255,the older file holds another security under this symbol
+CTRA,2020-06-16,-0.0048,0.1023,the older file holds another security under this symbol
+CTRA,2020-06-24,-0.0139,-0.1844,the older file holds another security under this symbol
+CTRA,2020-07-06,0.0096,0.1585,the older file holds another security under this symbol
+CTRA,2020-07-24,-0.0076,0.1266,the older file holds another security under this symbol
+CTRA,2020-07-29,0.0115,0.1628,the older file holds another security under this symbol
+CTRA,2020-07-31,0.0302,-0.1006,the older file holds another security under this symbol
+CTRA,2020-08-10,-0.0006,0.1288,the older file holds another security under this symbol
+CTRA,2020-08-28,-0.0062,0.1201,the older file holds another security under this symbol
+CTRA,2020-09-15,0.0035,0.1354,the older file holds another security under this symbol
+CTRA,2020-09-18,-0.0007,0.305,the older file holds another security under this symbol
+CTRA,2020-09-22,-0.002,0.1084,the older file holds another security under this symbol
+CTRA,2020-09-24,0.0042,-0.1376,the older file holds another security under this symbol
+CTRA,2020-10-09,0.0239,-0.0776,the older file holds another security under this symbol
+CTRA,2020-10-29,0.0122,-0.088,the older file holds another security under this symbol
+CTRA,2020-11-03,-0.0362,0.0895,the older file holds another security under this symbol
+CTRA,2020-12-07,0.0056,0.168,the older file holds another security under this symbol
+CTRA,2020-12-08,-0.0064,0.16,the older file holds another security under this symbol
+CTRA,2020-12-09,0.0205,0.1784,the older file holds another security under this symbol
+CTRA,2021-02-02,-0.0183,0.106,the older file holds another security under this symbol
+CTVA,2026-10-01,0.0756,-1.8209,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+CZR,2016-02-17,0.0262,0.1418,the older file holds another security under this symbol
+CZR,2016-03-08,-0.0095,-0.1502,the older file holds another security under this symbol
+CZR,2016-03-10,0.0239,-0.0768,the older file holds another security under this symbol
+CZR,2016-03-16,0.0193,-0.1447,the older file holds another security under this symbol
+CZR,2016-07-01,0.0082,-0.0969,the older file holds another security under this symbol
+CZR,2016-08-29,-0.0093,-0.1704,the older file holds another security under this symbol
+CZR,2016-09-21,0.0311,0.1942,the older file holds another security under this symbol
+CZR,2016-09-22,0.0405,0.1885,the older file holds another security under this symbol
+CZR,2016-09-27,-0.0252,-0.2098,the older file holds another security under this symbol
+CZR,2017-08-09,0.0955,-0.0062,the older file holds another security under this symbol
+CZR,2018-04-16,0.1505,0.0313,the older file holds another security under this symbol
+CZR,2018-08-01,-0.0332,-0.1604,the older file holds another security under this symbol
+CZR,2018-10-17,-0.0048,0.1152,the older file holds another security under this symbol
+CZR,2019-06-24,-0.1125,0.1355,the older file holds another security under this symbol
+CZR,2020-03-05,-0.1686,-0.0599,the older file holds another security under this symbol
+CZR,2020-03-09,-0.2411,-0.0995,the older file holds another security under this symbol
+CZR,2020-03-12,-0.4701,-0.2168,the older file holds another security under this symbol
+CZR,2020-03-17,-0.3117,-0.1758,the older file holds another security under this symbol
+CZR,2020-03-19,0.0902,0.355,the older file holds another security under this symbol
+CZR,2020-03-24,0.3657,0.0246,the older file holds another security under this symbol
+CZR,2020-03-30,-0.2283,-0.0648,the older file holds another security under this symbol
+CZR,2020-03-31,0.1782,0.0516,the older file holds another security under this symbol
+CZR,2020-04-01,-0.2085,-0.0194,the older file holds another security under this symbol
+CZR,2020-04-06,0.3227,0.11,the older file holds another security under this symbol
+CZR,2020-04-08,0.1833,0.0129,the older file holds another security under this symbol
+CZR,2020-05-18,0.1805,0.0434,the older file holds another security under this symbol
+CZR,2020-06-11,-0.1812,-0.058,the older file holds another security under this symbol
+CZR,2020-07-21,0.0042,1.1328,the older file holds another security under this symbol
+DD,2025-01-02,-0.0108,-0.8821,the older file joins two downloads with different split adjustments
+DD,2026-01-02,0.0165,1.1151,the older file joins two downloads with different split adjustments
+DHR,2023-10-02,-0.0124,-0.1491,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+DOV,2018-05-09,0.0154,-0.1981,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+DOW,2020-03-09,-0.1276,-0.2441,the two sources recorded different closing prices for one day
+DOW,2020-03-10,-0.0884,0.0281,the two sources recorded different closing prices for one day
+DTE,2021-07-01,0.0145,-0.147,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+DXC,2018-06-01,0.0456,-0.0993,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+DXC,2020-03-12,-0.0774,-0.2016,the two sources recorded different closing prices for one day
+DXC,2020-03-13,-0.004,0.1198,the two sources recorded different closing prices for one day
+EQR,2016-03-01,0.0316,-0.0821,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+EXC,2022-02-02,0.0405,-0.2996,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+FAST,2025-01-02,-0.0111,-0.7043,the older file joins two downloads with different split adjustments
+FB,2025-07-31,0.1066,0.0016,the older file holds another security under this symbol
+FB,2025-10-30,-0.1203,-0.0019,the older file holds another security under this symbol
+FB,2026-01-29,0.099,-0.0013,the older file holds another security under this symbol
+FB,2026-09-21,0.1082,0.0041,the older file holds another security under this symbol
+FDX,2026-06-01,0.0207,-0.1959,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+FMC,2019-03-04,0.0066,-0.1357,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+FTV,2020-10-09,0.02,-0.1582,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+FTV,2025-01-02,-0.0081,-0.2908,the older file joins two downloads with different split adjustments
+FTV,2025-06-30,0.0835,-0.0344,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+HLT,2017-01-04,0.0313,-0.3483,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+HLT,2020-03-18,-0.2959,-0.1343,the two sources recorded different closing prices for one day
+HLT,2020-03-19,0.1852,0.0235,the two sources recorded different closing prices for one day
+HPE,2017-04-03,-0.0106,-0.2993,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+HPE,2017-09-01,0.0204,-0.2327,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+IR,2020-03-02,-0.1246,-1.3697,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+J,2024-09-30,0.0524,-0.1724,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+KLAC,2026-01-02,0.0477,-2.2549,the older file joins two downloads with different split adjustments
+LDOS,2016-08-17,0.0117,-0.2946,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+LH,2020-03-16,-0.075,-0.2141,the two sources recorded different closing prices for one day
+LH,2020-03-17,-0.1187,0.0205,the two sources recorded different closing prices for one day
+LH,2023-07-03,0.034,-0.1442,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+MET,2017-08-07,0.0096,-0.1053,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+MNST,2026-01-02,-0.0068,-0.6998,the older file joins two downloads with different split adjustments
+MOS,2020-03-18,-0.2214,-0.3217,the two sources recorded different closing prices for one day
+MOS,2020-03-19,0.059,0.1592,the two sources recorded different closing prices for one day
+MRO,2020-03-09,-0.5152,-0.6321,the two sources recorded different closing prices for one day
+MRO,2020-03-10,0.0756,0.1924,the two sources recorded different closing prices for one day
+NCLH,2020-03-12,-0.2318,-0.4431,the two sources recorded different closing prices for one day
+NCLH,2020-03-13,-0.0713,0.14,the two sources recorded different closing prices for one day
+NFLX,2025-01-02,-0.0052,-2.3077,the older file joins two downloads with different split adjustments
+NLOK,2020-02-03,0.0435,-0.5051,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+NOW,2025-01-02,-0.0054,-1.6149,the older file joins two downloads with different split adjustments
+ORLY,2025-01-02,0.0016,-2.7064,the older file joins two downloads with different split adjustments
+OXY,2020-03-12,-0.1704,0.0076,the two sources recorded different closing prices for one day
+OXY,2020-03-13,0.3597,0.1818,the two sources recorded different closing prices for one day
+PVH,2020-03-12,-0.0896,-0.2467,the two sources recorded different closing prices for one day
+PVH,2020-03-13,-0.0281,0.1289,the two sources recorded different closing prices for one day
+RCL,2020-03-13,-0.0447,0.0658,the two sources recorded different closing prices for one day
+RCL,2020-03-16,0.0337,-0.0768,the two sources recorded different closing prices for one day
+SJM,2020-03-16,-0.0813,0.0454,the two sources recorded different closing prices for one day
+SJM,2020-03-17,0.2092,0.0825,the two sources recorded different closing prices for one day
+T,2022-04-11,0.0627,-0.2068,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+TDG,2025-09-02,0.0634,-0.0696,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+TECH,2022-11-10,0.0749,1.4602,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+TECH,2022-11-30,0.0387,-1.3476,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+TRV,2020-03-16,-0.1136,-0.2332,the two sources recorded different closing prices for one day
+TRV,2020-03-17,0.0052,0.1248,the two sources recorded different closing prices for one day
+VNO,2017-07-18,-0.0109,-0.2236,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+WDC,2025-02-24,0.0464,-0.3376,"split, spin-off, special dividend or symbol change that the older file does not adjust for"
+WRK,2016-05-16,-1.8634,-0.0713,"error in the Alpaca series, so the history starts on this day"

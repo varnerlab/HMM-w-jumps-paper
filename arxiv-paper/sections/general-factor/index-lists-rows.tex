@@ -1,0 +1,19 @@
+\begin{tabular}{lrrrrrrrrrr}\toprule
+ & \multicolumn{2}{c}{November 2026 list} & \multicolumn{5}{c}{Lists from before each year} & \multicolumn{3}{c}{November 2021 list, 2022--2026} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-8}\cmidrule(lr){9-11}
+Generator & Main & Others & Main & Others & Range & Replay smaller & Score & Main & Others & Replay smaller \\
+\midrule
+\multicolumn{11}{l}{\emph{Without the reversal term}} \\
+Original JumpHMM & 3.46 & 3.68 & 3.33 & 3.51 & 3.04--4.03 & 20 & 13.91 & 3.16 & 3.10 & 20 \\
+HMM-NJ & 3.45 & 3.57 & 3.28 & 3.47 & 3.02--4.02 & 20 & 14.02 & 2.98 & 2.95 & 20 \\
+Replay buffer & 2.45 & 2.63 & 2.25 & 2.56 & 2.08--2.93 & 17 & 11.75 & 2.31 & 2.29 & 13 \\
+Gaussian GARCH & 2.73 & 2.87 & 2.56 & 2.84 & 2.28--3.27 & 20 & 11.78 & 2.55 & 2.55 & 18 \\
+Student-$t$ GARCH & 2.30 & 2.51 & 2.47 & 2.58 & 1.99--3.21 & 20 & 9.69 & 2.77 & 2.54 & 20 \\
+\midrule
+\multicolumn{11}{l}{\emph{With the reversal term}} \\
+Original JumpHMM & 3.26 & 3.37 & 3.05 & 3.27 & 2.81--3.82 & 20 & 12.58 & 2.83 & 2.83 & 19 \\
+HMM-NJ & 2.96 & 3.12 & 2.91 & 3.16 & 2.60--3.62 & 20 & 11.97 & 2.79 & 2.77 & 19 \\
+Replay model & 2.27 & 2.42 & 2.20 & 2.37 & 1.96--2.84 & --- & 10.28 & 2.50 & 2.22 & --- \\
+Gaussian GARCH & 2.05 & 2.25 & 2.23 & 2.34 & 1.88--2.86 & 7 & 9.81 & 2.45 & 2.17 & 5 \\
+Student-$t$ GARCH & 1.89 & 2.06 & 2.15 & 2.28 & 1.73--2.90 & 4 & 10.07 & 2.46 & 2.08 & 11 \\
+\bottomrule\end{tabular}
