@@ -101,7 +101,7 @@ def rolling_table():
     horizon, = frame.holding_days.unique()
     rows = []
     for key, heading in [("pair_error","Mean absolute correlation error over six pairs"),
-                         ("stress_q05",rf"Fifth percentile of {horizon}-day basket log changes (\%)")]:
+                         ("stress_q05",rf"Fifth percentile of {horizon}-day portfolio log changes (\%)")]:
         if rows:
             rows.append(r"\midrule")
         rows.append(group(heading,6))

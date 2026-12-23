@@ -125,10 +125,10 @@ A.A.\ designed the hidden Markov generator with jumps and conducted the original
 The authors declare no competing interests.
 
 \paragraph{Code and data availability.}
-The single-asset generator and its general factor extension are implemented in JumpHMM.jl (\url{https://github.com/varnerlab/JumpHMM.jl}). The paper repository provides the simulation scripts, path-level results and code used to produce the tables and figures in \path{code/general-factor}. Its reproduction instructions identify the price and economic series, and the run record identifies the package source by checksum (\url{https://github.com/varnerlab/HMM-w-jumps-paper}). The historical SPY figure is reproduced from an earlier version of this work~\cite{jumphmmv3}. The jump schematic is from CHEME 5660 lecture L13a, and the SPY comparison with jumps disabled uses the plotting code from the accompanying notebook~\cite{cheme5660factor,cheme5660spyexample}.
+The single-asset generator and its general factor extension are implemented in JumpHMM.jl (\url{https://github.com/varnerlab/JumpHMM.jl}). The paper repository provides the simulation scripts, path-level results and code used to produce the tables and figures in \path{code/general-factor}. The reproduction instructions identify the price and economic series, and the run record identifies the package source by checksum (\url{https://github.com/varnerlab/HMM-w-jumps-paper}). The state diagram in Fig.~\ref{fig:spy-schematic} is adapted from CHEME 5660 lecture L13a~\cite{cheme5660factor}.
 
 \paragraph{Generative artificial intelligence use.}
-The authors used OpenAI Codex to assist with implementation, verification, language editing and preparation of the manuscript and figures.
+The authors used OpenAI Codex and Anthropic Claude Code to assist with implementation, verification, language editing and preparation of the manuscript and figures.
 
 \bibliographystyle{unsrtnat}
 \bibliography{References_v1}
@@ -141,6 +141,12 @@ The authors used OpenAI Codex to assist with implementation, verification, langu
 \input{sections/general-factor/figures}
 \clearpage
 \appendix
+\setcounter{table}{0}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theHtable}{supp.\arabic{table}}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theHfigure}{supp.\arabic{figure}}
 \input{sections/general-factor/stationary}
 \input{sections/general-factor/recall-si}
 \input{sections/general-factor/jumps-si}
